@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>مستوى — تشطيبات وديكور: تقدير التكلفة قبل العقد</title>
+<meta name="description" content="مستوى للتشطيبات والديكور: حاسبة تقدير بالمساحة ومستوى التشطيب، جدول مواد لكل مستوى، مراحل تنفيذ مكتوبة، وطلب زيارة موقع." />
+<meta name="theme-color" content="#1f1e1b" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231f1e1b'/%3E%3Cpath d='M7 24V9h4l5 8 5-8h4v15' fill='none' stroke='%23c08a2e' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-row">
+    <span class="topbar-note">تشطيبات وديكور — تقدير قبل العقد</span>
+    <a class="topbar-link" href="#visit">زيارة موقع</a>
+  </div>
+</div>
+
+<header class="site-head" id="top">
+  <div class="wrap head-row">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">مستوى<small>تشطيبات وديكور</small></span>
+    </a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#calc">الحاسبة</a>
+      <a href="#levels">الأسعار</a>
+      <a href="#steps">المراحل</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-sm" href="#visit">اطلب زيارة</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">تقدير مكتوب · بند لكل حاجة</p>
+      <h1>اعرف تكلفة التشطيب قبل العقد، مش بعد أول فاتورة.</h1>
+      <p class="lede">اختار نوع الوحدة والمساحة ومستوى التشطيب، والتقدير بيتحسب قدامك بالتفصيل. بعد زيارة الموقع وقياس فعلي، بيطلع عرض مكتوب ببنود ومدد.</p>
+      <div class="hero-facts">
+        <div class="fact">
+          <span class="fact-num">4</span>
+          <span class="fact-txt">خطوات للتقدير</span>
+        </div>
+        <div class="fact">
+          <span class="fact-num">3</span>
+          <span class="fact-txt">مستويات تشطيب</span>
+        </div>
+        <div class="fact">
+          <span class="fact-num">6</span>
+          <span class="fact-txt">بنود في جدول الأسعار</span>
+        </div>
+      </div>
+      <p class="hero-note">مفيش دفع على الصفحة دي. التقدير أداة تخطيط، والعرض النهائي بيتكتب بعد الزيارة.</p>
+    </div>
+
+    <div class="calc" id="calc">
+      <div class="calc-head">
+        <div class="calc-head-row">
+          <p class="calc-title">تقدير سريع</p>
+          <p class="calc-sub">الخطوة <span id="w-step">1</span> من 4</p>
+        </div>
+        <div class="calc-progress" aria-hidden="true"><span id="w-progress"></span></div>
+      </div>
+
+      <div class="w-steps" role="tablist" aria-label="خطوات التقدير">
+        <button type="button" class="w-dot is-on" data-goto="1" aria-label="نوع الوحدة">1</button>
+        <button type="button" class="w-dot" data-goto="2" aria-label="المساحة">2</button>
+        <button type="button" class="w-dot" data-goto="3" aria-label="مستوى التشطيب">3</button>
+        <button type="button" class="w-dot" data-goto="4" aria-label="إضافات">4</button>
+      </div>
+
+      <div class="w-body">
+        <div class="w-panel" data-step="1">
+          <p class="w-q">نوع الوحدة</p>
+          <div class="unit-grid">
+            <label class="unit"><input type="radio" name="unit" value="apartment" checked /><span class="unit-t">شقة</span><span class="unit-d">تشطيب كامل من العظم أو تجديد</span></label>
+            <label class="unit"><input type="radio" name="unit" value="villa" /><span class="unit-t">فيلا</span><span class="unit-d">أدوار ومساحات أكبر</span></label>
+            <label class="unit"><input type="radio" name="unit" value="office" /><span class="unit-t">مكتب</span><span class="unit-d">تقسيم وبنية تحتية</span></label>
+            <label class="unit"><input type="radio" name="unit" value="shop" /><span class="unit-t">محل</span><span class="unit-d">واجهة وتجهيز</span></label>
+          </div>
+        </div>
+
+        <div class="w-panel" data-step="2" hidden>
+          <p class="w-q">المساحة (متر مربع)</p>
+          <div class="area-row">
+            <input type="range" id="area" min="40" max="600" step="5" value="120" aria-label="المساحة بالمتر المربع" />
+            <input type="number" id="area-num" min="40" max="600" step="5" value="120" inputmode="numeric" aria-label="المساحة رقم" />
+          </div>
+          <p class="w-hint">المساحة الصافية للأرضية. لو الوحدة أدوار، اجمع مساحة كل دور.</p>
+        </div>
+
+        <div class="w-panel" data-step="3" hidden>
+          <p class="w-q">مستوى التشطيب</p>
+          <div class="level-grid">
+            <label class="level"><input type="radio" name="finish" value="basic" /><span class="level-t">أساسي</span><span class="level-p" data-rate="basic"></span><span class="level-d">مواد قياسية وتشطيب نظيف</span></label>
+            <label class="level"><input type="radio" name="finish" value="standard" checked /><span class="level-t">متوسط</span><span class="level-p" data-rate="standard"></span><span class="level-d">خيارات أوسع في الأرضيات والأبواب</span></label>
+            <label class="level"><input type="radio" name="finish" value="premium" /><span class="level-t">فاخر</span><span class="level-p" data-rate="premium"></span><span class="level-d">رخام أو باركيه ودهانات ديكورية</span></label>
+          </div>
+        </div>
+
+        <div class="w-panel" data-step="4" hidden>
+          <p class="w-q">إضافات (اختيارية)</p>
+          <div class="addon-list">
+            <label class="addon"><input type="checkbox" data-addon="kitchen" /><span>مطبخ كامل</span><em data-price="kitchen"></em></label>
+            <label class="addon"><input type="checkbox" data-addon="lighting" /><span>تصميم إضاءة</span><em data-price="lighting"></em></label>
+            <label class="addon"><input type="checkbox" data-addon="ac" /><span>تكييف مركزي</span><em data-price="ac"></em></label>
+            <label class="addon"><input type="checkbox" data-addon="furniture" /><span>حزمة أثاث</span><em data-price="furniture"></em></label>
+            <label class="addon addon-baths"><span>حمامات إضافية</span>
+              <select id="baths" aria-label="عدد الحمامات الإضافية">
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+              <em data-price="bath"></em>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-nav">
+        <button type="button" class="btn-ghost" id="w-prev" disabled>السابق</button>
+        <button type="button" class="btn" id="w-next">التالي</button>
+      </div>
+
+      <div class="est" aria-live="polite">
+        <div class="est-top">
+          <span class="est-label">التقدير المبدئي</span>
+          <select id="cur" aria-label="العملة">
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="AED">AED</option>
+            <option value="SAR">SAR</option>
+          </select>
+        </div>
+        <p class="est-range"><span id="est-low">—</span><span class="est-dash">–</span><span id="est-high">—</span></p>
+        <ul class="est-break" id="est-break"></ul>
+        <p class="est-note">التقدير على المساحة ومستوى التشطيب. السعر النهائي بعد زيارة الموقع وقياس فعلي، والعرض بيتكتب ببنود.</p>
+        <a class="btn est-cta" href="#visit" id="est-cta">اطلب زيارة موقع</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="levels">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">إيه اللي بيدخل في السعر</p>
+      <h2>نفس البنود في كل مستوى، والفرق في المادة.</h2>
+      <p class="sec-dek">الجدول ده اللي بنقيس عليه التقدير. أي بند بره الجدول بيتكتب في العرض لوحده.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="levels">
+        <thead>
+          <tr>
+            <th scope="col">البند</th>
+            <th scope="col">أساسي</th>
+            <th scope="col">متوسط</th>
+            <th scope="col">فاخر</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">الأرضيات</th><td data-label="أساسي">سيراميك قياسي</td><td data-label="متوسط">بورسلين بمقاسات أكبر</td><td data-label="فاخر">رخام أو باركيه</td></tr>
+          <tr><th scope="row">الدهانات</th><td data-label="أساسي">معجون ودهان مائي</td><td data-label="متوسط">دهان قابل للغسل</td><td data-label="فاخر">دهان ديكوري بلمسة نهائية</td></tr>
+          <tr><th scope="row">الأبواب</th><td data-label="أساسي">أبواب جاهزة</td><td data-label="متوسط">أبواب بمقاس مع خامات أفضل</td><td data-label="فاخر">أبواب خشب طبيعي</td></tr>
+          <tr><th scope="row">الكهرباء</th><td data-label="أساسي">نقاط أساسية لكل غرفة</td><td data-label="متوسط">نقاط إضافية وتوزيع أوضح</td><td data-label="فاخر">توزيع كامل ولوحة مفاتيح مزدوجة</td></tr>
+          <tr><th scope="row">السباكة</th><td data-label="أساسي">مواسير وأطقم قياسية</td><td data-label="متوسط">أطقم معلّقة</td><td data-label="فاخر">أطقم مدمجة</td></tr>
+          <tr><th scope="row">الأسقف</th><td data-label="أساسي">بدون جبس</td><td data-label="متوسط">جبس في الممرات</td><td data-label="فاخر">جبس وإضاءة مخفية</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">المطبخ والتكييف والأثاث بنود منفصلة، بتتحسب في خطوة «إضافات» أو في العرض المكتوب.</p>
+  </div>
+</section>
+
+<section class="section steps-sec" id="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">المراحل</p>
+      <h2>خمس مراحل، وكل واحدة ليها مخرَج مكتوب.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-n">01</span>
+        <h3>زيارة وقياس</h3>
+        <p>نقيس المساحة ونشوف الوضع الحالي: الكهرباء والسباكة والأسقف. المخرَج: قياسات مكتوبة وملاحظات.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">02</span>
+        <h3>تقدير وتوزيع</h3>
+        <p>توزيع الغرف ونقاط الكهرباء، وقايمة مواد لكل بند. المخرَج: عرض ببنود وأسعار، مش رقم واحد.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">03</span>
+        <h3>عقد وجدول دفعات</h3>
+        <p>البنود والمدد والدفعات مكتوبة قبل أي شغل. المخرَج: عقد وجدول دفعات مرتبط بمراحل الاستلام.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">04</span>
+        <h3>تنفيذ على مراحل</h3>
+        <p>كل مرحلة ليها استلام قبل اللي بعدها: كهرباء، سباكة، محارة، تشطيب. المخرَج: استلام مكتوب لكل مرحلة.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">05</span>
+        <h3>تسليم ومراجعة</h3>
+        <p>قايمة ملاحظات بتتكتب في التسليم، وبتتقفل بند بند قبل التسليم النهائي.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="sec-head">
+      <p class="kicker">أسئلة</p>
+      <h2>الأسئلة اللي بتتكرر قبل العقد.</h2>
+      <p class="sec-dek">لو سؤالك مش هنا، اكتبه في طلب الزيارة وهنرد عليه مع الموعد.</p>
+    </div>
+
+    <div class="faq">
+      <details class="q">
+        <summary>التقدير اللي في الحاسبة نهائي؟</summary>
+        <p>لأ. التقدير بيحسب المساحة ومستوى التشطيب والإضافات اللي اختارتها. بعد الزيارة والقياس بيطلع عرض مكتوب ببنود، وهو اللي بيمشي عليه العقد.</p>
+      </details>
+      <details class="q">
+        <summary>ليه السعر بالمتر المربع؟</summary>
+        <p>عشان تقدر تقارن قبل ما تكلّم أي حد، وتشوف فرق المستويات على نفس المساحة. المتر بيغطي البنود الأساسية في الجدول فوق.</p>
+      </details>
+      <details class="q">
+        <summary>المساحة بتحسب إزاي؟</summary>
+        <p>مساحة الأرضية الصافية، من غير الحوائط. لو الوحدة أدوار، بنجمع مساحة كل دور، والسلالم والمناور بتتكتب في العرض كبنود منفصلة.</p>
+      </details>
+      <details class="q">
+        <summary>مين بيجيب المواد؟</summary>
+        <p>فيه اختيارين: تجيبها بنفسك على قايمة مكتوبة، أو نجيبها ونحاسبك على الفاتورة. الاختيار بيتحدد قبل العقد، مش في نص الشغل.</p>
+      </details>
+      <details class="q">
+        <summary>الدفعات بتتقسم إزاي؟</summary>
+        <p>جدول دفعات مرتبط بمراحل الاستلام، مش بنسبة ثابتة من الإجمالي. كل دفعة بتتربط بمرحلة تخلص وتُستلم.</p>
+      </details>
+      <details class="q">
+        <summary>بتشتغلوا في أي مدن؟</summary>
+        <p>بنشتغل في المدن اللي فيها فريق تنفيذ عندنا. اكتب مدينتك في طلب الزيارة، وهنقولك لو نقدر نغطيها قبل أي موعد.</p>
+      </details>
+      <details class="q">
+        <summary>الشقة 120 متر بتاخد قد إيه؟</summary>
+        <p>عادة من 6 لـ 10 أسابيع، حسب المستوى والإضافات وحالة الكهرباء والسباكة. المدة بتتكتب في العقد قبل البدء.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section visit-sec" id="visit">
+  <div class="wrap visit-grid">
+    <div class="visit-copy">
+      <p class="kicker">الخطوة اللي بعد الحاسبة</p>
+      <h2>اطلب زيارة موقع.</h2>
+      <p>اكتب اسمك وجوالك ومدينتك، وأي تفاصيل عن الوحدة. الزيارة بتتحدد بموعد، وبتطلع منها قياسات وعرض مكتوب.</p>
+      <ul class="visit-list">
+        <li>قياس فعلي للمساحة ونقاط الكهرباء والسباكة</li>
+        <li>عرض ببنود لكل مستوى، مش رقم واحد</li>
+        <li>مدد وجدول دفعات قبل العقد</li>
+      </ul>
+    </div>
+
+    <form class="visit-form" id="visit-form" novalidate>
+      <div class="f-row">
+        <label for="v-name">الاسم</label>
+        <input id="v-name" type="text" autocomplete="name" placeholder="اسمك" />
+        <p class="err" id="v-err-name" hidden></p>
+      </div>
+      <div class="f-row">
+        <label for="v-phone">الجوال</label>
+        <input id="v-phone" type="tel" dir="ltr" autocomplete="tel" placeholder="+44 7700 900123" />
+        <p class="err" id="v-err-phone" hidden></p>
+      </div>
+      <div class="f-row">
+        <label for="v-city">المدينة</label>
+        <input id="v-city" type="text" autocomplete="address-level2" placeholder="المدينة" />
+        <p class="err" id="v-err-city" hidden></p>
+      </div>
+      <div class="f-row">
+        <label for="v-notes">تفاصيل الوحدة</label>
+        <textarea id="v-notes" rows="4" placeholder="نوع الوحدة، المساحة، وأي حاجة مهمة"></textarea>
+      </div>
+      <button class="btn" type="submit" id="v-submit">ابعت طلب الزيارة</button>
+      <p class="form-note">الطلب مش حجز ولا دفع. بنرد بموعد زيارة، والتقدير في الحاسبة أداة تخطيط.</p>
+      <p class="form-status" id="v-status" hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-brand">مستوى</p>
+      <p class="foot-desc">تشطيبات وديكور: تقدير بالمساحة ومستوى التشطيب، وعرض مكتوب ببنود قبل العقد.</p>
+    </div>
+    <div class="foot-col">
+      <h3>الصفحة</h3>
+      <p><a href="#calc">حاسبة التقدير</a></p>
+      <p><a href="#levels">جدول المستويات</a></p>
+      <p><a href="#steps">المراحل</a></p>
+      <p><a href="#faq">أسئلة</a></p>
+    </div>
+    <div class="foot-col">
+      <h3>تواصل</h3>
+      <p><a href="https://wa.me/447700900123" rel="noopener">واتساب</a></p>
+      <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>مواعيد الزيارات: السبت – الخميس، 9 ص – 6 م</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>ده موقع ديمو لقالب تشطيبات. الأسعار والمدد أمثلة تحريرية، والعرض الفعلي بيتكتب بعد زيارة الموقع.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
