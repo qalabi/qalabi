@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اطلب موقع — قالبي</title>
+<title>اطلب موقع — مسار</title>
 <meta name="description" content="نبني لك موقع عربي جاهز: صفحة واحدة، متجر، أو موقع كامل. أسعار واضحة، ديمو حي لكل نموذج، والطلب من النموذج.">
 <meta name="theme-color" content="#12141a">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
@@ -56,7 +56,7 @@
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="logo" href="index.html">قالبي<b>.</b></a>
+  <a class="logo" href="index.html">مسار<b>.</b></a>
   <nav>
     <a href="index.html">القوالب</a>
     <a href="#portfolio">مواقع عملناها</a>
@@ -197,7 +197,7 @@
 </section>
 
 <div class="foot"><div class="wrap">
-  قالبي — قوالب وموارد جاهزة. <a href="index.html">رجوع للكتالوج</a>
+  مسار — قوالب وموارد جاهزة. <a href="index.html">رجوع للكتالوج</a>
   <div class="note" style="margin-top:8px">مفيش وعود بنتائج مبيعات أو أرباح — بنسلّم موقع شغال والنتائج بتعتمد على السوق والتسويق.</div>
 </div></div>
 
@@ -212,7 +212,7 @@ document.getElementById("orderForm").addEventListener("submit", async function(e
   const btn = document.getElementById("sendBtn");
   btn.disabled = true; btn.textContent = "بنبعت...";
   const payload = {
-    access_key: W3F_KEY, from_name: "قالبي — طلب موقع",
+    access_key: W3F_KEY, from_name: "مسار — طلب موقع",
     subject: `طلب موقع: ${pkgName} — ${data.name}`,
     "الاسم": data.name, "التواصل": data.contact, "النشاط": data.business || "-",
     "الباقة": pkgName + (pkgPrice>0 ? ` ($${pkgPrice})` : ""), "التفاصيل": data.details || "-"
