@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عزم — استوديو لياقة: جدول أسبوعي كامل وحجز حصص</title>
+<meta name="description" content="قالب صفحة واحدة لنادٍ رياضي أو استوديو لياقة: جدول أسبوعي بالحصص والمدربين والأماكن المتاحة، اختيار أكتر من حصة وحجزها مرة واحدة، باقات، ومدربون.">
+<meta name="theme-color" content="#0e1012">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1012'/%3E%3Cpath d='M9 23V9h3v5h8V9h3v14h-3v-6h-8v6z' fill='%23c6f24e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <span>الجدول الأسبوعي معروض بالكامل على الصفحة</span>
+    <span class="strip-dot" aria-hidden="true"></span>
+    <span>اختار حصتك من غير مكالمة</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap mast-in">
+    <a class="brand" href="#top" aria-label="عزم — استوديو لياقة">
+      <span class="brand-mark" aria-hidden="true">ع</span>
+      <span class="brand-txt">
+        <strong>عزم</strong>
+        <em>استوديو لياقة</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#schedule">الجدول</a>
+      <a href="#plans">الباقات</a>
+      <a href="#coaches">المدربون</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-solid btn-sm" href="#book">احجز حصة</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">نادٍ رياضي · استوديو تدريب</p>
+        <h1>اختار حصتك من الجدول، مش من مكالمة تليفون.</h1>
+        <p class="lede">جدول الأسبوع كامل قدامك: اليوم، الوقت، المدرب، وعدد الأماكن الفاضية. علّم على الحصص اللي تناسبك، والاختيارات بتتجمع في شريط تحت، وبعدها تحجزها كلها مرة واحدة.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#schedule">افتح الجدول</a>
+          <a class="btn btn-ghost" href="#plans">شوف الباقات</a>
+        </div>
+        <ul class="facts" aria-label="أرقام الصفحة">
+          <li><b>7</b><span>أيام في الجدول</span></li>
+          <li><b>24</b><span>حصة في الأسبوع</span></li>
+          <li><b>6</b><span>أنواع تدريب</span></li>
+          <li><b>4</b><span>مدربين</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="الحصة القادمة في الجدول">
+        <p class="hc-label">أقرب حصة في الجدول</p>
+        <p class="hc-day" id="hc-day">السبت</p>
+        <p class="hc-time" id="hc-time">07:00</p>
+        <p class="hc-name" id="hc-name">قوة الصباح</p>
+        <ul class="hc-meta">
+          <li id="hc-coach">كابتن ياسر</li>
+          <li id="hc-dur">60 دقيقة</li>
+          <li id="hc-level">متوسط</li>
+        </ul>
+        <button class="btn btn-line btn-sm" type="button" id="hc-jump">روح للحصة دي في الجدول</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band" id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">01 — الجدول</p>
+        <h2>جدول الأسبوع</h2>
+        <p class="sec-dek">اختار اليوم، فلتر النوع لو حابب، واضغط «احجز» على الحصة. الشريط اللي تحت بيعدّ اختياراتك.</p>
+      </div>
+
+      <div class="sched-tools">
+        <div class="days" id="days" role="tablist" aria-label="أيام الأسبوع"></div>
+        <div class="filters" id="filters" role="group" aria-label="فلترة نوع الحصة"></div>
+      </div>
+
+      <p class="sched-count" id="sched-count" aria-live="polite"></p>
+      <div class="classes" id="classes"></div>
+
+      <div class="tray" id="tray" aria-live="polite">
+        <div class="tray-in">
+          <p class="tray-txt"><b id="tray-n">0</b> <span id="tray-word">حصص مختارة</span></p>
+          <div class="tray-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="tray-clear" hidden>امسح الاختيارات</button>
+            <button class="btn btn-solid btn-sm" type="button" id="tray-go" disabled>كمّل الحجز</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">02 — الباقات</p>
+        <h2>باقات الاشتراك</h2>
+        <p class="sec-dek">بدّل بين الشهري والسنوي، والأرقام بتتغير على طول. الأسعار هنا للعرض في الديمو — حطّ أسعارك انت.</p>
+        <div class="toggle" role="group" aria-label="مدة الاشتراك">
+          <button type="button" class="is-on" data-cycle="m">شهري</button>
+          <button type="button" data-cycle="y">سنوي</button>
+        </div>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <h3>أساسي</h3>
+          <p class="plan-sub">للبداية بحصتين في الأسبوع</p>
+          <p class="plan-price"><b data-m="29" data-y="290">$29</b><span data-unit="m">/ شهر</span></p>
+          <ul>
+            <li>8 حصص في الشهر</li>
+            <li>دخول الصالة في مواعيد العمل</li>
+            <li>حجز الحصص من الجدول</li>
+          </ul>
+        </article>
+        <article class="plan plan-mid">
+          <span class="plan-tag">الباقة الوسطى</span>
+          <h3>متقدم</h3>
+          <p class="plan-sub">للي بيروح 3–4 مرات في الأسبوع</p>
+          <p class="plan-price"><b data-m="49" data-y="490">$49</b><span data-unit="m">/ شهر</span></p>
+          <ul>
+            <li>حصص غير محدودة</li>
+            <li>دخول الصالة في أي وقت</li>
+            <li>حجز الحصص من الجدول</li>
+            <li>قياس بدني كل شهر</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3>غير محدود</h3>
+          <p class="plan-sub">مع متابعة فردية</p>
+          <p class="plan-price"><b data-m="79" data-y="790">$79</b><span data-unit="m">/ شهر</span></p>
+          <ul>
+            <li>كل اللي في «متقدم»</li>
+            <li>جلستان فرديتان في الشهر</li>
+            <li>برنامج تغذية مبدئي</li>
+          </ul>
+        </article>
+      </div>
+      <p class="plans-note" id="plans-note">الأسعار بالدولار الأمريكي.</p>
+    </div>
+  </section>
+
+  <section class="band" id="coaches">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">03 — المدربون</p>
+        <h2>مين بيدرّب إيه</h2>
+        <p class="sec-dek">كل مدرب له أيام وتخصص، وده اللي بيظهر في الجدول فوق.</p>
+      </div>
+      <div class="coaches">
+        <article class="coach">
+          <span class="coach-av" aria-hidden="true">ي</span>
+          <h3>كابتن ياسر</h3>
+          <p class="coach-role">قوة وملاكمة</p>
+          <p class="coach-days">السبت · الاثنين · الأربعاء · الجمعة</p>
+        </article>
+        <article class="coach">
+          <span class="coach-av" aria-hidden="true">م</span>
+          <h3>كابتن مروة</h3>
+          <p class="coach-role">كارديو</p>
+          <p class="coach-days">السبت · الاثنين · الثلاثاء · الخميس</p>
+        </article>
+        <article class="coach">
+          <span class="coach-av" aria-hidden="true">س</span>
+          <h3>كابتن سلمى</h3>
+          <p class="coach-role">يوغا وإطالة</p>
+          <p class="coach-days">السبت · الأحد · الاثنين · الأربعاء · الخميس</p>
+        </article>
+        <article class="coach">
+          <span class="coach-av" aria-hidden="true">ع</span>
+          <h3>كابتن عمر</h3>
+          <p class="coach-role">HIIT وقوة وظيفية</p>
+          <p class="coach-days">الأحد · الثلاثاء · الأربعاء · الخميس</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="faq">
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="sec-label">04 — أسئلة</p>
+        <h2>أسئلة بتتكرر</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>أقدر أحجز أكتر من حصة مرة واحدة؟</summary>
+          <p>أيوه. اضغط «احجز» على كل حصة تناسبك، والاختيارات بتتجمع في الشريط اللي تحت الجدول، وبعدها «كمّل الحجز» بيملا الفورم بالحصص اللي اخترتها.</p>
+        </details>
+        <details>
+          <summary>إيه اللي محتاج أوّله في أول حصة؟</summary>
+          <p>هدوم رياضية ومياه. الحصة بتفتح قبل ميعادها بعشر دقايق، والمدرب بيعرّفك على المكان قبل ما تبدأ.</p>
+        </details>
+        <details>
+          <summary>الحصص بتتقفل امتى؟</summary>
+          <p>عدد الأماكن المكتوب جنب كل حصة هو المتاح في الجدول. لما يوصل صفر، الحصة بتتشال من الاختيار.</p>
+        </details>
+        <details>
+          <summary>في حصص صباحية قبل الشغل؟</summary>
+          <p>في حصص بتبدأ 07:00 و07:30 في أغلب الأيام. فلتر اليوم من التابات فوق وشوف الميعاد اللي يناسبك.</p>
+        </details>
+        <details>
+          <summary>الأسعار اللي على الصفحة نهائية؟</summary>
+          <p>لأ — الأرقام في الديمو للعرض بس. القالب معمول عشان تحطّ أسعار باقاتك انت، والملاحظة تحت الباقات بتقول كده للزائر.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="book">
+    <div class="wrap book-in">
+      <div class="book-copy">
+        <p class="sec-label">05 — الحجز</p>
+        <h2>احجز حصصك</h2>
+        <p class="sec-dek">سيب اسمك ورقمك، والاختيارات اللي عملتها في الجدول بتيجي مع الطلب. مفيش دفع على الصفحة.</p>
+        <ul class="book-points">
+          <li>الحصص المختارة بتظهر في الطلب</li>
+          <li>بنأكد الحجز على رقمك</li>
+          <li>مفيش دفع أونلاين</li>
+        </ul>
+      </div>
+      <form class="book-form" id="book-form" novalidate>
+        <div class="field">
+          <label for="f-name">الاسم</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="اسمك">
+          <p class="err" id="err-name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-phone">رقم الموبايل</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+44 7700 900123" dir="ltr">
+          <p class="err" id="err-phone" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-day">اليوم اللي يناسبك</label>
+          <select id="f-day" name="day">
+            <option value="">اختار اليوم</option>
+          </select>
+          <p class="err" id="err-day" hidden></p>
+        </div>
+        <div class="field field-wide">
+          <label for="f-notes">حصص مختارة أو ملاحظة</label>
+          <textarea id="f-notes" name="notes" rows="3" placeholder="بتتملا لوحدها لما تختار حصص من الجدول"></textarea>
+        </div>
+        <button class="btn btn-solid btn-block" type="submit" id="book-btn">ابعت طلب الحجز</button>
+        <p class="form-status" id="form-status" hidden></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-brand">عزم — استوديو لياقة</p>
+      <p class="foot-note">صفحة واحدة جاهزة للتعديل: الجدول والبيانات في <code>app.js</code>، والألوان في <code>style.css</code>.</p>
+    </div>
+    <div class="foot-contact">
+      <a href="https://wa.me/447700900123" target="_blank" rel="noopener">واتساب</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
