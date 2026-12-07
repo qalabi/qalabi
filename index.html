@@ -1252,9 +1252,10 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     var contact=document.getElementById('b-contact').value.trim();
     if(name.length<2){ say(Q('اكتب اسمك.'),'err'); return; }
     if(contact.length<5){ say(Q('اكتب إيميل أو رقم واتساب صحيح.'),'err'); return; }
+    var lbl=function(){return item.value.replace(/[\u2066\u2069]/g,'')};
     say(Q('بنبعت طلبك…'));
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({access_key:'5540ae43-bff3-4137-b36d-840a585f30c6',subject:'مسار — طلب شراء: '+item.value,from_name:'مسار',name:name,contact:contact,item:item.value,page:location.href})})
+      body:JSON.stringify({access_key:'5540ae43-bff3-4137-b36d-840a585f30c6',subject:'مسار — طلب شراء: '+lbl(),from_name:'مسار',name:name,contact:contact,item:lbl(),page:location.href})})
       .then(function(r){return r.json();})
       .then(function(j){ if(j&&j.success){ f.reset(); say(Q('وصلنا طلبك. هنبعتلك لينك الدفع وملفات القالب على نفس الوسيلة.'),'ok'); } else { say(Q('حصلت مشكلة، جرّب تاني بعد شوية.'),'err'); } })
       .catch(function(){ say(Q('مفيش اتصال بالنت، جرّب تاني.'),'err'); });
@@ -1275,7 +1276,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
   }
   function render(){
     document.querySelectorAll('.egp[data-usd]').forEach(function(s){s.textContent=fmt(s.dataset.usd);});
-    document.querySelectorAll('#b-item option[data-usd]').forEach(function(o){o.textContent=((window.__qlang==='en'&&o.dataset.en)?o.dataset.en:o.dataset.n)+' ('+fmt(o.dataset.usd)+')';});
+    document.querySelectorAll('#b-item option[data-usd]').forEach(function(o){o.textContent=((window.__qlang==='en'&&o.dataset.en)?o.dataset.en:o.dataset.n)+' (\u2066'+fmt(o.dataset.usd)+'\u2069)';});
     document.querySelectorAll('article.pkg').forEach(function(a){
       var f=a.querySelector('form.int'),p=a.querySelector('.egp[data-usd]');
       if(f&&p){var nm=(f.getAttribute('data-name')||f.getAttribute('data-pkg')).split(' — ')[0];f.setAttribute('data-name',nm);f.setAttribute('data-pkg',nm+' — '+p.textContent+' ('+cur+')');}
