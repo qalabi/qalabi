@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مفتاح — مكتب عقارات: معروضات مفلترة وحاسبة قسط</title>
+<meta name="description" content="قالب صفحة واحدة لمكتب عقارات: معروضات بفلترة النوع والغرف والميزانية، وحاسبة قسط شهري مربوطة بكل معروض، وطلب معاينة.">
+<meta name="theme-color" content="#152029">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23152029'/%3E%3Cpath d='M9 22V10h4l6 7v-7h4v12h-4l-6-7v7z' fill='%23e0a06a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <span>معروضات الديمو بأسعار وأرقام مثال</span>
+    <span class="dot" aria-hidden="true"></span>
+    <span>حاسبة القسط تشتغل على أي سعر تحدده</span>
+  </div>
+</div>
+
+<header class="mast">
+  <div class="wrap mast-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">م</span>
+      <span class="brand-txt"><strong>مفتاح</strong><em>مكتب عقارات</em></span>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#listings">المعروضات</a>
+      <a href="#calc">حاسبة القسط</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-solid btn-sm" href="#visit">اطلب معاينة</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">عقارات سكنية وتجارية</p>
+        <h1>دوّر على الوحدة، واحسب قسطها قبل ما تتصل.</h1>
+        <p class="lede">فلتر المعروضات بالنوع وعدد الغرف والميزانية، واضغط «احسب القسط» على أي وحدة عشان تشوف القسط الشهري على المقدم والسنين اللي تختارها.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#listings">شوف المعروضات</a>
+          <a class="btn btn-ghost" href="#calc">افتح الحاسبة</a>
+        </div>
+      </div>
+      <aside class="hero-facts" aria-label="أرقام الصفحة">
+        <div class="fact"><b>12</b><span>معروض في الديمو</span></div>
+        <div class="fact"><b>4</b><span>أنواع عقارات</span></div>
+        <div class="fact"><b>3</b><span>خطوات للقسط</span></div>
+        <div class="fact"><b>0</b><span>دفع على الصفحة</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band" id="listings">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">01 — المعروضات</p>
+        <h2>الوحدات المتاحة</h2>
+        <p class="sec-dek">اختار النوع، عدد الغرف، وحد الميزانية — والنتايج بتتحدث فورًا من غير ما تعمل ريفريش.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <div class="fgroup">
+          <span class="flabel">النوع</span>
+          <div class="chips" id="type-chips" role="group" aria-label="نوع العقار"></div>
+        </div>
+        <div class="fgroup">
+          <label class="flabel" for="rooms">الغرف</label>
+          <select id="rooms">
+            <option value="0">كل الغرف</option>
+            <option value="1">غرفة واحدة</option>
+            <option value="2">غرفتان</option>
+            <option value="3">3 غرف</option>
+            <option value="4">4 غرف وأكثر</option>
+          </select>
+        </div>
+        <div class="fgroup fgroup-wide">
+          <label class="flabel" for="budget">أقصى سعر: <b id="budget-out">$250,000</b></label>
+          <input type="range" id="budget" min="60000" max="250000" step="5000" value="250000">
+        </div>
+      </div>
+
+      <div class="results-head">
+        <p id="result-count" aria-live="polite"></p>
+        <button class="btn btn-ghost btn-sm" type="button" id="reset">إعادة الفلتر</button>
+      </div>
+
+      <div class="listing-grid" id="listing-grid"></div>
+      <p class="empty" id="empty" hidden>مفيش وحدات مطابقة للفلتر ده. وسّع الميزانية أو غيّر النوع.</p>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="calc">
+    <div class="wrap calc-in">
+      <div class="calc-copy">
+        <p class="sec-label">02 — الحاسبة</p>
+        <h2>حاسبة القسط</h2>
+        <p class="sec-dek">سعر الوحدة بييجي من المعروض اللي تختاره، وتقدر تعدّله بنفسك. الحاسبة بتقسّم الباقي على عدد الشهور من غير أي فوائد أو رسوم — لو عندك فوايد، الحسبة دي مش هي.</p>
+        <ul class="calc-points">
+          <li>المقدم بالنسبة المئوية أو بالمبلغ</li>
+          <li>مدة التقسيط لحد 10 سنين</li>
+          <li>القسط الشهري والإجمالي قدامك على طول</li>
+        </ul>
+      </div>
+
+      <div class="calc-card">
+        <div class="calc-row">
+          <label for="c-price">سعر الوحدة</label>
+          <div class="money"><span>$</span><input id="c-price" type="number" inputmode="numeric" min="10000" step="1000" value="180000"></div>
+        </div>
+        <div class="calc-row">
+          <label for="c-down-pct">المقدم: <b id="c-down-pct-out">20%</b> (<span id="c-down-out">$36,000</span>)</label>
+          <input type="range" id="c-down-pct" min="0" max="60" step="5" value="20">
+        </div>
+        <div class="calc-row">
+          <label for="c-years">المدة: <b id="c-years-out">5 سنوات</b></label>
+          <input type="range" id="c-years" min="1" max="10" step="1" value="5">
+        </div>
+        <div class="calc-out">
+          <p class="out-label">القسط الشهري</p>
+          <p class="out-big" id="c-monthly">$2,400</p>
+          <ul class="out-rows">
+            <li><span>الباقي بعد المقدم</span><b id="c-rest">$144,000</b></li>
+            <li><span>عدد الشهور</span><b id="c-months">60</b></li>
+            <li><span>إجمالي المدفوع</span><b id="c-total">$180,000</b></li>
+          </ul>
+        </div>
+        <p class="calc-note">الحسبة بدون فوائد أو رسوم إدارية. الأرقام هنا للعرض في الديمو.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">03 — الطريقة</p>
+        <h2>إزاي بنشتغل</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-n">1</span>
+          <h3>تختار الوحدة</h3>
+          <p>من المعروضات المفلترة، وتشوف السعر والمساحة والغرف قبل أي مكالمة.</p>
+        </li>
+        <li>
+          <span class="step-n">2</span>
+          <h3>تحسب القسط</h3>
+          <p>الحاسبة بتوريك القسط الشهري على المقدم والمدة اللي تناسبك.</p>
+        </li>
+        <li>
+          <span class="step-n">3</span>
+          <h3>تطلب معاينة</h3>
+          <p>تبعت اسمك ورقمك والوحدة اللي عايزها، وبنحدد ميعاد المعاينة معاك.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="faq">
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="sec-label">04 — أسئلة</p>
+        <h2>أسئلة بتتكرر</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>الأسعار اللي على الصفحة نهائية؟</summary>
+          <p>لأ. المعروضات والأسعار في الديمو مثال، والقالب معمول عشان تحطّ معروضاتك وأسعارك انت.</p>
+        </details>
+        <details>
+          <summary>الحاسبة بتحسب فوائد؟</summary>
+          <p>لأ، الحاسبة بتقسم الباقي على عدد الشهور من غير فوائد ولا رسوم إدارية. لو التقسيط عندك بفايدة، بدّل المعادلة في <code>app.js</code>.</p>
+        </details>
+        <details>
+          <summary>أقدر أعدّل سعر الوحدة جوه الحاسبة؟</summary>
+          <p>أيوه. اكتب السعر في الخانة، أو اضغط «احسب القسط» على أي معروض والسعر بيتحط لوحده.</p>
+        </details>
+        <details>
+          <summary>في دفع أونلاين على الصفحة؟</summary>
+          <p>مفيش. الصفحة بتجمع طلب معاينة بس، والدفع بيتفق عليه بعد كده مع المكتب.</p>
+        </details>
+        <details>
+          <summary>الفلتر بيشتغل على الموبايل؟</summary>
+          <p>أيوه، بنفس الشكل: أزرار النوع، قائمة الغرف، وسلايدر الميزانية فوق المعروضات.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="visit">
+    <div class="wrap visit-in">
+      <div class="visit-copy">
+        <p class="sec-label">05 — المعاينة</p>
+        <h2>اطلب معاينة</h2>
+        <p class="sec-dek">سيب اسمك ورقمك والوحدة اللي عاجبتك، وبنكلمك نحدد ميعاد المعاينة.</p>
+      </div>
+      <form class="visit-form" id="visit-form" novalidate>
+        <div class="field">
+          <label for="v-name">الاسم</label>
+          <input id="v-name" type="text" autocomplete="name" placeholder="اسمك">
+          <p class="err" id="err-name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="v-phone">رقم الموبايل</label>
+          <input id="v-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+44 7700 900123" dir="ltr">
+          <p class="err" id="err-phone" hidden></p>
+        </div>
+        <div class="field field-wide">
+          <label for="v-unit">الوحدة</label>
+          <select id="v-unit"></select>
+          <p class="err" id="err-unit" hidden></p>
+        </div>
+        <div class="field field-wide">
+          <label for="v-notes">ملاحظات (اختياري)</label>
+          <textarea id="v-notes" rows="3" placeholder="ميعاد يناسبك، أو سؤال عن الوحدة"></textarea>
+        </div>
+        <button class="btn btn-solid btn-block" type="submit" id="v-btn">ابعت طلب المعاينة</button>
+        <p class="form-status" id="v-status" hidden></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-brand">مفتاح — مكتب عقارات</p>
+      <p class="foot-note">صفحة واحدة: المعروضات في <code>app.js</code>، والألوان في <code>style.css</code>.</p>
+    </div>
+    <div class="foot-contact">
+      <a href="https://wa.me/447700900123" target="_blank" rel="noopener">واتساب</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
