@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صقيل — ورشة طلاء وتلميع سيارات</title>
+<meta name="description" content="صقيل: ورشة طلاء وتلميع سيارات. اختر اللون ونوع اللمعة وشوف السعر التقديري، واطلب موعد زيارة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d1f22'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23c8963e'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="dot"></span>صقيل<small>ورشة طلاء وتلميع</small></a>
+    <nav class="nav">
+      <a href="#mixer">المُهيّئ</a>
+      <a href="#services">الخدمات</a>
+      <a href="#packs">الباقات</a>
+      <a href="#faq">أسئلة</a>
+      <a class="navcta" href="#ask">اطلب موعد</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroGrid">
+    <div class="heroText">
+      <p class="kicker">طلاء · تلميع · حماية</p>
+      <h1>شوف لون عربيتك<br>قبل ما تسلّمها.</h1>
+      <p class="lead">اختار اللون ونوع اللمعة من المُهيّئ، شوف الشكل والسعر التقديري في نفس اللحظة، وبعدها ابعت طلب موعد زيارة. السعر النهائي بيتحدد بعد معاينة العربية.</p>
+      <div class="heroBtns">
+        <a class="btn" href="#mixer">جرّب المُهيّئ</a>
+        <a class="btn ghost" href="#services">الخدمات والأسعار</a>
+      </div>
+      <ul class="facts">
+        <li><b>6</b><span>درجات لون</span></li>
+        <li><b>3</b><span>أنواع لمعة</span></li>
+        <li><b>2</b><span>يوم عمل مبدئي</span></li>
+      </ul>
+    </div>
+    <div class="heroPanel" aria-hidden="true">
+      <div class="chipTop">معاينة مباشرة</div>
+      <svg viewBox="0 0 320 160" class="carMini">
+        <path d="M18 112c0-10 6-16 16-19l26-24c6-6 13-9 21-9h96c9 0 17 3 23 9l24 24c12 3 18 9 18 19v10c0 5-4 9-9 9h-16a22 22 0 0 1-44 0H87a22 22 0 0 1-44 0H27c-5 0-9-4-9-9z" fill="#3a3f46"/>
+        <path d="M78 68h150l14 20H64z" fill="#5a626c"/>
+        <circle cx="65" cy="131" r="14" fill="#20242a"/><circle cx="225" cy="131" r="14" fill="#20242a"/>
+      </svg>
+      <div class="chipBottom">الأسعار تقديرية بالدولار</div>
+    </div>
+  </div>
+</section>
+
+<section id="mixer" class="mixer">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">المُهيّئ</p>
+      <h2>اللون واللمعة على العربية</h2>
+      <p>كل اختيار بيغيّر المعاينة والسعر التقديري على طول. الأرقام أمثلة تحريرية للعرض.</p>
+    </div>
+    <div class="mixGrid">
+      <div class="stage">
+        <div class="stageTop">
+          <span id="stageName">أسود ليلي · لامع</span>
+          <div class="cur">
+            <label for="cur">العملة</label>
+            <select id="cur">
+              <option value="USD" selected>$ USD</option>
+              <option value="EUR">€ EUR</option>
+              <option value="GBP">£ GBP</option>
+              <option value="AED">AED</option>
+              <option value="SAR">SAR</option>
+            </select>
+          </div>
+        </div>
+        <div class="carWrap">
+          <svg viewBox="0 0 320 160" class="car" role="img" aria-label="معاينة شكل العربية باللون المختار">
+            <defs>
+              <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+                <stop offset=".45" stop-color="#fff" stop-opacity=".06"/>
+                <stop offset="1" stop-color="#000" stop-opacity=".28"/>
+              </linearGradient>
+              <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+                <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g id="carBody">
+              <path id="shell" d="M18 112c0-10 6-16 16-19l26-24c6-6 13-9 21-9h96c9 0 17 3 23 9l24 24c12 3 18 9 18 19v10c0 5-4 9-9 9h-16a22 22 0 0 1-44 0H87a22 22 0 0 1-44 0H27c-5 0-9-4-9-9z" fill="#0f1113"/>
+              <path d="M78 68h150l14 20H64z" fill="#1b1f24" id="glass"/>
+              <path d="M18 112h284v8H18z" fill="url(#body)"/>
+              <rect id="shine" x="30" y="72" width="120" height="34" fill="url(#gloss)" opacity=".8" transform="rotate(-8 90 89)"/>
+              <circle cx="65" cy="131" r="14" fill="#14171a"/><circle cx="65" cy="131" r="6" fill="#6b737d"/>
+              <circle cx="225" cy="131" r="14" fill="#14171a"/><circle cx="225" cy="131" r="6" fill="#6b737d"/>
+            </g>
+          </svg>
+        </div>
+        <div class="quote">
+          <div><span class="ql">التقدير</span><b id="price">$1,450</b></div>
+          <div><span class="ql">مدة العمل</span><b id="days">2 يوم</b></div>
+          <div><span class="ql">الدرجة</span><b id="pickName">أسود ليلي</b></div>
+        </div>
+      </div>
+      <div class="controls">
+        <fieldset>
+          <legend>اللون</legend>
+          <div class="swatches" id="colors" role="radiogroup" aria-label="درجات اللون"></div>
+        </fieldset>
+        <fieldset>
+          <legend>نوع اللمعة</legend>
+          <div class="finishes" id="finishes" role="radiogroup" aria-label="نوع اللمعة"></div>
+        </fieldset>
+        <fieldset>
+          <legend>حجم العربية</legend>
+          <div class="sizes" id="sizes" role="radiogroup" aria-label="حجم العربية">
+            <button class="sz on" data-k="s" role="radio" aria-checked="true">صغيرة</button>
+            <button class="sz" data-k="m" role="radio" aria-checked="false">متوسطة</button>
+            <button class="sz" data-k="l" role="radio" aria-checked="false">كبيرة</button>
+          </div>
+        </fieldset>
+        <div class="sumBox">
+          <p class="sumLine">التقدير الحالي: <b id="price2">$1,450</b> · <span id="days2">2 يوم</span></p>
+          <p class="sumNote">الأرقام أمثلة للعرض فقط. السعر النهائي بعد معاينة العربية في الورشة.</p>
+          <a class="btn wide" href="#ask" id="sendPick">ابعت الاختيار مع طلب الموعد</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">الخدمات</p>
+      <h2>إيه اللي بنعمله وبيبدأ من كام</h2>
+    </div>
+    <div class="tableWrap">
+      <table class="svc">
+        <thead><tr><th>الخدمة</th><th>التفاصيل</th><th>تبدأ من</th><th>المدة</th></tr></thead>
+        <tbody id="svcBody">
+          <tr><td>غسيل وتلميع خارجي</td><td>غسيل بضغط، تجفيف، وتلميع سريع للهياكل</td><td>$35</td><td>ساعة</td></tr>
+          <tr><td>تلميع عميق</td><td>إزالة الخطوط السطحية واستعادة اللمعة</td><td>$120</td><td>نفس اليوم</td></tr>
+          <tr><td>طلاء جزئي</td><td>رفرف أو باب أو كبوت مع مطابقة اللون</td><td>$260</td><td>يوم</td></tr>
+          <tr><td>طلاء كامل</td><td>اللون كامل بدرجة من اختيارك ونوع اللمعة</td><td>$1,450</td><td>2 يوم</td></tr>
+          <tr><td>حماية سيراميك</td><td>طبقة حماية فوق الطلاء بعد التلميع</td><td>$420</td><td>يوم</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">الأسعار أمثلة تحريرية بالدولار. بنأكد السعر بعد معاينة العربية وحجم الشغل.</p>
+  </div>
+</section>
+
+<section id="packs" class="packs">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">الباقات</p><h2>ثلاث باقات جاهزة</h2></div>
+    <div class="packGrid">
+      <article class="pack">
+        <h3>تلميع</h3><p class="pnum">$120</p>
+        <ul><li>غسيل بضغط</li><li>تلميع كامل</li><li>تنظيف داخلي سريع</li></ul>
+        <a class="btn ghost" href="#ask">استفسر</a>
+      </article>
+      <article class="pack hot">
+        <span class="tag">الأكثر طلبًا</span>
+        <h3>طلاء كامل</h3><p class="pnum">$1,450</p>
+        <ul><li>لون من اختيارك</li><li>لمعة لامع أو مطفي أو معدني</li><li>مطابقة لون الأجزاء</li><li>تلميع بعد الطلاء</li></ul>
+        <a class="btn" href="#ask">استفسر</a>
+      </article>
+      <article class="pack">
+        <h3>طلاء + حماية</h3><p class="pnum">$1,870</p>
+        <ul><li>طلاء كامل</li><li>حماية سيراميك</li><li>تلميع نهائي</li></ul>
+        <a class="btn ghost" href="#ask">استفسر</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">أسئلة</p><h2>أسئلة بتتكرر</h2></div>
+    <div class="acc" id="acc">
+      <div class="q"><button aria-expanded="false">الطلاء بياخد قد إيه؟<span>+</span></button><div class="a"><p>الطلاء الكامل يومين عمل مبدئيًا، والجزئي يوم. المدة النهائية بنأكدها بعد المعاينة.</p></div></div>
+      <div class="q"><button aria-expanded="false">أقدر أشوف اللون على عربيتي؟<span>+</span></button><div class="a"><p>المُهيّئ بيعرض المعاينة على شكل العربية في الصفحة. وفي الورشة بنعمل عيّنة صغيرة على جزء مخفي قبل الطلاء.</p></div></div>
+      <div class="q"><button aria-expanded="false">السعر ثابت؟<span>+</span></button><div class="a"><p>الأسعار على الصفحة أمثلة للعرض. السعر النهائي بيتحدد بعد معاينة العربية وحجم الخدوش أو الإصلاحات المطلوبة.</p></div></div>
+      <div class="q"><button aria-expanded="false">بتشتغلوا على أي موديل؟<span>+</span></button><div class="a"><p>أي عربية ركوب عادية. اكتب الموديل في طلب الموعد وإحنا نأكدلك.</p></div></div>
+      <div class="q"><button aria-expanded="false">إزاي أحجز؟<span>+</span></button><div class="a"><p>ابعت اسمك ووسيلة تواصل واختيارك من الفورم تحت، وبنرد عليك نحدد ميعاد الزيارة.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب موعد</p>
+      <h2>ابعت اختيارك ونرد عليك</h2>
+      <p class="lead small">الفورم استفسار وطلب موعد زيارة: اسمك ووسيلة تواصل، وإحنا بنرد عليك نحدد الميعاد. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">اختيارك الحالي: أسود ليلي · لامع · صغيرة</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" name="name" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" name="contact" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>موديل العربية<input type="text" name="car" id="fCar" placeholder="مثال: سيدان 2019"></label>
+      <label>ملاحظات<input type="text" name="note" id="fNote" placeholder="أي تفاصيل تحب تضيفها"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب الموعد</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>صقيل — ورشة طلاء وتلميع سيارات. الأسعار المعروضة أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب موعد</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
