@@ -295,6 +295,13 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 .pv-sheet.is-mobile .pv-if{width:390px;max-width:100%;height:70vh}
 @media(max-width:640px){.pv-note{display:none}.pv-if{height:64vh}.pv-bar{gap:6px;padding:8px}}
 </style>
+
+/* بحث الكتالوج */
+.cat-search{display:flex;gap:10px;align-items:center;margin:14px 0 4px;flex-wrap:wrap}
+.cat-q{flex:1;min-width:220px;padding:11px 14px;border:1px solid var(--line,#e3e8ee);border-radius:12px;font:inherit;font-size:14.5px;background:var(--card,#fff)}
+.cat-q:focus{outline:2px solid var(--accent,#0b6b4d);outline-offset:1px}
+.cat-n{font-size:12.5px;color:var(--ink,#5b6470);opacity:.8}
+.cat-empty{margin:10px 0;font-size:14px;color:var(--ink,#5b6470)}
 </head>
 <body>
 
@@ -1279,7 +1286,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 </div>
 </footer>
 
-<script src="preview.js?v=3" defer></script>
+<script src="preview.js?v=4" defer></script>
 <script src="counter.js?v=1" defer></script>
 </body>
 </html>

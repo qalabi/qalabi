@@ -33,6 +33,50 @@
   var tc = document.querySelector('.t-count');
   if (tc) tc.textContent = (window.__qlang === 'en' ? cards.length + ' templates' : cards.length + ' \u0642\u0648\u0627\u0644\u0628');
 
+
+  /* بحث في الكتالوج: الزائر بيدور على «مطعم» أو «عيادة» بدل ما يمر على ٢٣ كارت.
+     الفلترة على نص الكارت نفسه (الاسم والوصف والمميزات) — مفيش تصنيفات مخترعة. */
+  (function () {
+    var grid = document.querySelector('.grid3');
+    if (!grid) return;
+    var all = [].slice.call(grid.querySelectorAll('article.pkg'));
+    if (all.length < 6) return;
+    var bar = document.createElement('div');
+    bar.className = 'cat-search';
+    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off">' +
+      '<span class="cat-n" aria-live="polite"></span>';
+    var box = document.createElement('p');
+    box.className = 'cat-empty';
+    box.hidden = true;
+    grid.parentNode.insertBefore(bar, grid);
+    grid.parentNode.insertBefore(box, grid.nextSibling);
+    var q = bar.querySelector('.cat-q');
+    var n = bar.querySelector('.cat-n');
+    q.placeholder = (window.__qlang === 'en') ? 'Search templates: restaurant, clinic, store…' : '\u062f\u0648\u0631 \u0639\u0644\u0649 \u0642\u0627\u0644\u0628: \u0645\u0637\u0639\u0645\u060c \u0639\u064a\u0627\u062f\u0629\u060c \u0645\u062a\u062c\u0631\u2026';
+    box.textContent = (window.__qlang === 'en') ? 'No template matches that word.' : '\u0645\u0641\u064a\u0634 \u0642\u0627\u0644\u0628 \u0628\u064a\u0637\u0627\u0628\u0642 \u0627\u0644\u0643\u0644\u0645\u0629 \u062f\u064a.';
+    function norm(t) {
+      return String(t || '').toLowerCase()
+        .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+        .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+        .replace(/\u0649/g, '\u064a').replace(/\u0629/g, '\u0647')
+        .replace(/\s+/g, ' ');
+    }
+    var texts = all.map(function (c) { return norm(c.innerText); });
+    function apply() {
+      var v = norm(q.value).trim();
+      var shown = 0;
+      all.forEach(function (c, i) {
+        var ok = !v || texts[i].indexOf(v) >= 0;
+        c.hidden = !ok;
+        if (ok) shown++;
+      });
+      n.textContent = shown + ' / ' + all.length;
+      box.hidden = shown !== 0;
+    }
+    q.addEventListener('input', apply);
+    apply();
+  })();
+
   if (!cards.length) return;
 
   var ov = document.createElement('div');
