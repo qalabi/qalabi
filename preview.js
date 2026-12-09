@@ -28,6 +28,11 @@
     cards.push({ card: card, btn: b, name: name });
   });
 
+  /* عدد القوالب اللي عليها ديمو حي: بيتحسب من الصفحة نفسها، مش رقم مكتوب بإيد
+     (الرقم الثابت كان بيفضل غلط أول ما يتضاف قالب أو يتشال ديمو). */
+  var tc = document.querySelector('.t-count');
+  if (tc) tc.textContent = (window.__qlang === 'en' ? cards.length + ' templates' : cards.length + ' \u0642\u0648\u0627\u0644\u0628');
+
   if (!cards.length) return;
 
   var ov = document.createElement('div');
