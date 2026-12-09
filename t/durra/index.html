@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دُرة — قاعة مناسبات وأفراح</title>
+<meta name="description" content="دُرة: قاعة مناسبات وأفراح. شوف تقويم الشهر، اختار يوم، واعرف التفاصيل والسعر التقديري قبل الزيارة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a1730'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e2b96a'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="gem"></span>دُرة<small>قاعة مناسبات</small></a>
+    <nav class="nav">
+      <a href="#cal">التقويم</a>
+      <a href="#packs">الباقات</a>
+      <a href="#hall">القاعة</a>
+      <a href="#faq">أسئلة</a>
+      <a class="navcta" href="#ask">اطلب زيارة</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroGrid">
+    <div>
+      <p class="kicker">قاعة · تنظيم · ضيافة</p>
+      <h1>اختار اليوم<br>وشوف القاعة فاضية ولا محجوزة.</h1>
+      <p class="lede">تقويم الشهر قدامك: الأيام المتاحة والمحجوزة، وتفاصيل كل يوم من السعة والفترة والسعر التقديري. اختار يوم وابعت طلب زيارة.</p>
+      <div class="heroBtns">
+        <a class="btn" href="#cal">افتح التقويم</a>
+        <a class="btn ghost" href="#packs">الباقات</a>
+      </div>
+      <ul class="facts">
+        <li><b>220</b><span>مقعد</span></li>
+        <li><b>3</b><span>قاعات</span></li>
+        <li><b>فترتان</b><span>في اليوم</span></li>
+      </ul>
+    </div>
+    <div class="ornament" aria-hidden="true">
+      <svg viewBox="0 0 320 320">
+        <defs>
+          <radialGradient id="g1" cx="50%" cy="35%" r="65%">
+            <stop offset="0" stop-color="#e2b96a" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#2a1730" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="160" cy="150" r="120" fill="url(#g1)"/>
+        <g fill="none" stroke="#e2b96a" stroke-opacity=".5">
+          <circle cx="160" cy="150" r="86"/><circle cx="160" cy="150" r="62"/>
+          <path d="M160 40v40M160 220v40M50 150h40M230 150h40"/>
+          <path d="M96 86l26 26M224 214l-26-26M224 86l-26 26M96 214l26-26"/>
+        </g>
+        <circle cx="160" cy="150" r="34" fill="#e2b96a" fill-opacity=".85"/>
+      </svg>
+      <p class="ornNote">بيانات التقويم تجريبية للعرض</p>
+    </div>
+  </div>
+</section>
+
+<section id="cal" class="calSec">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">التقويم</p>
+      <h2>أيام الشهر على مين</h2>
+      <p>اضغط على أي يوم تشوف تفاصيله. الحالات للعرض فقط وبتتأكد من القاعة.</p>
+    </div>
+    <div class="calGrid">
+      <div class="calCard">
+        <div class="calTop">
+          <button class="navBtn" id="prev" type="button" aria-label="الشهر السابق">‹</button>
+          <strong id="monthLabel">ديسمبر 2026</strong>
+          <button class="navBtn" id="next" type="button" aria-label="الشهر التالي">›</button>
+        </div>
+        <div class="dow" id="dow"></div>
+        <div class="days" id="days"></div>
+        <div class="legend">
+          <span><i class="sw free"></i>متاح</span>
+          <span><i class="sw booked"></i>محجوز</span>
+          <span><i class="sw sel"></i>اختيارك</span>
+        </div>
+      </div>
+      <aside class="dayPanel" id="dayPanel">
+        <p class="dpKicker">اليوم المختار</p>
+        <h3 id="dpDate">اختار يوم من التقويم</h3>
+        <dl class="dpList">
+          <div><dt>الحالة</dt><dd id="dpStatus">—</dd></div>
+          <div><dt>القاعة</dt><dd id="dpRoom">—</dd></div>
+          <div><dt>السعة</dt><dd id="dpSeats">—</dd></div>
+          <div><dt>الفترة</dt><dd id="dpSlot">—</dd></div>
+          <div><dt>السعر التقديري</dt><dd id="dpPrice">—</dd></div>
+        </dl>
+        <p class="dpNote" id="dpNote">الأسعار أمثلة تحريرية بالدولار، والسعر النهائي بيتأكد مع القاعة.</p>
+        <div class="curRow">
+          <label for="cur">العملة</label>
+          <select id="cur">
+            <option value="USD" selected>$ USD</option>
+            <option value="EUR">€ EUR</option>
+            <option value="GBP">£ GBP</option>
+            <option value="AED">AED</option>
+            <option value="SAR">SAR</option>
+          </select>
+        </div>
+        <a class="btn wide" href="#ask" id="goAsk">اطلب زيارة في اليوم ده</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="packs" class="packs">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">الباقات</p><h2>ثلاث باقات للقاعة</h2></div>
+    <div class="packGrid">
+      <article class="pack">
+        <h3>قاعة صغيرة</h3><p class="pnum">$680</p>
+        <ul><li>حتى 80 مقعد</li><li>فترة واحدة</li><li>ترتيب أساسي للقاعة</li></ul>
+        <a class="btn ghost" href="#ask">استفسر</a>
+      </article>
+      <article class="pack hot">
+        <span class="tag">الأكثر طلبًا</span>
+        <h3>القاعة الكبيرة</h3><p class="pnum">$1,240</p>
+        <ul><li>حتى 220 مقعد</li><li>فترتان في اليوم</li><li>مدخل مستقل وغرفة تجهيز</li><li>ترتيب القاعة حسب الخطة</li></ul>
+        <a class="btn" href="#ask">استفسر</a>
+      </article>
+      <article class="pack">
+        <h3>قاعة + ضيافة</h3><p class="pnum">$1,860</p>
+        <ul><li>حتى 220 مقعد</li><li>ضيافة أساسية</li><li>غرفة تجهيز ومنسّق يوم</li></ul>
+        <a class="btn ghost" href="#ask">استفسر</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="hall" class="hall">
+  <div class="wrap hallGrid">
+    <div>
+      <p class="kicker">القاعة</p>
+      <h2>إيه اللي جوه المكان</h2>
+      <p class="lede">مساحة واحدة مقسومة على ثلاث قاعات، كل واحدة بمدخلها ومواعيدها. الصور الحقيقية بتتشاف في الزيارة.</p>
+    </div>
+    <ul class="specs">
+      <li><b>مدخل مستقل</b><span>لكل قاعة بابها</span></li>
+      <li><b>غرفة تجهيز</b><span>للعروسين أو المتحدثين</span></li>
+      <li><b>موقف</b><span>داخل الحوش</span></li>
+      <li><b>صوت وإضاءة</b><span>نظام أساسي مثبت</span></li>
+      <li><b>مطبخ تحضير</b><span>للمقدمين من خارج القاعة</span></li>
+      <li><b>مدخل متاح</b><span>منحدر ومداخل واسعة</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">أسئلة</p><h2>أسئلة بتتكرر</h2></div>
+    <div class="acc" id="acc">
+      <div class="q"><button aria-expanded="false">التقويم ده نهائي؟<span>+</span></button><div class="a"><p>لأ. التقويم للعرض، والحجز بيتأكد بعد الزيارة والاتفاق. بنحدّث التقويم عند كل تأكيد.</p></div></div>
+      <div class="q"><button aria-expanded="false">أقدر أشوف القاعة قبل ما أقرر؟<span>+</span></button><div class="a"><p>أيوه، الزيارة مجانية وبتبقى بموعد. ابعت طلبك من الفورم وبنرد عليك نحدد الميعاد.</p></div></div>
+      <div class="q"><button aria-expanded="false">السعر شامل إيه؟<span>+</span></button><div class="a"><p>القاعة والترتيب الأساسي والصوت والإضاءة. الضيافة والتصوير والتنسيق الخارجي بتتحسب لوحدها، والتفاصيل بتتكتب في العرض.</p></div></div>
+      <div class="q"><button aria-expanded="false">بتقبلوا مقدمين من بره؟<span>+</span></button><div class="a"><p>أيوه، فيه مطبخ تحضير للمقدمين من خارج القاعة، وشروط الدخول والوقت بتتفق قبل اليوم.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب زيارة</p>
+      <h2>ابعت اليوم اللي عاجبك</h2>
+      <p class="lede small">الفورم استفسار وطلب زيارة: اسمك ووسيلة تواصل واليوم، وبنرد عليك نحدد الميعاد. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">مفيش يوم مختار لسه.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>اليوم المطلوب<input type="text" id="fDate" placeholder="اختار يوم من التقويم"></label>
+      <label>عدد الضيوف (تقديري)<input type="text" id="fGuests" placeholder="مثال: 120"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب الزيارة</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>دُرة — قاعة مناسبات وأفراح. الأسعار والتقويم أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب زيارة</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
