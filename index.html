@@ -291,8 +291,8 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 .pv-x{border:0;background:transparent;font-size:22px;line-height:1;cursor:pointer;padding:0 6px;color:inherit}
 .pv-stage{flex:1;background:var(--canvas,#f4f6f8);display:flex;justify-content:center;padding:10px;overflow:auto}
 .pv-if{border:0;background:#fff;width:100%;height:70vh;border-radius:10px}
-.pv-stage.m{max-width:420px;margin:0 auto}
-.pv-stage.m .pv-if{width:390px;height:70vh}
+.pv-sheet.is-mobile .pv-stage{max-width:430px;margin:0 auto;width:100%}
+.pv-sheet.is-mobile .pv-if{width:390px;max-width:100%;height:70vh}
 @media(max-width:640px){.pv-note{display:none}.pv-if{height:64vh}.pv-bar{gap:6px;padding:8px}}
 </style>
 </head>
