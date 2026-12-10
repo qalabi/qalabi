@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مِنهاج — مركز تدريب مهني</title>
+<meta name="description" content="مِنهاج: مركز تدريب مهني. ابحث عن الدورة اللي تناسبك، شوف المواعيد والسعر، وابعت طلب تسجيل.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f4c5c'/%3E%3Cpath d='M8 22V10h16v12' stroke='%23e2725b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mk"></span>مِنهاج<small>مركز تدريب مهني</small></a>
+    <nav class="nav">
+      <a href="#find">الدورات</a>
+      <a href="#tracks">المسارات</a>
+      <a href="#how">إزاي بتمشي</a>
+      <a href="#faq">أسئلة</a>
+      <a class="navcta" href="#ask">اطلب تسجيل</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroIn">
+    <p class="kicker">دورات قصيرة · مجموعات صغيرة</p>
+    <h1>ابحث عن الدورة اللي تناسب شغلك.</h1>
+    <p class="lede">اكتب اسم الدورة أو المسار، والنتائج بتظهر وانت بتكتب. اختار دورة تشوف مواعيدها وعدد الجلسات والسعر التقديري.</p>
+    <div class="searchBox">
+      <label class="sr" for="q">ابحث عن دورة</label>
+      <input id="q" type="search" placeholder="ابحث: محاسبة، إكسل، تسويق…" autocomplete="off" aria-describedby="hint">
+      <button id="clear" type="button" aria-label="مسح البحث" hidden>×</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="تصفية بالمسار"></div>
+    <p class="hint" id="hint">اكتب حرفين على الأقل، أو اختار مسار من اللي فوق.</p>
+  </div>
+</section>
+
+<section id="find" class="find">
+  <div class="wrap findGrid">
+    <div class="listWrap">
+      <div class="listTop">
+        <strong id="count">9 دورات</strong>
+        <span class="listHint">استخدم ↑ ↓ للتنقل و Enter للاختيار</span>
+      </div>
+      <ul class="results" id="results" role="listbox" aria-label="نتائج البحث" tabindex="0"></ul>
+      <p class="empty" id="empty" hidden>مفيش دورة بالاسم ده. جرّب كلمة تانية أو اختار مسار.</p>
+    </div>
+    <aside class="detail" id="detail" aria-live="polite">
+      <p class="dKicker">الدورة المختارة</p>
+      <h3 id="dTitle">اختار دورة من النتائج</h3>
+      <p class="dDesc" id="dDesc">كل دورة ليها وصف قصير ومواعيد وسعر تقديري.</p>
+      <dl class="dList">
+        <div><dt>المسار</dt><dd id="dTrack">—</dd></div>
+        <div><dt>المستوى</dt><dd id="dLevel">—</dd></div>
+        <div><dt>المدة</dt><dd id="dWeeks">—</dd></div>
+        <div><dt>الجلسات</dt><dd id="dSessions">—</dd></div>
+        <div><dt>تبدأ</dt><dd id="dStart">—</dd></div>
+        <div><dt>السعر التقديري</dt><dd id="dPrice">—</dd></div>
+      </dl>
+      <div class="curRow">
+        <label for="cur">العملة</label>
+        <select id="cur">
+          <option value="USD" selected>$ USD</option>
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="AED">AED</option>
+          <option value="SAR">SAR</option>
+        </select>
+      </div>
+      <a class="btn wide" href="#ask" id="pickBtn">سجّل اهتمامك بالدورة</a>
+      <p class="dNote">الأسعار والمواعيد أمثلة تحريرية، وبنأكد المجموعة والموعد قبل التسجيل.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="tracks" class="tracks">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">المسارات</p><h2>أربع مسارات</h2></div>
+    <div class="trackGrid">
+      <article class="track"><h3>محاسبة</h3><p>من القيد الأول لحد التقارير الشهرية، بتمارين على ملفات جاهزة.</p><span>دورتان</span></article>
+      <article class="track"><h3>تحليل</h3><p>إكسل للتقارير وأساسيات تحليل البيانات، بملفات تشتغل عليها في الجلسة.</p><span>دورتان</span></article>
+      <article class="track"><h3>تسويق</h3><p>تسويق رقمي وكتابة محتوى، بخطة تنفيذ بتطلع من آخر جلسة.</p><span>دورتان</span></article>
+      <article class="track"><h3>مهارات</h3><p>العرض والتقديم وخدمة العملاء، بتدريب عملي ومتابعة بعد الدورة.</p><span>دورتان</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إزاي بتمشي</p><h2>ثلاث خطوات</h2></div>
+    <ol class="steps">
+      <li><b>اختار الدورة</b><span>من البحث أو من المسار، وشوف المواعيد والسعر.</span></li>
+      <li><b>ابعت طلب تسجيل</b><span>اسمك ووسيلة تواصل، وبنرد عليك نأكد المجموعة والموعد.</span></li>
+      <li><b>ابدأ</b><span>ملفات الجلسات بتوصل قبل أول لقاء، والمجموعة صغيرة.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">أسئلة</p><h2>أسئلة بتتكرر</h2></div>
+    <div class="acc" id="acc">
+      <div class="q"><button aria-expanded="false">الدورات أونلاين ولا حضوري؟<span>+</span></button><div class="a"><p>الاتنين متاحين حسب الدورة. المواعيد المكتوبة في تفاصيل كل دورة بتوضح الشكل، وبنأكد معاك قبل التسجيل.</p></div></div>
+      <div class="q"><button aria-expanded="false">محتاج خبرة قبل الدورة؟<span>+</span></button><div class="a"><p>كل دورة مكتوب عليها المستوى. دورات المبتدئين بتبدأ من الصفر، والمتقدم بيبدأ بمراجعة سريعة.</p></div></div>
+      <div class="q"><button aria-expanded="false">السعر شامل إيه؟<span>+</span></button><div class="a"><p>الجلسات وملفات التمارين والمتابعة بعد الدورة. مفيش رسوم تانية مخفية، وأي إضافة بتتكتب قبل التسجيل.</p></div></div>
+      <div class="q"><button aria-expanded="false">فيه شهادة؟<span>+</span></button><div class="a"><p>بتوصلك ورقة حضور ونتيجة التمارين. إحنا مركز تدريب مستقل، ومش بنعرض شهادة معتمدة من جهة تانية.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب تسجيل</p>
+      <h2>ابعت اختيارك</h2>
+      <p class="lede small">الفورم طلب تسجيل واستفسار: اسمك ووسيلة تواصل والدورة، وبنرد عليك نأكد الموعد. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">مفيش دورة مختارة لسه.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الدورة<input type="text" id="fCourse" placeholder="اختار دورة من النتائج"></label>
+      <label>ملاحظات<input type="text" id="fNote" placeholder="أي تفاصيل تحب تضيفها"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب التسجيل</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مِنهاج — مركز تدريب مهني. الأسعار والمواعيد أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب تسجيل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
