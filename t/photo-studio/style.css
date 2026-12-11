@@ -139,7 +139,7 @@ table.cmp tr.diff td.lbl{color:var(--accent);font-weight:800}
 .lbNav{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .lbNav button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer;font-family:inherit}
 .lbNav button:hover{border-color:var(--accent)}
-#lbCount{font-size:.85rem;color:var(--muted)}
+#lbCount{font-size:.85rem;color:var(--muted);unicode-bidi:isolate}
 .lbClose{position:absolute;inset-inline-end:10px;top:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(19,26,36,.75);color:#fff;font-size:1.2rem;line-height:1;cursor:pointer}
 
 @media (max-width:1024px){
