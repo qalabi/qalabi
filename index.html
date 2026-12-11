@@ -302,6 +302,17 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 @media(max-width:640px){.cat-search{gap:8px}.cat-q{min-width:0;font-size:16px}}
 </style>
 
+<style>
+#request .inq{max-width:560px;margin:0 auto;display:grid;gap:12px}
+#request .inq-row{display:grid;gap:6px}
+#request .inq-row label{font-size:14px;font-weight:700}
+#request .inq-row input,#request .inq-row select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #d8d2c4;border-radius:12px;background:#fff;color:inherit;width:100%}
+#request .inq-btn{font:inherit;font-size:16px;font-weight:700;padding:14px 18px;border:0;border-radius:12px;background:#1f4a37;color:#fff;cursor:pointer}
+#request .inq-btn[disabled]{opacity:.6;cursor:default}
+#request .inq-msg{margin:0;font-size:14px;min-height:20px}
+#request .inq-msg.ok{color:#0c6b4b}
+#request .inq-msg.err{color:#a3261c}
+</style>
 </head>
 <body>
 
@@ -883,7 +894,33 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     </div>
   </section>
 
-  <section id="websites">
+    <section id="request">
+    <div class="wrap">
+      <p class="sec-label">00 — استفسار</p>
+      <div class="sec-head">
+        <h2>عايز القالب؟</h2>
+        <p>ابعت اسمك ووسيلة تواصل، واختار القالب اللي عاجبك. بنرد عليك نجاوب على أي سؤال — مفيش دفع ولا شراء على الصفحة دي.</p>
+      </div>
+      <form id="inqForm" class="inq" novalidate>
+        <div class="inq-row">
+          <label for="inqName">اسمك</label>
+          <input id="inqName" name="name" type="text" autocomplete="name" maxlength="80" required>
+        </div>
+        <div class="inq-row">
+          <label for="inqContact">إيميلك أو رقم واتساب</label>
+          <input id="inqContact" name="contact" type="text" autocomplete="email" inputmode="email" maxlength="120" required>
+        </div>
+        <div class="inq-row">
+          <label for="inqTpl">القالب</label>
+          <select id="inqTpl" name="template"></select>
+        </div>
+        <button type="submit" class="inq-btn">ابعت استفسارك</button>
+        <p class="inq-msg" id="inqMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+<section id="websites">
     <div class="wrap">
       <p class="sec-label">01 — قوالب مواقع</p>
       <div class="sec-head">
@@ -1336,5 +1373,33 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 
 <script src="preview.js?v=4" defer></script>
 <script src="counter.js?v=1" defer></script>
+<script>
+/* استفسار القالب: صف في قاعدة البيانات، من غير أي بريد ظاهر على الصفحة */
+(function(){
+  var f=document.getElementById('inqForm'); if(!f) return;
+  var SB='https://looepytttvyowhtenmnp.supabase.co';
+  var KEY='sb_publishable_plh7kOsXIUyhygzfOLwrGA_udznt6Df';
+  var name=document.getElementById('inqName'),contact=document.getElementById('inqContact'),tpl=document.getElementById('inqTpl'),msg=document.getElementById('inqMsg'),btn=f.querySelector('.inq-btn');
+  function tx(en,ar){ return (window.__qlang==='en')?en:ar; }
+  function add(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; tpl.appendChild(o); }
+  try{
+    document.querySelectorAll('#ready h3, #websites h3, #resources h3').forEach(function(h){ var t=(h.textContent||'').trim(); if(t) add(t); });
+    add(tx('Not sure yet','مش متأكد لسه'));
+  }catch(e){}
+  function say(t,cls){ msg.textContent=t; msg.className='inq-msg'+(cls?' '+cls:''); }
+  f.addEventListener('submit',function(e){
+    if(e&&e.preventDefault)e.preventDefault();
+    var n=(name.value||'').trim(), c=(contact.value||'').trim(), t=tpl.value||'';
+    if(!n){ say(tx('Enter your name.','اكتب اسمك.'),'err'); name.focus(); return; }
+    if(!c || !(/[^\s@]+@[^\s@]+\.[^\s@]{2,}/.test(c) || /^[+0-9()\-\s]{7,}$/.test(c))){ say(tx('Enter a valid email or WhatsApp number.','اكتب إيميل أو رقم واتساب صحيح.'),'err'); contact.focus(); return; }
+    say(tx('Saving your details…','بنحفظ بياناتك…'),'');
+    btn.disabled=true;
+    fetch(SB+'/rest/v1/madar_enquiries',{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY,Authorization:'Bearer '+KEY,Prefer:'return=minimal'},
+      body:JSON.stringify({name:n.slice(0,80),contact:c.slice(0,120),message:('قالب: '+t).slice(0,1200),handled:false,created_at:new Date().toISOString()})})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); say(tx('We got your request. We will reply by email.','وصلنا طلبك. هنرد عليك على الإيميل.'),'ok'); btn.textContent=tx('Registered ✓','اتسجّل ✓'); f.reset(); })
+    .catch(function(){ btn.disabled=false; say(tx('Something went wrong. Please try again in a moment.','حصلت مشكلة، جرّب تاني بعد شوية.'),'err'); });
+  });
+})();
+</script>
 </body>
 </html>
