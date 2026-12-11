@@ -86,7 +86,7 @@
     $('lbArt').className = 'lbArt ' + w.tone;
     $('lbTitle').textContent = w.t;
     $('lbMeta').textContent = w.k + ' · ' + w.d;
-    $('lbCount').textContent = (state.lbIndex + 1) + ' / ' + list.length;
+    $('lbCount').textContent = (state.lbIndex + 1) + ' من ' + list.length;
   }
 
   function stepLb(d) {
