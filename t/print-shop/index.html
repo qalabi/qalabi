@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حرف — مطبعة</title>
+<meta name="description" content="حرف: مطبعة بطاقات وبوسترات وستيكرز. اختار النوع والمقاس والكمية، وشوف سعر الوحدة والإجمالي قبل ما تبعت الطلب.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a1a1a'/%3E%3Cpath d='M9 10h14v5H9z' fill='%23b3382c'/%3E%3Cpath d='M11 17h10v7H11z' fill='%23fffdf7'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mk"></span>حرف<small>مطبعة</small></a>
+    <nav class="nav">
+      <a href="#job">احسب</a>
+      <a href="#tiers">الكميات</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a class="navcta" href="#ask">اطلب</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroIn">
+    <p class="kicker">بطاقات · بوسترات · ستيكرز · فلايرز</p>
+    <h1>اعرف سعر الطبعة قبل ما تسأل.</h1>
+    <p class="lede">اختار النوع والمقاس والورق، حرّك الكمية، والسعر بيتحسب قدامك — سعر الوحدة والخصم والإجمالي. الطلب في آخر الصفحة، والدفع مش على الموقع.</p>
+    <div class="heroBtns">
+      <a class="btn" href="#job">ابدأ الحساب</a>
+      <a class="btn ghost" href="#tiers">شوف خصم الكميات</a>
+    </div>
+  </div>
+</section>
+
+<section id="job" class="job">
+  <div class="wrap jobGrid">
+    <div class="controls">
+      <div class="ctl">
+        <span class="ctlLbl">نوع المطبوع</span>
+        <div class="seg" id="types" role="group" aria-label="نوع المطبوع"></div>
+      </div>
+      <div class="ctl two">
+        <label class="ctlLbl" for="size">المقاس</label>
+        <select id="size"></select>
+        <label class="ctlLbl" for="paper">الورق</label>
+        <select id="paper"></select>
+      </div>
+      <div class="ctl">
+        <div class="ctlRow">
+          <span class="ctlLbl">الكمية</span>
+          <output id="qtyOut" for="qty" dir="ltr">100</output>
+        </div>
+        <input type="range" id="qty" min="100" max="5000" step="50" value="100" aria-label="الكمية">
+        <div class="ticks" id="ticks" aria-hidden="true"></div>
+      </div>
+      <div class="ctl">
+        <span class="ctlLbl">تشطيب</span>
+        <div class="fin" id="fin"></div>
+      </div>
+    </div>
+
+    <aside class="docket">
+      <div class="dHead">
+        <strong>بند الطلب</strong>
+        <span id="dType" class="dType">—</span>
+      </div>
+      <div class="preview" id="preview"><span id="previewLbl">9 × 5 سم</span></div>
+      <dl class="dList">
+        <div><dt>المقاس</dt><dd id="dSize">—</dd></div>
+        <div><dt>الورق</dt><dd id="dPaper">—</dd></div>
+        <div><dt>الكمية</dt><dd id="dQty" dir="ltr">—</dd></div>
+        <div><dt>التشطيب</dt><dd id="dFin">—</dd></div>
+        <div><dt>مدة التنفيذ</dt><dd id="dDays">—</dd></div>
+      </dl>
+      <div class="prices">
+        <div class="pRow"><span>سعر الوحدة</span><b id="pUnit" dir="ltr">—</b></div>
+        <div class="pRow"><span>خصم الكمية</span><b id="pDisc" dir="ltr">—</b></div>
+        <div class="pRow tot"><span>الإجمالي التقديري</span><b id="pTotal" dir="ltr">—</b></div>
+      </div>
+      <div class="curRow">
+        <label for="cur">العملة</label>
+        <select id="cur">
+          <option value="USD" selected>$ USD</option>
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="AED">AED</option>
+          <option value="SAR">SAR</option>
+        </select>
+      </div>
+      <button class="btn wide" id="go" type="button">كمّل الطلب</button>
+    </aside>
+  </div>
+</section>
+
+<section id="tiers" class="tiers">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">خصم الكميات</p>
+      <h2>كل ما تزيد الكمية، سعر الوحدة يقل</h2>
+      <p class="secLede">الجدول بيتغيّر مع نوع المطبوع اللي مختاره فوق، والصف الملوّن هو الشريحة اللي الكمية بتاعتك فيها.</p>
+    </div>
+    <div class="tableWrap">
+      <table class="tiersT" id="tiersT">
+        <thead><tr><th>الكمية</th><th>خصم</th><th>سعر الوحدة</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="fineNote">الأسعار تقديرية للعرض، وبتتأكد على الفاتورة قبل التنفيذ. الحد الأدنى للطلب ١٠٠ نسخة.</p>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إزاي بنشتغل</p><h2>ثلاث خطوات</h2></div>
+    <ol class="steps">
+      <li><b>احسب الطلب</b><span>اختار النوع والكمية وشوف السعر التقديري.</span></li>
+      <li><b>ابعت الطلب</b><span>اسمك ووسيلة تواصل والملف لو جاهز، وبنرد عليك نأكد التفاصيل.</span></li>
+      <li><b>الاستلام</b><span>بنأكد الملف قبل الطباعة، والدفع عند الاستلام في المطبعة.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب</p>
+      <h2>ابعت تفاصيل الطلب</h2>
+      <p class="lede small">الفورم طلب واستفسار: بنأكد المقاس والورق والكمية والسعر على وسيلة التواصل اللي تكتبها. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">الطلب الحالي هيظهر هنا لما تحسبه فوق.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الطلب<input type="text" id="fSpec" placeholder="بيتكتب لوحده من الحاسبة" readonly></label>
+      <label>ملاحظات<input type="text" id="fNote" placeholder="الملف جاهز؟ مقاس خاص؟ أي تفاصيل"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الطلب</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>حرف — مطبعة. الأسعار والمدد أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
