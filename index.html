@@ -108,13 +108,13 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
   .badge.soon{background:var(--warm-soft);color:#c23d22}
   .pkg .for{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.65}
   .price{display:flex;align-items:baseline;gap:9px;padding:11px 0;border-block:1px solid var(--line)}
-  .price .egp{font-size:24px;font-weight:800;letter-spacing:-.5px}
+  .price .local-price{font-size:24px;font-weight:800;letter-spacing:-.5px}
 
   .cur{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 4px}
   .cur .cur-l{font-size:13.5px;color:var(--ink-3);margin-inline-end:4px}
   .cur button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;font:inherit;font-size:13px;cursor:pointer}
   .cur button.on{background:var(--ink,#111);color:#fff;border-color:var(--ink,#111)}
-  .price .egp:empty{display:none}
+  .price .local-price:empty{display:none}
   .price .usd{font-size:13.5px;color:var(--ink-3)}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
   .chips li{font-size:12px;color:var(--ink-2);background:var(--canvas);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
@@ -267,7 +267,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     .pkg .body{padding:13px 13px 15px;gap:9px}
     .pkg h3{font-size:16.5px}
     .pkg .for{font-size:13.5px;line-height:1.6}
-    .price .egp{font-size:20px}
+    .price .local-price{font-size:20px}
     .block ul{font-size:13.5px;line-height:1.6}
   }
 </style>
@@ -422,7 +422,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لشركة عمرة أو حج: جدول رحلات، برنامج يوم بيوم، وحاسبة تكلفة تحسب السعر قبل ما العميل يسأل.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -447,7 +447,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمكتب سفريات أو منظم رحلات: باقات بأسعارها، فلترة بالميزانية، وفورم عرض سعر.</p>
             <div class="price">
-              <span class="egp" data-usd="35"></span>
+              <span class="local-price" data-usd="35"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -472,7 +472,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لاستوديو فيديو: أعمال بفلترة، خدمات، أسعار مكتوبة، وطلب عرض سعر في دقيقة.</p>
             <div class="price">
-              <span class="egp" data-usd="52"></span>
+              <span class="local-price" data-usd="52"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -497,7 +497,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمصوّر أو استوديو: حاسبة تعرض السعر بندًا بندًا مع مدة التسليم وحدود ما يشمله السعر.</p>
             <div class="price">
-              <span class="egp" data-usd="22"></span>
+              <span class="local-price" data-usd="22"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -522,7 +522,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لخدمة محتوى شهري: خط إنتاج بأربع محطات، باقات بمبدّل، وحجز جلسة تخطيط من الصفحة.</p>
             <div class="price">
-              <span class="egp" data-usd="44"></span>
+              <span class="local-price" data-usd="44"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -547,7 +547,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لصانع محتوى: ملف إعلامي بأرقام الجمهور، قائمة أسعار، حملات سابقة، وحجز حملة.</p>
             <div class="price">
-              <span class="egp" data-usd="30"></span>
+              <span class="local-price" data-usd="30"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -572,7 +572,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لعيادة أو مركز طبي: خدمات بفلترة تخصص، أطباء، مواعيد مع حالة مفتوح دلوقتي، وطلب موعد.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -597,7 +597,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمطعم: قائمة طعام بفلترة وبحث، مواعيد مع حالة مفتوح دلوقتي، وطلب حجز طاولة.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -622,7 +622,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمدرسة أو مركز تعليمي: برامج بفلترة مرحلة، المعلمون، مواعيد الدوام، وطلب زيارة.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -647,7 +647,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمكتب محاماة: مجالات عمل بفلترة، الفريق، مواعيد المكتب، وطلب استشارة.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -672,7 +672,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لصالون تجميل أو حلاقة: خدمات بفلترة، الفريق، مواعيد العمل، وطلب موعد.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -697,7 +697,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمجلة سفر أو مدوّنة وجهات أو كاتب أدلة: صفحات هادية، نص طويل مقروء، وبحث عن وجهة بدل قوائم تابات.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -722,7 +722,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمقاول تشطيبات أو مصمم ديكور: العميل يحسب تقدير التكلفة بنفسه قبل ما تزوره.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -746,7 +746,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لنادٍ رياضي أو استوديو لياقة: جدول حصص أسبوعي، حجز مكان في الحصة، وباقات شهرية وسنوية.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -772,7 +772,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمكتب عقارات أو وسيط وحدات: معروضات بفلترة بالنوع والغرف والميزانية، وحاسبة قسط شهرية لكل وحدة.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -796,7 +796,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لورشة طلاء وتلميع أو مركز تجهيز سيارات: العميل يختار اللون ونوع اللمعة وحجم العربية ويشوف التقدير قبل ما يزور.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -820,7 +820,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لقاعة أفراح أو مناسبات: تقويم شهر بالحالة لكل يوم، ولوحة تفاصيل بالسعة والفترة والسعر التقديري، وطلب زيارة.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -844,7 +844,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمركز تدريب أو أكاديمية صغيرة: بحث فوري في الدورات، تصفية بالمسار، ولوحة تفاصيل بالمواعيد وعدد الجلسات والسعر التقديري، وطلب تسجيل.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -868,7 +868,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لاستوديو تصوير أو مصوّر مستقل: معرض أعمال بفلترة، لوحة عرض كبيرة لكل عمل، ومقارنة باقتين على نفس البنود، وطلب حجز.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -892,7 +892,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لنادي بادل أو ملاعب مستأجرة: شبكة حجز بالساعة لكل ملعب، الخانة المحجوزة مقفولة، والسعر بيتجمع وانت بتختار، مع طلب حجز.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -916,7 +916,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمطبعة أو مكتبة: حاسبة بتعرض سعر الوحدة والخصم والإجمالي وانت بتختار النوع والمقاس والورق والكمية، وجدول خصم كميات، وطلب.</p>
             <div class="price">
-              <span class="egp" data-usd="40"></span>
+              <span class="local-price" data-usd="40"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -989,7 +989,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لسلعة لها رقم أو مقاس: قطع غيار، عدد وأدوات، مستلزمات.</p>
             <div class="price">
-              <span class="egp" data-usd="35"></span>
+              <span class="local-price" data-usd="35"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -1027,7 +1027,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">متجر ملابس أو براند: كتالوج تصاميم، كارت منتج، ومقاسات.</p>
             <div class="price">
-              <span class="egp" data-usd="65"></span>
+              <span class="local-price" data-usd="65"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -1065,7 +1065,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">كروب قراءة أو منتدى: كتاب الشهر، اقتباسات برقم الصفحة، ونقاش تحتها.</p>
             <div class="price">
-              <span class="egp" data-usd="44"></span>
+              <span class="local-price" data-usd="44"></span>
             </div>
             <ul class="chips">
               <li>صفحة واحدة</li>
@@ -1124,7 +1124,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">أي حد بيبيع منتج أو خدمة ومحتاج مستندات مرتبة من أول يوم.</p>
             <div class="price">
-              <span class="egp" data-usd="8"></span>
+              <span class="local-price" data-usd="8"></span>
             </div>
             <ul class="chips">
               <li>4 مستندات</li>
@@ -1156,7 +1156,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">لمين بيبيع منتجات وعايز يعرف سعر البيع الصح ومخزونه فاضل منه كام.</p>
             <div class="price">
-              <span class="egp" data-usd="12"></span>
+              <span class="local-price" data-usd="12"></span>
             </div>
             <ul class="chips">
               <li>شيت واحد</li>
@@ -1188,7 +1188,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
             </div>
             <p class="for">براند صغير عايز حساب مرتب من غير ما يدفع لمصمم كل بوست.</p>
             <div class="price">
-              <span class="egp" data-usd="17"></span>
+              <span class="local-price" data-usd="17"></span>
             </div>
             <ul class="chips">
               <li>20 قالب</li>
@@ -1319,10 +1319,10 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     return SYM[cur]+v.toLocaleString('en-US');
   }
   function render(){
-    document.querySelectorAll('.egp[data-usd]').forEach(function(s){s.textContent=fmt(s.dataset.usd);});
+    document.querySelectorAll('.local-price[data-usd]').forEach(function(s){s.textContent=fmt(s.dataset.usd);});
     document.querySelectorAll('#b-item option[data-usd]').forEach(function(o){o.textContent=(window.__qlang==='en'&&o.dataset.en)?o.dataset.en:o.dataset.n;});
     document.querySelectorAll('article.pkg').forEach(function(a){
-      var f=a.querySelector('form.int'),p=a.querySelector('.egp[data-usd]');
+      var f=a.querySelector('form.int'),p=a.querySelector('.local-price[data-usd]');
       if(f&&p){var nm=(f.getAttribute('data-name')||f.getAttribute('data-pkg')).split(' — ')[0];f.setAttribute('data-name',nm);f.setAttribute('data-pkg',nm+' — '+p.textContent+' ('+cur+')');}
     });
     document.querySelectorAll('#cur button').forEach(function(b){b.classList.toggle('on',b.dataset.c===cur);});
