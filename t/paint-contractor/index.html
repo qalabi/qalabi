@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دِهان — دهانات وديكور</title>
+<meta name="description" content="دِهان: مقاول دهانات داخلية وخارجية. شوف فرق الدهان قبل وبعد، اختار اللون، واطلب معاينة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f4f3f'/%3E%3Crect x='7' y='9' width='8' height='14' rx='2' fill='%23b96a3a'/%3E%3Crect x='18' y='12' width='7' height='11' rx='2' fill='%23f4efe4'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mk"></span>دِهان<small>دهانات وديكور</small></a>
+    <nav class="nav">
+      <a href="#compare">قبل وبعد</a>
+      <a href="#rates">الأسعار</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a class="navcta" href="#ask">اطلب معاينة</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroGrid">
+    <div class="heroCopy">
+      <p class="kicker">دهانات داخلية وخارجية</p>
+      <h1>شوف الفرق قبل ما تختار اللون.</h1>
+      <p class="lede">اسحب الفاصل بين الصورتين تشوف الحيط قبل وبعد، واختار لون من اللي تحت — الدهان بيتغيّر قدامك. ولما تعرف اللي عاجبك، ابعت طلب معاينة.</p>
+      <div class="heroBtns">
+        <a class="btn" href="#compare">جرّب المقارنة</a>
+        <a class="btn ghost" href="#rates">شوف الأسعار</a>
+      </div>
+    </div>
+    <div class="heroArt" aria-hidden="true">
+      <div class="swatchCard"><span>قبل</span><div class="mini before"></div></div>
+      <div class="swatchCard"><span>بعد</span><div class="mini after"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="compare" class="compare">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">قبل وبعد</p>
+      <h2>اسحب وشوف الفرق</h2>
+      <p class="secLede">اسحب الفاصل أو استخدم سهم الكيبورد، واللون بيتغيّر لما تختار من الباليتة.</p>
+    </div>
+
+    <div class="ba" id="ba">
+      <div class="room before" id="roomBefore">
+        <div class="wall"></div>
+        <div class="floor"></div>
+        <div class="window"></div>
+        <div class="sofa"></div>
+        <div class="lamp"></div>
+        <div class="crack c1"></div>
+        <div class="crack c2"></div>
+      </div>
+      <div class="room after" id="roomAfter">
+        <div class="wall" id="afterWall"></div>
+        <div class="floor"></div>
+        <div class="window"></div>
+        <div class="sofa"></div>
+        <div class="lamp"></div>
+      </div>
+      <span class="tag tagR">بعد</span>
+      <span class="tag tagL">قبل</span>
+      <div class="handle" id="handle"><span></span></div>
+      <input type="range" id="split" min="0" max="100" value="50" step="1" aria-label="مقارنة قبل وبعد">
+    </div>
+
+    <div class="pickerRow">
+      <div class="palette" id="palette" role="group" aria-label="اختيار لون الدهان"></div>
+      <p class="pickNow" id="pickNow">اللون المختار: عاجي دافئ</p>
+    </div>
+
+    <div class="rooms" id="rooms" role="group" aria-label="نوع الغرفة"></div>
+  </div>
+</section>
+
+<section id="rates" class="rates">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">الأسعار</p>
+      <h2>سعر المتر حسب الشغل</h2>
+      <p class="secLede">الأسعار تقديرية للمتر المربع، وبتتأكد بعد المعاينة.</p>
+    </div>
+    <div class="tableWrap">
+      <table class="ratesT">
+        <thead><tr><th>الشغل</th><th>بيشمل</th><th>سعر المتر</th></tr></thead>
+        <tbody id="ratesBody"></tbody>
+      </table>
+    </div>
+    <div class="curRow">
+      <label for="cur">العملة</label>
+      <select id="cur">
+        <option value="USD" selected>$ USD</option>
+        <option value="EUR">€ EUR</option>
+        <option value="GBP">£ GBP</option>
+        <option value="AED">AED</option>
+        <option value="SAR">SAR</option>
+      </select>
+      <span class="curNote">التحويل تقديري، والفاتورة بالدولار.</span>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إزاي بنشتغل</p><h2>ثلاث خطوات</h2></div>
+    <ol class="steps">
+      <li><b>معاينة</b><span>بنشوف المكان ونقيس المساحة ونظبط اللون.</span></li>
+      <li><b>عرض سعر مكتوب</b><span>البنود والمساحة والسعر والمدة، مفيش مفاجآت بعد كده.</span></li>
+      <li><b>التنفيذ</b><span>تغطية وتأسيس ودهان، والتسليم بعد المراجعة معاك.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب معاينة</p>
+      <h2>ابعت تفاصيل المكان</h2>
+      <p class="lede small">الفورم طلب معاينة واستفسار: بنرد عليك نحدد ميعاد نشوف المكان. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">اللون المختار هيظهر هنا.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>اللون المختار<input type="text" id="fColor" placeholder="بيتكتب لوحده من الباليتة" readonly></label>
+      <label>ملاحظات<input type="text" id="fNote" placeholder="المساحة، عدد الغرف، أي تفاصيل"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب المعاينة</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>دِهان — دهانات وديكور. الأسعار أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب معاينة</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
