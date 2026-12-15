@@ -25,3 +25,7 @@
 body{font-family:'Fraunces','Amiri',Georgia,serif}
 .brand .logo-mark{width:28px;height:28px;flex:0 0 28px}
 .brand .mark{font-family:'Fraunces','Amiri',Georgia,serif;font-weight:700}
+/* الاسم يتبدّل مع اللغة: قالبي / Qalabi */
+.brand .mark .q-en{display:none}
+html[lang="en"] .brand .mark .q-ar{display:none}
+html[lang="en"] .brand .mark .q-en{display:inline}
