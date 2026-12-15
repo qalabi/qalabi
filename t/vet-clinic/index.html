@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رَفِيق — عيادة بيطرية</title>
+<meta name="description" content="رَفِيق: عيادة بيطرية للقطط والكلاب والطيور. جاوب تلات أسئلة، اعرف الخدمة المناسبة، وابعت طلب موعد.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b4a6f'/%3E%3Ccircle cx='12' cy='13' r='3' fill='%23f3e6c8'/%3E%3Ccircle cx='20' cy='13' r='3' fill='%23f3e6c8'/%3E%3Cpath d='M16 18c3 0 5 2 5 4s-2 3-5 3-5-1-5-3 2-4 5-4z' fill='%23f3e6c8'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mk"></span>رَفِيق<small>عيادة بيطرية</small></a>
+    <nav class="nav">
+      <a href="#triage">شخّص</a>
+      <a href="#services">الخدمات</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a class="navcta" href="#ask">احجز موعد</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroIn">
+    <p class="kicker">قطط · كلاب · طيور · حيوانات صغيرة</p>
+    <h1>قولنا إيه اللي مقلقك، وإحنا نقولك محتاج إيه.</h1>
+    <p class="lede">جاوب تلات أسئلة قصيرة، وهتطلعلك الخدمة المناسبة ونطاق السعر ومدة الزيارة — وتقدر تبعت طلب موعد على طول.</p>
+    <div class="heroBtns">
+      <a class="btn" href="#triage">ابدأ الأسئلة</a>
+      <a class="btn ghost" href="#services">شوف الخدمات</a>
+    </div>
+  </div>
+</section>
+
+<section id="triage" class="triage">
+  <div class="wrap triageGrid">
+    <div class="quiz" id="quiz">
+      <div class="qHead">
+        <span class="qStep" id="qStep">سؤال 1 من 3</span>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+      </div>
+      <h2 class="qTitle" id="qTitle">—</h2>
+      <div class="opts" id="opts" role="group" aria-label="اختر إجابة"></div>
+      <div class="qFoot">
+        <button class="btn ghost small" id="qBack" type="button">رجوع</button>
+        <button class="linkBtn" id="qReset" type="button">ابدأ من جديد</button>
+      </div>
+    </div>
+
+    <aside class="result" id="result" aria-live="polite">
+      <p class="rKicker">النتيجة</p>
+      <h3 id="rService">جاوب الأسئلة وهتظهر الخدمة المناسبة</h3>
+      <p class="rDesc" id="rDesc">الخدمة ونطاق السعر ومدة الزيارة بيظهروا هنا.</p>
+      <dl class="rList">
+        <div><dt>نطاق السعر</dt><dd id="rPrice" dir="ltr">—</dd></div>
+        <div><dt>مدة الزيارة</dt><dd id="rTime">—</dd></div>
+        <div><dt>الأولوية</dt><dd><span class="badge" id="rBadge">—</span></dd></div>
+      </dl>
+      <div class="curRow">
+        <label for="cur">العملة</label>
+        <select id="cur">
+          <option value="USD" selected>$ USD</option>
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="AED">AED</option>
+          <option value="SAR">SAR</option>
+        </select>
+      </div>
+      <button class="btn wide" id="rGo" type="button" disabled>احجز الموعد ده</button>
+      <p class="rNote">التشخيص هنا إرشادي بس — الطبيب بيقرر بعد الكشف.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">الخدمات</p>
+      <h2>اللي بنعمله في العيادة</h2>
+      <p class="secLede">الأسعار نطاقات تقديرية، وبتتأكد بعد الكشف.</p>
+    </div>
+    <div class="tableWrap">
+      <table class="servT">
+        <thead><tr><th>الخدمة</th><th>بتشمل</th><th>نطاق السعر</th></tr></thead>
+        <tbody id="servBody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إزاي بنشتغل</p><h2>ثلاث خطوات</h2></div>
+    <ol class="steps">
+      <li><b>جاوب الأسئلة</b><span>تلات أسئلة قصيرة توصلك للخدمة المناسبة.</span></li>
+      <li><b>ابعت طلب موعد</b><span>اسمك ووسيلة تواصل، وبنرد عليك نأكد الميعاد.</span></li>
+      <li><b>الزيارة</b><span>الكشف والطبيب بيحدد الخطة والسعر قبل أي حاجة.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب موعد</p>
+      <h2>ابعت تفاصيل الحالة</h2>
+      <p class="lede small">الفورم طلب موعد واستفسار: بنرد عليك على نفس وسيلة التواصل نأكد الميعاد. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">مفيش خدمة مختارة لسه — ابدأ من الأسئلة فوق.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الخدمة<input type="text" id="fService" placeholder="بتتكتب لوحدها من الأسئلة" readonly></label>
+      <label>ملاحظات<input type="text" id="fNote" placeholder="نوع الحيوان، العمر، أي تفاصيل"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب الموعد</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>رَفِيق — عيادة بيطرية. الأسعار والمدد أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب موعد</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
