@@ -2,6 +2,12 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>
+window.__qlang=(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('qalabi:lang')}catch(e){}return l==='en'?'en':'ar'})();
+document.documentElement.lang=window.__qlang;document.documentElement.dir=window.__qlang==='en'?'ltr':'rtl';
+window.__qdict={};
+function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مولّد صفحات المتاجر — قالبي</title>
 <meta name="description" content="مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف واحد. كل حاجة جوه المتصفح، بدون سيرفر وبدون رفع صور.">
@@ -130,6 +136,8 @@
   footer.site{border-top:1px solid var(--line);background:#fff;padding:20px 0 40px;font-size:13px;color:var(--ink-2)}
   footer.site .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .lang-sw{font:inherit;font-size:13px;background:#fff;border:1px solid #e3e3de;border-radius:999px;padding:5px 11px;cursor:pointer;color:inherit}
+  .lang-sw:hover{border-color:#3f4ec0;color:#3f4ec0}
 </style>
 <link rel="stylesheet" href="restyle.css">
 <link rel="canonical" href="https://qalabi.github.io/qalabi/builder.html"><meta property="og:description" content="مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف واحد. كل حاجة جوه المتصفح، بدون سيرفر وبدون رفع صور."><meta property="og:url" content="https://qalabi.github.io/qalabi/builder.html"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="قالبي"><link rel="stylesheet" href="brand/identity.css">
@@ -150,7 +158,9 @@
     <nav>
       <a href="./index.html">الكتالوج</a>
       <a href="./index.html#ready">قوالب المواقع</a>
+      <a href="./about.html">عن قالبي</a>
       <a href="#faq">أسئلة</a>
+      <button type="button" id="lang-sw" class="lang-sw" aria-label="Language / اللغة">English</button>
     </nav>
   </div>
 </header>
@@ -232,10 +242,10 @@
           <div>
             <label class="f" for="p-status">الحالة</label>
             <select id="p-status">
-              <option>متوفر</option>
-              <option>كمية محدودة</option>
-              <option>عند الطلب</option>
-              <option>جديد</option>
+              <option value="متوفر">متوفر</option>
+              <option value="كمية محدودة">كمية محدودة</option>
+              <option value="عند الطلب">عند الطلب</option>
+              <option value="جديد">جديد</option>
             </select>
           </div>
         </div>
@@ -345,27 +355,27 @@ var SANS = '"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,-apple-system,sans-se
 var NAKH = '"Noto Naskh Arabic","Traditional Arabic",Tahoma,"Segoe UI",serif';
 
 var THEMES = [
-  {id:"miqat", name:"ميقات", desc:"أخضر وذهبي", sw:["#0d3b2f","#b3863f","#f8f4ec"],
+  {id:"miqat", name:"ميقات", nameEn:"Miqat", desc:"أخضر وذهبي", descEn:"Green and gold", sw:["#0d3b2f","#b3863f","#f8f4ec"],
    v:{bg:"#f8f4ec", card:"#fffdf7", ink:"#12201a", ink2:"#46584f", ink3:"#6f8177", line:"#e4dccb",
       accent:"#0d3b2f", accentInk:"#f8f4ec", soft:"#eee7d6", gold:"#b3863f", r:"14px", layout:"split",
       font:SANS, disp:NAKH, shadow:"0 20px 44px -28px rgba(9,30,24,.45)"}},
-  {id:"rihla", name:"رحلة", desc:"تركوازي ورملة", sw:["#0e7c86","#e07a3f","#f7f1e6"],
+  {id:"rihla", name:"رحلة", nameEn:"Rihla", desc:"تركوازي ورملة", descEn:"Turquoise and sand", sw:["#0e7c86","#e07a3f","#f7f1e6"],
    v:{bg:"#f7f1e6", card:"#ffffff", ink:"#0f2b3d", ink2:"#3d5a6c", ink3:"#6d8797", line:"#e2dccd",
       accent:"#0e7c86", accentInk:"#ffffff", soft:"#e4f0f0", gold:"#e07a3f", r:"16px", layout:"split",
       font:SANS, disp:SANS, shadow:"0 18px 40px -26px rgba(15,43,61,.5)"}},
-  {id:"itar", name:"إطار", desc:"أسود وليموني", sw:["#0a0a0c","#d7ff3e","#f3f3ee"],
+  {id:"itar", name:"إطار", nameEn:"Etar", desc:"أسود وليموني", descEn:"Black and lemon", sw:["#0a0a0c","#d7ff3e","#f3f3ee"],
    v:{bg:"#0a0a0c", card:"#101014", ink:"#f3f3ee", ink2:"#a8a8b0", ink3:"#74747e", line:"#26262d",
       accent:"#d7ff3e", accentInk:"#0a0a0c", soft:"#17171c", gold:"#d7ff3e", r:"4px", layout:"center",
       font:SANS, disp:SANS, shadow:"0 24px 50px -30px rgba(0,0,0,.9)", mono:true}},
-  {id:"mizan", name:"ميزان", desc:"أبيض ونيلي", sw:["#3b32d9","#f4f4f1","#12121a"],
+  {id:"mizan", name:"ميزان", nameEn:"Mizan", desc:"أبيض ونيلي", descEn:"White and indigo", sw:["#3b32d9","#f4f4f1","#12121a"],
    v:{bg:"#f4f4f1", card:"#ffffff", ink:"#12121a", ink2:"#4a4a55", ink3:"#7b7b86", line:"#deded8",
       accent:"#3b32d9", accentInk:"#ffffff", soft:"#eceaff", gold:"#3b32d9", r:"10px", layout:"split",
       font:SANS, disp:SANS, shadow:"0 16px 36px -26px rgba(18,18,26,.45)"}},
-  {id:"khat", name:"خط", desc:"ورقي وأحمر", sw:["#d4441f","#17150f","#f1eee6"],
+  {id:"khat", name:"خط", nameEn:"Khat", desc:"ورقي وأحمر", descEn:"Paper and red", sw:["#d4441f","#17150f","#f1eee6"],
    v:{bg:"#f1eee6", card:"#fffdf9", ink:"#17150f", ink2:"#55524a", ink3:"#857f72", line:"#d6d0c1",
       accent:"#d4441f", accentInk:"#fffdf9", soft:"#f8e4dc", gold:"#d4441f", r:"3px", layout:"center",
       font:SANS, disp:SANS, shadow:"0 14px 30px -24px rgba(23,21,15,.5)", heavy:true}},
-  {id:"layan", name:"ليان", desc:"بنفسجي ووردي", sw:["#ff9ec4","#b79dff","#170e1e"],
+  {id:"layan", name:"ليان", nameEn:"Layan", desc:"بنفسجي ووردي", descEn:"Purple and pink", sw:["#ff9ec4","#b79dff","#170e1e"],
    v:{bg:"#170e1e", card:"#241631", ink:"#f7eef5", ink2:"#c5b3cd", ink3:"#93849c", line:"#372344",
       accent:"#ff9ec4", accentInk:"#170e1e", soft:"#2c1b3b", gold:"#b79dff", r:"18px", layout:"split",
       font:SANS, disp:SANS, shadow:"0 22px 46px -28px rgba(0,0,0,.8)"}}
@@ -420,13 +430,13 @@ function compress(file, max, quality){
     img.src = url;
   });
 }
-function kb(dataUrl){ return Math.round((dataUrl.length*0.75)/1024) + " ك.ب"; }
+function kb(dataUrl){ return Math.round((dataUrl.length*0.75)/1024) + Q(" ك.ب"); }
 
 function setMain(file){
   compress(file, 1400, 0.82).then(function(r){
     state.image = r.data; state.imageName = file.name || "صورة المنتج";
     paintImage(); renderPreview(); save(); status("");
-  }).catch(function(){ status("الصورة دي مش بتتفتح — جرّب صورة تانية.", "err"); });
+  }).catch(function(){ status(Q("الصورة دي مش بتتفتح — جرّب صورة تانية."), "err"); });
 }
 function paintImage(){
   var has = !!state.image;
@@ -435,7 +445,7 @@ function paintImage(){
   if(has){
     $("thumb-img").src = state.image;
     $("thumb-name").textContent = state.imageName;
-    $("thumb-meta").textContent = kb(state.image) + " — جوه الصفحة";
+    $("thumb-meta").textContent = kb(state.image) + Q(" — جوه الصفحة");
   }
 }
 function addGallery(files){
@@ -453,8 +463,8 @@ function paintGallery(){
   g.innerHTML = "";
   state.gallery.forEach(function(src, i){
     var d = document.createElement("div"); d.className = "gitem";
-    var im = document.createElement("img"); im.src = src; im.alt = "صورة إضافية " + (i+1);
-    var b = document.createElement("button"); b.type = "button"; b.textContent = "×"; b.title = "احذف";
+    var im = document.createElement("img"); im.src = src; im.alt = Q("صورة إضافية") + " " + (i+1);
+    var b = document.createElement("button"); b.type = "button"; b.textContent = "×"; b.title = Q("احذف");
     b.addEventListener("click", function(){ state.gallery.splice(i,1); paintGallery(); renderPreview(); save(); });
     d.appendChild(im); d.appendChild(b); g.appendChild(d);
   });
@@ -469,11 +479,12 @@ function paintThemes(){
     b.type = "button"; b.className = "theme" + (state.theme===t.id ? " on" : "");
     b.setAttribute("aria-pressed", state.theme===t.id ? "true" : "false");
     var sw = '<span class="sw">' + t.sw.map(function(c){ return '<i style="background:'+c+'"></i>'; }).join("") + '</span>';
-    b.innerHTML = sw + '<span><span class="tn">' + esc(t.name) + '</span><span class="td">' + esc(t.desc) + '</span></span>';
+    var tn=(window.__qlang==='en'&&t.nameEn)?t.nameEn:t.name, td=(window.__qlang==='en'&&t.descEn)?t.descEn:t.desc;
+    b.innerHTML = sw + '<span><span class="tn">' + esc(tn) + '</span><span class="td">' + esc(td) + '</span></span>';
     b.addEventListener("click", function(){ state.theme = t.id; paintThemes(); renderPreview(); save(); });
     box.appendChild(b);
   });
-  $("pv-theme-name").textContent = "قالب " + themeById(state.theme).name;
+  var tt=themeById(state.theme); $("pv-theme-name").textContent = (window.__qlang==='en'?"Template ":"قالب ") + ((window.__qlang==='en'&&tt.nameEn)?tt.nameEn:tt.name);
 }
 
 /* ============ منتجات تانية ============ */
@@ -481,7 +492,7 @@ function paintOthers(){
   var box = $("others"); box.innerHTML = "";
   state.others.forEach(function(o, i){
     var row = document.createElement("div"); row.className = "orow";
-    var pic = document.createElement("div"); pic.className = "opic"; pic.title = "صورة المنتج";
+    var pic = document.createElement("div"); pic.className = "opic"; pic.title = Q("صورة المنتج");
     if(o.img){ var im = document.createElement("img"); im.src = o.img; im.alt = ""; pic.appendChild(im); }
     else { pic.textContent = "＋"; }
     var fin = document.createElement("input"); fin.type = "file"; fin.accept = "image/*"; fin.className = "sr";
@@ -491,11 +502,11 @@ function paintOthers(){
         state.others[i].img = r.data; paintOthers(); renderPreview(); save();
       });
     });
-    var name = document.createElement("input"); name.type = "text"; name.placeholder = "اسم المنتج"; name.value = o.name || "";
+    var name = document.createElement("input"); name.type = "text"; name.placeholder = Q("اسم المنتج"); name.value = o.name || "";
     name.addEventListener("input", function(){ state.others[i].name = name.value; renderPreview(); save(); });
-    var price = document.createElement("input"); price.type = "number"; price.min = "0"; price.step = "any"; price.placeholder = "السعر"; price.value = o.price || "";
+    var price = document.createElement("input"); price.type = "number"; price.min = "0"; price.step = "any"; price.placeholder = Q("السعر"); price.value = o.price || "";
     price.addEventListener("input", function(){ state.others[i].price = price.value; renderPreview(); save(); });
-    var del = document.createElement("button"); del.type = "button"; del.className = "del"; del.textContent = "×"; del.title = "احذف";
+    var del = document.createElement("button"); del.type = "button"; del.className = "del"; del.textContent = "×"; del.title = Q("احذف");
     del.addEventListener("click", function(){ state.others.splice(i,1); paintOthers(); renderPreview(); save(); });
     row.appendChild(pic); row.appendChild(name); row.appendChild(price); row.appendChild(del);
     row.appendChild(fin);
@@ -794,12 +805,12 @@ function download(){
   a.href = url; a.download = fileName();
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
-  status("تم — الصفحة اتنزلت: " + fileName() + " (" + Math.round(html.length/1024) + " ك.ب)", "ok");
+  status(Q("تم — الصفحة اتنزلت: ") + fileName() + " (" + Math.round(html.length/1024) + Q(" ك.ب") + ")", "ok");
 }
 function copyCode(){
   var html = generate();
-  function ok(){ status("الكود اتنسخ — الصقه في أي ملف .html", "ok"); }
-  function fail(){ status("المتصفح منع النسخ — استخدم زر التحميل.", "err"); }
+  function ok(){ status(Q("الكود اتنسخ — الصقه في أي ملف .html"), "ok"); }
+  function fail(){ status(Q("المتصفح منع النسخ — استخدم زر التحميل."), "err"); }
   if(navigator.clipboard && navigator.clipboard.writeText){
     navigator.clipboard.writeText(html).then(ok).catch(fail);
   } else {
@@ -841,11 +852,11 @@ function fillDemo(){
     {img: svgImg("#7b6a55", "#3f3325", WALLET), name:"محفظة جلد", price:"25"},
     {img: svgImg("#8f7a5e", "#4b3a28", BELT), name:"حزام جلد", price:"18"}
   ];
-  paintAll(); status("مثال جاهز — عدّل اللي تحبه وانزّل الصفحة.", "ok");
+  paintAll(); status(Q("مثال جاهز — عدّل اللي تحبه وانزّل الصفحة."), "ok");
   $("pv-body").scrollIntoView({block:"nearest", behavior:"smooth"});
 }
 function resetAll(){
-  if(!confirm("هتمسح كل البيانات والصور من الصفحة. متأكد؟")) return;
+  if(!confirm(Q("هتمسح كل البيانات والصور من الصفحة. متأكد؟"))) return;
   try{ localStorage.removeItem(LS_KEY); }catch(e){}
   state.image = null; state.imageName = ""; state.gallery = [];
   state.theme = "miqat";
@@ -854,7 +865,7 @@ function resetAll(){
   state.feats = ""; state.specs = ""; state.note = "";
   state.cta = {mode:"none", url:"", text:"اطلب دلوقتي"};
   state.others = [];
-  paintAll(); status("اتمسح. ابدأ من جديد.", "");
+  paintAll(); status(Q("اتمسح. ابدأ من جديد."), "");
 }
 function paintAll(){
   paintThemes(); paintImage(); paintGallery(); paintOthers(); paintForm(); renderPreview();
@@ -878,6 +889,7 @@ function restore(){
 
 /* ============ التشغيل ============ */
 paintThemes(); paintImage(); paintGallery(); paintOthers(); bindAll(); paintForm(); restore(); paintAll();
+window.__qrepaint = function(){ paintThemes(); paintImage(); paintGallery(); paintOthers(); };
 window.QalabiBuilder = {
   state: state,
   generate: generate,
@@ -887,5 +899,154 @@ window.QalabiBuilder = {
 })();
 </script>
 <div class="legal-notice" dir="auto" style="max-width:1100px;margin:26px auto 18px;padding:0 16px;font:400 12px/1.7 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:#8a8f99;text-align:center;line-height:1.7">© 2026 قالبي · Qalabi — جميع الحقوق محفوظة. يُمنع نسخ الموقع أو تصميمه أو بياناته أو إعادة نشره دون إذن كتابي. · All rights reserved.</div>
+<script>
+(function(){
+  var DICT={
+    "قالبي":"Qalabi",
+    "مولّد صفحات المتاجر — قالبي":"Store page generator — Qalabi",
+    "مولّد صفحات المتاجر":"Store page generator",
+    "الكتالوج":"Catalogue",
+    "عن قالبي":"About Qalabi",
+    "قوالب المواقع":"Website templates",
+    "أسئلة":"Questions",
+    "من صورة منتج… لصفحة متجر جاهزة.":"From a product photo… to a ready store page.",
+    "في دقيقتين.":"In two minutes.",
+    "ارفع صورة المنتج، اختار قالب من قوالب قالبي، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مفيش تسجيل، ومفيش دفع، ومفيش سيرفر.":"Upload the product photo, pick one of the Qalabi templates, write the price and the sections, and download the page as a single file you can put on any host. No signup, no payment and no server.",
+    "صورك وبياناتك بتفضل على جهازك — مفيش أي حاجة بتترفع":"Your photos and data stay on your device: nothing is uploaded",
+    "صورة المنتج":"Product photo",
+    "ارفع صورة المنتج":"Upload the product photo",
+    "اسحب الصورة هنا أو اضغط — JPG أو PNG":"Drag the photo here or click: JPG or PNG",
+    "احذف":"Delete",
+    "بتتصغّر تلقائيًا قبل ما تدخل الصفحة، عشان الملف يفضل خفيف.":"It is scaled down automatically before it goes into the page, so the file stays light.",
+    "صور إضافية":"Extra photos",
+    "— اختياري، لحد 3":"optional, up to 3",
+    "＋ ضيف صورة":"+ Add a photo",
+    "القالب":"Template",
+    "6 قوالب":"6 templates",
+    "المتجر":"Store",
+    "اسم المتجر":"Store name",
+    "مثال: متجر نجد":"For example: Najd Store",
+    "سطر تحت الاسم":"A line under the name",
+    "— اختياري":"optional",
+    "مثال: جلد طبيعي، صناعة يد":"For example: full-grain leather, handmade",
+    "العملة":"Currency",
+    "USD — دولار":"USD — Dollar",
+    "EUR — يورو":"EUR — Euro",
+    "GBP — جنيه إسترليني":"GBP — Pound",
+    "AED — درهم":"AED — Dirham",
+    "SAR — ريال سعودي":"SAR — Riyal",
+    "المنتج الأساسي":"The main product",
+    "اسم المنتج":"Product name",
+    "مثال: شنطة جلد طبيعي":"For example: full-grain leather bag",
+    "وصف قصير":"Short description",
+    "سطرين عن المنتج: إيه هو، ولمين، وإيه اللي يميّزه.":"Two lines about the product: what it is, who it is for, and what makes it stand out.",
+    "السعر":"Price",
+    "قبل الخصم":"Before discount",
+    "الحالة":"Status",
+    "متوفر":"In stock",
+    "كمية محدودة":"Limited quantity",
+    "عند الطلب":"Made to order",
+    "جديد":"New",
+    "خيارات أو مقاسات":"Options or sizes",
+    "— افصل بينهم بفاصلة":"separate them with commas",
+    "أقسام الصفحة":"Page sections",
+    "المميزات":"Features",
+    "— كل سطر ميزة":"one feature per line",
+    "المواصفات":"Specifications",
+    "— كل سطر «الاسم: القيمة»":"one «name: value» per line",
+    "ملاحظة الشحن أو الدفع":"Shipping or payment note",
+    "مثال: الشحن خلال 3 أيام عمل، والدفع عند الاستلام.":"For example: shipping within 3 working days, payment on delivery.",
+    "زر الطلب":"Order button",
+    "الزر يودّي على إيه؟":"Where does the button go?",
+    "مفيش لينك — زر «اطلب» بملاحظة تواصل":"No link: an «Order» button with a contact note",
+    "لينك (واتساب أو رابط دفع)":"A link (WhatsApp or a payment link)",
+    "اللينك":"The link",
+    "نص الزر":"Button text",
+    "اطلب دلوقتي":"Order now",
+    "منتجات تانية":"Other products",
+    "لحد 6":"up to 6",
+    "＋ ضيف منتج":"+ Add a product",
+    "بتظهر تحت في شبكة «منتجات تانية» بنفس القالب.":"They appear below in an «Other products» grid in the same template.",
+    "نزّل الصفحة":"Download the page",
+    "تحميل الصفحة — ملف HTML":"Download the page: HTML file",
+    "نسخ كود الصفحة":"Copy the page code",
+    "املأ مثال جاهز":"Fill a ready example",
+    "مسح كل حاجة":"Clear everything",
+    "الملف بيتفتح على أي متصفح من غير إنترنت، وترفعه على GitHub Pages أو أي هوست، أو تبعته لأي حد.":"The file opens in any browser without internet; upload it to GitHub Pages or any host, or send it to anyone.",
+    "أسئلة سريعة":"Quick questions",
+    "الصور بتترفع على سيرفر؟":"Are the photos uploaded to a server?",
+    "لأ. الصورة بتتصغّر وتتحوّل لنص جوه المتصفح، وبتبقى جزء من ملف الصفحة اللي بتنزّله. مفيش أي حاجة بتتبعت لأي مكان.":"No. The photo is scaled down and turned into text inside the browser, and becomes part of the page file you download. Nothing is sent anywhere.",
+    "الصفحة بتشتغل فين؟":"Where does the page run?",
+    "ملف واحد فيه كل حاجة: التصميم والصور والأسعار. ترفعه على GitHub Pages أو أي هوست، أو تفتحه من جهازك على طول.":"One file with everything: the design, the photos and the prices. Upload it to GitHub Pages or any host, or open it straight from your device.",
+    "فيها دفع أونلاين؟":"Does it take online payments?",
+    "لأ. الصفحة كتالوج وطلب: زر الطلب بيودّي على لينك واتساب أو لينك دفع انت تحطه، أو بيسيب ملاحظة تواصل. زي باقي قوالب قالبي: الشراء بالطلب.":"No. The page is a catalogue and an order page: the order button goes to a WhatsApp link or a payment link you set, or leaves a contact note. Like the rest of the Qalabi templates, buying happens by arrangement.",
+    "المسودة بتتحفظ؟":"Is the draft saved?",
+    "أيوه، تلقائيًا على جهازك. تقفل الصفحة وترجع تكمل من نفس المكان. زر «مسح كل حاجة» بيمسح المسودة.":"Yes, automatically on your device. Close the page and come back to the same place. The «Clear everything» button deletes the draft.",
+    "معاينة حية":"Live preview",
+    "قالب ميقات":"Miqat template",
+    "ديسكتوب":"Desktop",
+    "موبايل":"Mobile",
+    "معاينة الصفحة":"Page preview",
+    "حجم المعاينة":"Preview size",
+    "معاينة صفحة المتجر":"Store page preview",
+    "شوف المعاينة ↓":"See the preview ↓",
+    "قالبي — قوالب مواقع وموارد جاهزة · من مجموعة مسار":"Qalabi — ready-made website templates and resources · From the Masar group",
+    "الصفحة دي أداة مجانية، وبتشتغل بالكامل في متصفحك.":"This page is a free tool that runs entirely in your browser.",
+    "Language / اللغة":"Language",
+    " — جوه الصفحة":" in the page",
+    " ك.ب":" KB",
+    "صورة إضافية":"Extra photo",
+    "تم — الصفحة اتنزلت: ":"Done: the page was downloaded as ",
+    "الكود اتنسخ — الصقه في أي ملف .html":"The code was copied. Paste it into any .html file.",
+    "المتصفح منع النسخ — استخدم زر التحميل.":"The browser blocked copying. Use the download button.",
+    "مثال جاهز — عدّل اللي تحبه وانزّل الصفحة.":"A ready example: change what you like and download the page.",
+    "هتمسح كل البيانات والصور من الصفحة. متأكد؟":"This clears all the data and photos from the page. Are you sure?",
+    "اتمسح. ابدأ من جديد.":"Cleared. Start again.",
+    "الصورة دي مش بتتفتح — جرّب صورة تانية.":"This photo won't open. Try another one."
+    ,"© 2026 قالبي · Qalabi — جميع الحقوق محفوظة. يُمنع نسخ الموقع أو تصميمه أو بياناته أو إعادة نشره دون إذن كتابي. · All rights reserved.":"© 2026 Qalabi — All rights reserved. Copying this site, its design, its data or republishing it without written permission is not allowed."
+  };
+  window.__qdict=DICT;
+  var store=new Map(), attrs=['alt','placeholder','aria-label','title'];
+  function norm(t){return t.replace(/\s+/g,' ').trim()}
+  function nodes(){
+    var out=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      var p=n.parentNode&&n.parentNode.nodeName; if(p==='SCRIPT'||p==='STYLE') return NodeFilter.FILTER_REJECT;
+      return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    while(w.nextNode()) out.push(w.currentNode); return out;
+  }
+  function apply(lang){
+    window.__qlang=lang;
+    document.documentElement.lang=lang; document.documentElement.dir=lang==='en'?'ltr':'rtl';
+    nodes().forEach(function(n){
+      if(!store.has(n)) store.set(n,n.nodeValue);
+      var o=store.get(n), k=norm(o), lead=o.match(/^\s*/)[0], trail=o.match(/\s*$/)[0];
+      n.nodeValue = (lang==='en'&&DICT[k]) ? lead+DICT[k]+trail : o;
+    });
+    document.querySelectorAll('[alt],[placeholder],[aria-label],[title]').forEach(function(el){
+      attrs.forEach(function(a){
+        if(!el.hasAttribute(a)) return;
+        var sk=el.__qo||(el.__qo={});
+        if(!(a in sk)) sk[a]=el.getAttribute(a);
+        var k=norm(sk[a]);
+        el.setAttribute(a,(lang==='en'&&DICT[k])?DICT[k]:sk[a]);
+      });
+    });
+    document.querySelectorAll('title,meta[name=description],meta[property="og:title"],meta[property="og:description"]').forEach(function(el){
+      var isT=el.nodeName==='TITLE';
+      var cur=isT?el.textContent:el.getAttribute('content');
+      if(!el.__qo) el.__qo=cur; var k=norm(el.__qo);
+      var v=(lang==='en'&&DICT[k])?DICT[k]:el.__qo;
+      if(isT) el.textContent=v; else el.setAttribute('content',v);
+    });
+    var b=document.getElementById('lang-sw'); if(b) b.textContent=lang==='en'?'العربية':'English';
+    if(window.__qrepaint) window.__qrepaint();
+    try{localStorage.setItem('qalabi:lang',lang)}catch(e){}
+  }
+  window.__qapply=apply;
+  var sw=document.getElementById('lang-sw');
+  if(sw) sw.addEventListener('click',function(){apply(window.__qlang==='en'?'ar':'en')});
+  if(window.__qlang==='en') apply('en');
+})();
+</script>
 </body>
 </html>
