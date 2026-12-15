@@ -313,6 +313,23 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 #request .inq-msg.ok{color:#0c6b4b}
 #request .inq-msg.err{color:#a3261c}
 </style>
+<style id="feat">
+.feat{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:0 0 8px}
+@media(max-width:820px){.feat{grid-template-columns:1fr;padding:16px;gap:18px}}
+.feat figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--soft)}
+.feat figure img{width:100%;height:100%;object-fit:cover;display:block}
+.feat h2{font-size:clamp(22px,3.4vw,30px);line-height:1.25;margin:0 0 10px;letter-spacing:-.4px}
+.feat .for{margin:0 0 14px;color:var(--ink-2)}
+.feat-price{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-block:1px solid var(--line);margin:0 0 14px}
+.feat-price .local-price{font-size:26px;font-weight:800;letter-spacing:-.5px}
+.feat-price .feat-cur{font-size:13px;color:var(--ink-3)}
+.feat ul{margin:0 0 16px;padding-inline-start:18px;color:var(--ink-2);font-size:15px}
+.feat ul li{margin:6px 0}
+.feat .cta{display:flex;gap:10px;flex-wrap:wrap}
+.feat .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.feat .btn.ghost:hover{background:var(--soft)}
+.feat-note{font-size:13px;color:var(--ink-3);margin:12px 0 0}
+</style>
 </head>
 <body>
 
@@ -328,6 +345,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       <a href="#resources">موارد الأعمال</a>
       <a href="builder.html">مولّد المتاجر</a>
     <a href="build.html">مواقع اتبنت</a>
+      <a href="about.html">عن قالبي</a>
       <a href="#delivery">إزاي تقرا الصفحة</a>
       <a href="#faq">أسئلة</a>
     </nav>
@@ -337,6 +355,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 
 <nav class="tabs" aria-label="sections">
   <div class="wrap">
+    <a href="#miqat">القالب المميز</a>
     <a href="#ready">قوالب بديمو حي</a>
     <a href="#websites">قوالب مواقع</a>
     <a href="#resources">موارد للأعمال</a>
@@ -352,7 +371,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       <p class="kicker">كتالوج وديمو حي</p>
       <h1>قوالب مواقع وموارد جاهزة.<br><span class="dim">جرّب الديمو، واسأل عن القالب.</span></h1>
       <p class="lede">
-        قالبي كتالوج لقوالب مواقع عربية مبنية وشغالة فعلاً، وحزم موارد لأصحاب المشاريع الصغيرة. القوالب بتتعرض وبتتجرّب هنا على ديمو حي، وأسعارها معلنة كمثال. الصفحة دي ديمو: مفيش شراء ولا دفع، ومفيش فورم طلب على الصفحة.
+        قالبي كتالوج لقوالب مواقع عربية مبنية وشغالة فعلاً، وحزم موارد لأصحاب المشاريع الصغيرة. كل قالب معروض هنا على ديمو حي، وسعره مكتوب على الكارت. الدفع مش على الصفحة: تبعت استفسارك من الفورم وبنرد عليك على نفس الوسيلة.
       </p>
       <div class="cur" id="cur" role="group" aria-label="العملة"><span class="cur-l">العملة:</span> <button type="button" data-c="USD">USD</button><button type="button" data-c="EUR">EUR</button><button type="button" data-c="GBP">GBP</button><button type="button" data-c="AED">AED</button><button type="button" data-c="SAR">SAR</button></div>
       <p class="rate" id="rate-note"></p>
@@ -397,6 +416,33 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
           <p>ارفع صورة المنتج، اختار قالب من الستة، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مجاني، وكل حاجة بتحصل جوه متصفحك — صورك مش بتترفع على أي سيرفر.</p>
         </div>
         <a class="btn" href="builder.html">افتح المولّد</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="miqat">
+    <div class="wrap">
+      <p class="sec-label">00 — القالب اللي بنبدأ بيه</p>
+      <div class="feat">
+        <figure>
+          <img decoding="async" width="800" height="538" src="img/card-umrah.webp" alt="قالب ميقات: برامج عمرة وحج بجدول رحلات وحاسبة تكلفة" loading="lazy">
+        </figure>
+        <div class="feat-body">
+          <h2>ميقات — برامج عمرة وحج</h2>
+          <p class="for">لشركة عمرة أو حج: جدول رحلات، برنامج يوم بيوم، وحاسبة تكلفة تحسب السعر قبل ما العميل يسأل.</p>
+          <div class="feat-price"><span class="local-price" data-usd="40"></span></div>
+          <ul>
+            <li>ملفات القالب كاملة: index.html و style.css و app.js</li>
+            <li>دليل تعديل مكتوب: النصوص والأسعار والبرامج في مكان واحد</li>
+            <li>صفحة واحدة، عربي RTL، من غير سيرفر ولا مكتبات خارجية</li>
+            <li>الديمو الحي مفتوح قبل ما تقرر</li>
+          </ul>
+          <div class="cta">
+            <a class="btn ghost" href="https://qalabi.github.io/qalabi/t/umrah-hajj/" target="_blank" rel="noopener">شوف الديمو</a>
+            <button type="button" class="btn" data-ask="r_0">اطلب قالب ميقات</button>
+          </div>
+          <p class="feat-note">الدفع مش على الصفحة دي. تبعت استفسارك، وبنرد عليك على نفس الوسيلة اللي تكتبها.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -985,7 +1031,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       </div>
 
       <div class="caveat" id="demo-note">
-        <b>ملاحظة:</b> الصفحة دي كتالوج وديمو، مش متجر. كل قالب هنا مفتوح على ديمو حي تقدر تفتحه وتجرّبه، والأسعار مكتوبة كمثال للتوضيح. مفيش فورم طلب ولا دفع على الصفحة، ومفيش حاجة بتتبعت من هنا.
+        <b>ملاحظة:</b> الأسعار المكتوبة على الكروت هي أسعار القوالب. الدفع مش على الصفحة: الفورم اللي تحت للاستفسار، وبنرد عليك على نفس الوسيلة اللي تكتبها.
       </div>
     </div>
   </section>
@@ -995,7 +1041,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       <p class="sec-label">00 — استفسار</p>
       <div class="sec-head">
         <h2>عايز القالب؟</h2>
-        <p>ابعت اسمك ووسيلة تواصل، واختار القالب اللي عاجبك. بنرد عليك نجاوب على أي سؤال — مفيش دفع ولا شراء على الصفحة دي.</p>
+        <p>ابعت اسمك ووسيلة تواصل، واختار القالب اللي عاجبك. بنرد عليك نجاوب على أي سؤال — الدفع مش على الصفحة دي.</p>
       </div>
       <form id="inqForm" class="inq" novalidate>
         <div class="inq-row">
@@ -1155,7 +1201,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       <p class="sec-label">02 — موارد للأعمال</p>
       <div class="sec-head">
         <h2>حزم جاهزة تشغّل مشروعك من أول يوم</h2>
-        <p>ملفات تفتحها وتعدّلها على طول — Word وGoogle Docs وSheets وCanva. الحزم دي قيد التجهيز، والسعر المبدئي مكتوب كمثال للتوضيح.</p>
+        <p>ملفات تفتحها وتعدّلها على طول — Word وGoogle Docs وSheets وCanva. الحزم دي قيد التجهيز، والسعر المبدئي مكتوب للتوضيح.</p>
       </div>
 
       <div class="grid3">
@@ -1263,7 +1309,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       <p class="sec-label">إزاي تقرا</p>
       <div class="sec-head">
         <h2>إزاي تقرا الصفحة</h2>
-        <p>ثلاث خطوات، بدون فورم ولا دفع.</p>
+        <p>ثلاث خطوات، بدون دفع.</p>
       </div>
       <ol class="steps">
         <li>
@@ -1274,16 +1320,16 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
         <li>
           <span class="n">2</span>
           <h3>تقرا اللي جواه</h3>
-          <p>كل قالب مكتوب جواه إيه واللي تستبدله، والسعر مكتوب كمثال واضح.</p>
+          <p>كل قالب مكتوب جواه إيه واللي تستبدله، وسعره مكتوب على الكارت.</p>
         </li>
         <li>
           <span class="n">3</span>
           <h3>تقرر لو يناسبك</h3>
-          <p>مفيش دفع ولا تسجيل ولا فورم على الصفحة. دي صفحة عرض وديمو، مش متجر.</p>
+          <p>الدفع مش على الصفحة. لو القالب عاجبك، ابعت استفسارك وبنرد عليك بالتفاصيل.</p>
         </li>
       </ol>
       <div class="caveat">
-        <b>ملاحظة:</b> الصفحة دي كتالوج وديمو بس، مش متجر: مفيش دفع ولا بيع ولا فورم على الصفحة.
+        <b>ملاحظة:</b> مفيش دفع ولا بيع على الصفحة: الاستفسار من الفورم اللي تحت، وبنرد عليك.
       </div>
     </div>
   </section>
@@ -1322,7 +1368,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
       <div class="faq">
         <details>
           <summary>أقدر أشتري من هنا؟</summary>
-          <p>مفيش شراء ولا دفع ولا فورم على الصفحة دي. الصفحة كتالوج وديمو بس، وكل قالب مفتوح تجرّبه.</p>
+          <p>الدفع مش على الصفحة دي. تبعت استفسارك من الفورم، وبنرد عليك بطريقة الشراء والتسليم.</p>
         </details>
         <details>
           <summary>محتاج سيرفر أو شركة استضافة؟</summary>
@@ -1338,7 +1384,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
         </details>
         <details>
           <summary>عايز حاجة مش موجودة</summary>
-          <p>الصفحة دي بتعرض القوالب اللي موجودة بس. مفيش استقبال طلبات ولا استفسارات منها.</p>
+          <p>ابعت استفسارك من الفورم واكتب اللي محتاجه. لو ينفع نعمله كقالب أو على طلبك، بنقولك التفاصيل في الرد.</p>
         </details>
       </div>
     </div>
@@ -1349,7 +1395,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
   <div class="wrap">
     <div>
       <div style="font-weight:800;font-size:16px;color:var(--ink)">قالبي</div>
-      <div class="fnote">قوالب مواقع وموارد عربية جاهزة</div>
+      <div class="fnote">قوالب مواقع وموارد عربية جاهزة · <a href="about.html">عن قالبي</a></div>
     </div>
     <div class="fnote">© 2026 قالبي — كل الحقوق محفوظة · من مجموعة مسار</div>
   </div>
@@ -1389,6 +1435,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
   Object.assign(DICT,{"مواقع اتبنت": "Sites we built", "إزاي تقرا الصفحة": "How to read the page", "ثلاث خطوات، بدون فورم ولا دفع.": "Three steps, with no form and no payment.", "تفتح الديمو": "Open the demo", "الديمو مفتوح هنا، تشوف القالب شغال بعينك قبل أي قرار.": "The demo is open here: you see the template working with your own eyes before deciding anything.", "تقرا اللي جواه": "Read what's inside", "كل قالب مكتوب جواه إيه واللي تستبدله، والسعر مكتوب كمثال واضح.": "Every template says what's inside and what you replace, and the price is written as a clear example.", "تقرر لو يناسبك": "Decide whether it suits you", "مفيش دفع ولا تسجيل ولا فورم على الصفحة. دي صفحة عرض وديمو، مش متجر.": "There is no payment, no signup and no form on the page. This is a showcase and a demo, not a shop.", "الصفحة دي كتالوج وديمو بس، مش متجر: مفيش دفع ولا بيع ولا فورم على الصفحة.": "This page is a catalogue and demos only, not a shop: there is no payment, no selling and no form on the page.", "الصفحة دي كتالوج وديمو، مش متجر. كل قالب هنا مفتوح على ديمو حي تقدر تفتحه وتجرّبه، والأسعار مكتوبة كمثال للتوضيح. مفيش فورم طلب ولا دفع على الصفحة، ومفيش حاجة بتتبعت من هنا.": "This page is a catalogue and demos, not a shop. Every template here is open on a live demo you can open and try, and the prices are written as examples. There is no order form and no payment on the page, and nothing is sent from here.", "مفيش شراء ولا دفع ولا فورم على الصفحة دي. الصفحة كتالوج وديمو بس، وكل قالب مفتوح تجرّبه.": "There is no buying, no payment and no form on this page. It is a catalogue and demos only, and every template is open to try.", "الصفحة دي بتعرض القوالب اللي موجودة بس. مفيش استقبال طلبات ولا استفسارات منها.": "This page only shows the templates that exist. No orders and no questions are taken from it.", "موقع وظائف — ديمو": "Jobs site — demo"});
   Object.assign(DICT,{"إزاي تقرا": "How to read"});
   Object.assign(DICT,{"مولّد المتاجر": "Store generator", "قوالب مواقع": "Website templates", "كل قالب بديمو حي تجرّبه": "Every template has a live demo you can try", "جديد — مولّد صفحات المتاجر": "New — the store page generator", "من صورة منتج… لصفحة متجر جاهزة": "From a product photo to a ready store page", "ارفع صورة المنتج، اختار قالب من الستة، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مجاني، وكل حاجة بتحصل جوه متصفحك — صورك مش بتترفع على أي سيرفر.": "Upload the product photo, pick one of the six templates, write the price and the sections, and download the page as a single file you can put on any host. It is free, and everything happens in your browser: your images are not uploaded to any server.", "افتح المولّد": "Open the generator", "مستوى — تشطيبات وديكور": "Mustawa — Interior fit-out", "لمقاول تشطيبات أو مصمم ديكور: العميل يحسب تقدير التكلفة بنفسه قبل ما تزوره.": "For a fit-out contractor or an interior designer: the customer works out a cost estimate on their own before you visit them.", "حاسبة 4 خطوات": "A 4-step calculator", "جدول مستويات التشطيب": "A table of finish levels"});
+  Object.assign(DICT,{"عن قالبي": "About Qalabi", "القالب المميز": "Featured template", "قالبي كتالوج لقوالب مواقع عربية مبنية وشغالة فعلاً، وحزم موارد لأصحاب المشاريع الصغيرة. كل قالب معروض هنا على ديمو حي، وسعره مكتوب على الكارت. الدفع مش على الصفحة: تبعت استفسارك من الفورم وبنرد عليك على نفس الوسيلة.": "Qalabi is a catalogue of Arabic website templates that are built and working, plus resource packs for small businesses. Every template is shown here on a live demo, with its price on the card. Payment is not taken on this page: you send your question with the form and we reply on the same method.", "00 — القالب اللي بنبدأ بيه": "00 — The template we start with", "ملفات القالب كاملة: index.html و style.css و app.js": "The full template files: index.html, style.css and app.js", "دليل تعديل مكتوب: النصوص والأسعار والبرامج في مكان واحد": "A written edit guide: the text, prices and programs are in one place", "صفحة واحدة، عربي RTL، من غير سيرفر ولا مكتبات خارجية": "One page, Arabic RTL, with no server and no external libraries", "الديمو الحي مفتوح قبل ما تقرر": "The live demo is open before you decide", "اطلب قالب ميقات": "Ask for the Miqat template", "الدفع مش على الصفحة دي. تبعت استفسارك، وبنرد عليك على نفس الوسيلة اللي تكتبها.": "Payment is not taken on this page. You send your question, and we reply on the method you leave.", "بحث فوري في الدورات": "Instant course search", "الأسعار المكتوبة على الكروت هي أسعار القوالب. الدفع مش على الصفحة: الفورم اللي تحت للاستفسار، وبنرد عليك على نفس الوسيلة اللي تكتبها.": "The prices on the cards are the template prices. Payment is not taken on this page: the form below is for your question, and we reply on the method you leave.", "00 — استفسار": "00 — Inquiry", "ابعت اسمك ووسيلة تواصل، واختار القالب اللي عاجبك. بنرد عليك نجاوب على أي سؤال — الدفع مش على الصفحة دي.": "Leave your name and a way to reach you, and pick the template you like. We reply to any question. Payment is not taken on this page.", "القالب": "Template", "ملفات تفتحها وتعدّلها على طول — Word وGoogle Docs وSheets وCanva. الحزم دي قيد التجهيز، والسعر المبدئي مكتوب للتوضيح.": "Files you open and edit straight away: Word, Google Docs, Sheets and Canva. These packs are in preparation, and the starting price is written for guidance.", "ثلاث خطوات، بدون دفع.": "Three steps, with no payment.", "كل قالب مكتوب جواه إيه واللي تستبدله، وسعره مكتوب على الكارت.": "Every template says what is inside and what you replace, with its price on the card.", "الدفع مش على الصفحة. لو القالب عاجبك، ابعت استفسارك وبنرد عليك بالتفاصيل.": "Payment is not taken on this page. If the template suits you, send your question and we reply with the details.", "مفيش دفع ولا بيع على الصفحة: الاستفسار من الفورم اللي تحت، وبنرد عليك.": "There is no payment and no selling on the page: the inquiry goes through the form below and we reply.", "الدفع مش على الصفحة دي. تبعت استفسارك من الفورم، وبنرد عليك بطريقة الشراء والتسليم.": "Payment is not taken on this page. Send your question with the form and we reply with how buying and delivery work.", "قوالب مواقع وموارد عربية جاهزة ·": "Ready-made Arabic website templates and resources ·", "مسار — مجموعة مواقع": "Masar — a group of sites", "كل موقع بيشتغل لوحده، وكلها بهوية واحدة. Independent sites, one identity.": "Every site runs on its own; all share one identity.", "الرئيسية": "Home", "قالبي — قوالب": "Qalabi — Templates", "مدقّق — فحص الفواتير": "Mudaqqiq — Invoice checking", "الوظائف": "Jobs", "الترددات": "Channel frequencies", "منتدى الكتب": "Books forum", "دليل العيادات": "Clinic directory", "سكينة": "Sakina", "مجموعة مسار — مواقع عربية وعالمية.": "Masar group — Arabic and global sites.", "كل المواقع في صفحة واحدة": "All the sites on one page", "Language / اللغة": "Language", "مواقع المجموعة": "Group sites"});
   window.__qdict=DICT;
   var store=new Map(), attrs=['alt','placeholder','aria-label','title'];
   function norm(t){return t.replace(/\s+/g,' ').trim()}
@@ -1424,8 +1471,10 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     });
     var b=document.getElementById('lang-sw'); if(b){ b.textContent=lang==='en'?'العربية':'English'; }
     if(window.__qr) window.__qr();
+    if(window.__qbuild) window.__qbuild();
     try{localStorage.setItem('qalabi:lang',lang)}catch(e){}
   }
+  window.__qapply=apply;
   var sw=document.getElementById('lang-sw');
   if(sw) sw.addEventListener('click',function(){apply(window.__qlang==='en'?'ar':'en')});
   if(window.__qlang==='en') apply('en');
@@ -1477,11 +1526,24 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
   var KEY='sb_publishable_plh7kOsXIUyhygzfOLwrGA_udznt6Df';
   var name=document.getElementById('inqName'),contact=document.getElementById('inqContact'),tpl=document.getElementById('inqTpl'),msg=document.getElementById('inqMsg'),btn=f.querySelector('.inq-btn');
   function tx(en,ar){ return (window.__qlang==='en')?en:ar; }
-  function add(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; tpl.appendChild(o); }
-  try{
-    document.querySelectorAll('#ready h3, #websites h3, #resources h3').forEach(function(h){ var t=(h.textContent||'').trim(); if(t) add(t); });
-    add(tx('Not sure yet','مش متأكد لسه'));
-  }catch(e){}
+  function add(v,k){ var o=document.createElement('option'); o.value=v; o.textContent=v; if(k) o.setAttribute('data-k',k); tpl.appendChild(o); }
+  function buildOptions(){
+    var sel=tpl.options[tpl.selectedIndex], keepK=sel?sel.getAttribute('data-k'):null;
+    tpl.innerHTML='';
+    try{
+      document.querySelectorAll('#ready h3, #websites h3, #resources h3').forEach(function(h){
+        var t=(h.textContent||'').trim(); if(!t) return;
+        var sec=h.closest?h.closest('section'):null;
+        var list=sec?sec.querySelectorAll('h3'):[];
+        var idx=Array.prototype.indexOf.call(list,h);
+        add(t,(sec?sec.id[0]:'x')+'_'+idx);
+      });
+      add(tx('Not sure yet','مش متأكد لسه'),'none');
+    }catch(e){}
+    if(keepK){ for(var i=0;i<tpl.options.length;i++){ if(tpl.options[i].getAttribute('data-k')===keepK){ tpl.value=tpl.options[i].value; break; } } }
+  }
+  window.__qbuild=buildOptions;
+  buildOptions();
   function say(t,cls){ msg.textContent=t; msg.className='inq-msg'+(cls?' '+cls:''); }
   f.addEventListener('submit',function(e){
     if(e&&e.preventDefault)e.preventDefault();
@@ -1495,6 +1557,30 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); say(tx('We got your request. We will reply by email.','وصلنا طلبك. هنرد عليك على الإيميل.'),'ok'); btn.textContent=tx('Registered ✓','اتسجّل ✓'); f.reset(); })
     .catch(function(){ btn.disabled=false; say(tx('Something went wrong. Please try again in a moment.','حصلت مشكلة، جرّب تاني بعد شوية.'),'err'); });
   });
+})();
+</script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('[data-ask]');
+  if(!btns.length) return;
+  Array.prototype.forEach.call(btns,function(b){
+    b.addEventListener('click',function(){
+      var tpl=document.getElementById('inqTpl'),req=document.getElementById('request');
+      var want=b.getAttribute('data-ask')||'';
+      if(tpl){ for(var i=0;i<tpl.options.length;i++){ var o=tpl.options[i]; if(o.getAttribute('data-k')===want||o.value===want){ tpl.value=o.value; break; } } }
+      if(req&&req.scrollIntoView) req.scrollIntoView({behavior:'smooth',block:'start'});
+      var n=document.getElementById('inqName');
+      if(n) setTimeout(function(){ try{n.focus({preventScroll:true})}catch(e){} },450);
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  if(window.__qlang!=='en') return;
+  var f=document.getElementById('qg-footer');
+  if(f){ f.setAttribute('dir','ltr'); f.setAttribute('lang','en'); }
+  if(window.__qapply) window.__qapply('en');
 })();
 </script>
 </body>
