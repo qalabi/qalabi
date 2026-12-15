@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مَجرى — شحن وتوصيل</title>
+<meta name="description" content="مَجرى: شحن محلي ودولي وتوصيل نفس اليوم. تابع شحنتك برقم الطلب، وشوف الخدمات والأسعار، واطلب عرض سعر.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f172a'/%3E%3Cpath d='M7 19h12l4-6h2v8H7z' fill='%230e7490'/%3E%3Ccircle cx='11' cy='23' r='2' fill='%23f59e0b'/%3E%3Ccircle cx='21' cy='23' r='2' fill='%23f59e0b'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#track">تخطَّ للتتبع</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mk"></span>مَجرى<small>شحن وتوصيل</small></a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#track">تتبّع</a>
+      <a href="#services">الخدمات</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a class="navcta" href="#quote">عرض سعر</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap heroGrid">
+    <div>
+      <p class="kicker">محلي · دولي · نفس اليوم</p>
+      <h1>شحنتك فين دلوقتي؟ اكتب الرقم وشوف.</h1>
+      <p class="lede">تتبّع فوري برقم الشحنة، من الاستلام لحد التسليم، مع وقت الوصول المتوقع. ولو محتاج تشحن حاجة، اطلب عرض سعر في سطرين.</p>
+      <div class="heroBtns">
+        <a class="btn" href="#track">تابع شحنة</a>
+        <a class="btn ghost" href="#quote">عرض سعر</a>
+      </div>
+    </div>
+    <div class="heroCard" aria-hidden="true">
+      <div class="mini"><span class="dot"></span><span class="line"></span></div>
+      <div class="mini"><span class="dot ok"></span><span class="line"></span></div>
+      <div class="mini"><span class="dot"></span><span class="line short"></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="track" class="track">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">تتبّع الشحنة</p>
+      <h2>اكتب رقم الشحنة</h2>
+      <p class="secLede">الأرقام في الديمو جاهزة للتجربة — اضغط على أي واحد منهم.</p>
+    </div>
+
+    <form class="trackForm" id="trackForm" novalidate>
+      <label class="sr" for="tn">رقم الشحنة</label>
+      <input id="tn" type="text" inputmode="text" placeholder="مثال: MJ-1042" autocomplete="off" aria-describedby="tnHint">
+      <button class="btn" type="submit" id="trackBtn">تتبّع</button>
+    </form>
+    <p class="hint" id="tnHint">جرّب: <button type="button" class="chip" data-demo="MJ-1042">MJ-1042</button> <button type="button" class="chip" data-demo="MJ-2087">MJ-2087</button> <button type="button" class="chip" data-demo="MJ-3311">MJ-3311</button></p>
+
+    <div class="panel" id="panel" aria-live="polite">
+      <div class="state empty" id="stateEmpty">
+        <span class="ico" aria-hidden="true">📦</span>
+        <p>مفيش شحنة متتبَّعة لسه. اكتب الرقم فوق أو اضغط على واحد من الأرقام الجاهزة.</p>
+      </div>
+      <div class="state loading" id="stateLoading" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        <p>بندوّر على الشحنة…</p>
+      </div>
+      <div class="state error" id="stateError" hidden>
+        <span class="ico" aria-hidden="true">⚠️</span>
+        <p id="errMsg">مفيش شحنة بالرقم ده. راجع الرقم وجرّب تاني.</p>
+      </div>
+      <div class="result" id="stateResult" hidden>
+        <div class="rHead">
+          <div>
+            <p class="rKicker">رقم الشحنة</p>
+            <p class="rNum" id="rNum" dir="ltr">—</p>
+          </div>
+          <div class="rMeta">
+            <span class="badge" id="rBadge">—</span>
+            <p class="rEta" id="rEta">—</p>
+          </div>
+        </div>
+        <ol class="steps" id="rSteps"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">الخدمات</p>
+      <h2>إيه اللي بنشحنه وإزاي</h2>
+      <p class="secLede">الأسعار تبدأ من الأرقام دي، والنهائي بعد الوزن والوجهة.</p>
+    </div>
+    <div class="tableWrap">
+      <table class="servT">
+        <thead><tr><th>الخدمة</th><th>المدة</th><th>الوزن</th><th>يبدأ من</th></tr></thead>
+        <tbody id="servBody"></tbody>
+      </table>
+    </div>
+    <div class="curRow">
+      <label for="cur">العملة</label>
+      <select id="cur">
+        <option value="USD" selected>$ USD</option>
+        <option value="EUR">€ EUR</option>
+        <option value="GBP">£ GBP</option>
+        <option value="AED">AED</option>
+        <option value="SAR">SAR</option>
+      </select>
+      <span class="curNote">التحويل تقديري، والفاتورة بالدولار.</span>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إزاي بنشتغل</p><h2>ثلاث خطوات</h2></div>
+    <ol class="howList">
+      <li><b>احجز الشحنة</b><span>الأبعاد والوجهة، وبنأكد السعر والميعاد.</span></li>
+      <li><b>بنستلم ونشحن</b><span>بوليصة ورقم تتبّع بيوصلك على نفس الوسيلة.</span></li>
+      <li><b>تتابع وتستلم</b><span>التتبّع بيتحدّث في كل مرحلة لحد التسليم.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="quote" class="quote">
+  <div class="wrap quoteGrid">
+    <div>
+      <p class="kicker">عرض سعر</p>
+      <h2>ابعت تفاصيل الشحنة</h2>
+      <p class="lede small">الفورم طلب عرض سعر: بنرد عليك على نفس وسيلة التواصل بالسعر والميعاد. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">مفيش شحنة مختارة — التفاصيل بتتكتب لوحدها لو تتبّعت رقم.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>من / إلى<input type="text" id="fRoute" placeholder="المدينة اللي بتشحن منها وإليها"></label>
+      <label>ملاحظات<input type="text" id="fNote" placeholder="الوزن، عدد الكراتين، أي تفاصيل"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب عرض السعر</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مَجرى — شحن وتوصيل. الأرقام والأسعار أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#quote">عرض سعر</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
