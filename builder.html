@@ -146,6 +146,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 <link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:title" content="مولّد صفحات المتاجر — قالبي"><meta property="og:description" content="مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف واحد. كل حاجة جوه المتصفح، بدون سيرفر وبدون رفع صور."><meta property="og:url" content="https://qalabi.github.io/qalabi/builder.html">
 </head>
 <body>
 <header class="top">
@@ -183,7 +184,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
           <b>ارفع صورة المنتج</b>
           <span>اسحب الصورة هنا أو اضغط — JPG أو PNG</span>
         </div>
-        <input type="file" id="file-main" accept="image/*" class="sr">
+        <input type="file" id="file-main" accept="image/*" class="sr" aria-label="اختيار الصورة الرئيسية">
         <div class="thumb-row" id="thumb-row" hidden>
           <div class="thumb"><img id="thumb-img" alt="صورة المنتج"></div>
           <div class="thumb-info">
@@ -196,7 +197,7 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
 
         <label class="f">صور إضافية <span class="opt">— اختياري، لحد 3</span></label>
         <div class="gallery" id="gallery"></div>
-        <input type="file" id="file-gal" accept="image/*" class="sr" multiple>
+        <input type="file" id="file-gal" accept="image/*" class="sr" multiple aria-label="اختيار صور المعرض">
         <button type="button" class="mini-btn" id="gal-add">＋ ضيف صورة</button>
       </section>
 

@@ -43,7 +43,7 @@
     if (all.length < 6) return;
     var bar = document.createElement('div');
     bar.className = 'cat-search';
-    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off">' +
+    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off" aria-label="بحث في القوالب">' +
       '<span class="cat-n" aria-live="polite"></span>';
     var box = document.createElement('p');
     box.className = 'cat-empty';
