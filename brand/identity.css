@@ -29,3 +29,20 @@ body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
 .brand .mark .q-en{display:none}
 html[lang="en"] .brand .mark .q-ar{display:none}
 html[lang="en"] .brand .mark .q-en{display:inline}
+
+/* ---- presentation layer: rhythm, package cards, price row, catalogue cards ---- */
+.wrap{max-width:1180px}
+.pkg{border-radius:18px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.pkg:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(26,21,18,.12);border-color:#E3D2C4}
+.pkg .body{padding:20px 20px 22px;gap:14px}
+.pkg h3{font-size:21px}
+.pkg .price{font-size:22px;font-weight:800;letter-spacing:-.4px}
+.local-price{font-size:13px;font-weight:700;color:var(--accent-2);background:var(--soft);border-radius:999px;padding:3px 10px}
+.chips .chip{border-radius:999px}
+.btn{border-radius:999px}
+.sec-label{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent-2)}
+.grid.g3{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.card{border-radius:18px;padding:24px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(26,21,18,.10);border-color:#E3D2C4}
+.card h3{font-size:20px;letter-spacing:-.2px}
+@media(max-width:560px){.card{padding:18px}.pkg h3{font-size:19px}}
