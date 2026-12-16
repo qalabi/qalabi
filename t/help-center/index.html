@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل · مركز مساعدة</title>
+<meta name="description" content="دليل: مركز مساعدة ببحث في المقالات، أقسام، وأسئلة بتتفتح، وتقييم لكل مقال.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3d3a'/%3E%3Cpath d='M11 14a5 5 0 1 1 6 4.9V21h-2v-3.6A5 5 0 0 1 11 14z' fill='%23a7e8c4'/%3E%3Crect x='14.5' y='22' width='3' height='3' rx='1' fill='%23a7e8c4'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#search">تخطَّ إلى البحث</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#search"><span class="mk"></span>دليل<small>مركز مساعدة</small></a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#search">ابحث</a>
+      <a href="#topics">الأقسام</a>
+      <a href="#contact">تواصل</a>
+      <a class="navcta" href="#contact">محتاج مساعدة</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="search" class="hero">
+  <div class="wrap">
+    <p class="kicker">مركز مساعدة</p>
+    <h1>إزاي نساعدك النهارده؟</h1>
+    <form class="search" id="searchForm" role="search" novalidate>
+      <label class="sr" for="q">ابحث في المقالات</label>
+      <input id="q" type="search" placeholder="اكتب كلمة: فاتورة، اشتراك، إلغاء…" autocomplete="off" aria-describedby="qHint">
+      <button class="btn" type="submit">ابحث</button>
+    </form>
+    <p class="hint" id="qHint">جرّب: <button type="button" class="chip" data-q="فاتورة">فاتورة</button> <button type="button" class="chip" data-q="اشتراك">اشتراك</button> <button type="button" class="chip" data-q="إلغاء">إلغاء</button></p>
+  </div>
+</section>
+
+<section id="topics" class="topics">
+  <div class="wrap topicsGrid">
+    <aside class="toc" aria-label="فهرس الأقسام">
+      <p class="tocTitle">الأقسام</p>
+      <ul id="tocList"></ul>
+    </aside>
+
+    <div class="articles">
+      <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+      <div id="arts"></div>
+      <div class="empty" id="empty" hidden>
+        <p><b>مفيش نتيجة للكلمة دي.</b></p>
+        <p>جرّب كلمة أقصر أو عامة أكتر، أو ابعتلنا من قسم التواصل تحت وإحنا نرد.</p>
+        <button class="btn ghost small" type="button" id="clearQ">امسح البحث</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contactGrid">
+    <div>
+      <p class="kicker">لسه محتاج مساعدة</p>
+      <h2>ابعتلنا سؤالك</h2>
+      <p class="lede small">الفورم ده للاستفسار: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">مفيش مقال مفتوح. افتح أي سؤال من فوق وهيتكتب هنا.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الموضوع<input type="text" id="fTopic" placeholder="بيتكتب لوحده من المقال" readonly></label>
+      <label>سؤالك<input type="text" id="fNote" placeholder="اكتب تفاصيل المشكلة"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت السؤال</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>دليل · مركز مساعدة. المحتوى أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#contact">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
