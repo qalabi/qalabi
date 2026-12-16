@@ -20,11 +20,11 @@
   --line:#E7DCC9;--line-2:#EFE7D8;
   --accent:#B4522F;--accent-2:#9C4526;--soft:#FBEAE1;
   --warm:#A9752A;--warm-soft:#FBF0D8;
-  --display:'Fraunces','Amiri',Georgia,serif;
+  --display:'IBM Plex Sans Arabic';
 }
-body{font-family:'Fraunces','Amiri',Georgia,serif}
+body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
 .brand .logo-mark{width:28px;height:28px;flex:0 0 28px}
-.brand .mark{font-family:'Fraunces','Amiri',Georgia,serif;font-weight:700}
+.brand .mark{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;font-weight:700}
 /* الاسم يتبدّل مع اللغة: قالبي / Qalabi */
 .brand .mark .q-en{display:none}
 html[lang="en"] .brand .mark .q-ar{display:none}
