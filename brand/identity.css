@@ -20,7 +20,7 @@
   --line:#E7DCC9;--line-2:#EFE7D8;
   --accent:#B4522F;--accent-2:#9C4526;--soft:#FBEAE1;
   --warm:#A9752A;--warm-soft:#FBF0D8;
-  --display:'IBM Plex Sans Arabic';
+  --display:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
 }
 body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
 .brand .logo-mark{width:28px;height:28px;flex:0 0 28px}
