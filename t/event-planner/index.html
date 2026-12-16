@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إيقاع — تنظيم مناسبات</title>
+<meta name="description" content="إيقاع: تنظيم مناسبات وبرامج حفلات. رتّب فقرات الحفل بالسحب، وشوف المواعيد والسعر بيتحسبوا لوحدهم، وابعت طلب تنظيم.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2a41'/%3E%3Crect x='8' y='14' width='3' height='8' rx='1.5' fill='%23e0a458'/%3E%3Crect x='14' y='9' width='3' height='13' rx='1.5' fill='%23e0a458'/%3E%3Crect x='20' y='12' width='3' height='10' rx='1.5' fill='%23e0a458'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#plan">تخطَّ إلى المخطّط</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mk"></span>إيقاع<small>تنظيم مناسبات</small></a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#plan">المخطّط</a>
+      <a href="#what">إيه بنعمله</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a class="navcta" href="#ask">اطلب تنظيم</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap">
+    <p class="kicker">حفلات · مؤتمرات · مناسبات عائلية</p>
+    <h1>رتّب فقرات الحفل، وشوف المواعيد بتمشي لوحدها.</h1>
+    <p class="lede">اسحب الفقرة لمكانها، غيّر مدتها، والبداية والنهاية والإجمالي بيتحسبوا على طول. اللي تعمله هنا بيتبعت مع طلب التنظيم زي ما هو.</p>
+    <div class="heroBtns">
+      <a class="btn" href="#plan">افتح المخطّط</a>
+      <a class="btn ghost" href="#what">شوف الخدمات</a>
+    </div>
+  </div>
+</section>
+
+<section id="plan" class="plan">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">المخطّط</p>
+      <h2>برنامج الحفل</h2>
+      <p class="secLede">اسحب أي فقرة من المقبض اللي على اليمين، أو استخدم الأسهم. الوقت بيتحدّث مع كل تغيير.</p>
+    </div>
+
+    <div class="planGrid">
+      <div class="board">
+        <div class="boardTop">
+          <label class="startLbl" for="start">بداية الحفل</label>
+          <input type="time" id="start" value="19:00" aria-label="بداية الحفل">
+          <span class="boardMeta" id="boardMeta">—</span>
+        </div>
+        <ul class="items" id="items" aria-label="فقرات الحفل"></ul>
+        <div class="addRow">
+          <label class="sr" for="newItem">فقرة جديدة</label>
+          <input id="newItem" type="text" placeholder="اسم فقرة جديدة" autocomplete="off">
+          <button class="btn small" id="addBtn" type="button">ضيف</button>
+        </div>
+        <div class="quick" id="quick" aria-label="فقرات جاهزة"></div>
+      </div>
+
+      <aside class="summary">
+        <p class="sKicker">الملخّص</p>
+        <dl class="sList">
+          <div><dt>عدد الفقرات</dt><dd id="sCount">—</dd></div>
+          <div><dt>مدة الحفل</dt><dd id="sDur">—</dd></div>
+          <div><dt>البداية</dt><dd id="sStart" dir="ltr">—</dd></div>
+          <div><dt>النهاية</dt><dd id="sEnd" dir="ltr">—</dd></div>
+        </dl>
+        <div class="cost">
+          <span>التكلفة التقديرية</span>
+          <b id="sCost" dir="ltr">—</b>
+        </div>
+        <div class="curRow">
+          <label for="cur">العملة</label>
+          <select id="cur">
+            <option value="USD" selected>$ USD</option>
+            <option value="EUR">€ EUR</option>
+            <option value="GBP">£ GBP</option>
+            <option value="AED">AED</option>
+            <option value="SAR">SAR</option>
+          </select>
+        </div>
+        <button class="btn wide" id="go" type="button">كمّل الطلب</button>
+        <p class="sNote">المدة والتكلفة تقديرية، وبتتأكد بعد ما نشوف المكان.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="what">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إيه بنعمله</p><h2>خدمات التنظيم</h2></div>
+    <div class="cards">
+      <article class="card"><h3>ترتيب البرنامج</h3><p>برنامج زمني للفقرات، ومتابعة التنفيذ يوم المناسبة.</p></article>
+      <article class="card"><h3>الصوت والإضاءة</h3><p>تجهيز الصوت والإضاءة حسب المكان وعدد الضيوف.</p></article>
+      <article class="card"><h3>التنسيق مع المورّدين</h3><p>تنسيق مع القاعة والضيافة والتصوير في جدول واحد.</p></article>
+      <article class="card"><h3>إدارة يوم المناسبة</h3><p>مسؤول واحد بيتابع الفقرات والمواعيد معاك.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="secHead"><p class="kicker">إزاي بنشتغل</p><h2>ثلاث خطوات</h2></div>
+    <ol class="steps">
+      <li><b>رتّب البرنامج</b><span>من المخطّط فوق، بالترتيب اللي يناسبك.</span></li>
+      <li><b>ابعت الطلب</b><span>اسمك ووسيلة تواصل، والبرنامج بيوصل مع الطلب.</span></li>
+      <li><b>نأكد وننفّذ</b><span>بنراجع المكان والمواعيد، وبنمشي على البرنامج يوم المناسبة.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">طلب تنظيم</p>
+      <h2>ابعت البرنامج</h2>
+      <p class="lede small">الفورم طلب واستفسار: البرنامج اللي رتّبته فوق بيتكتب هنا لوحده. بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="pickEcho" id="pickEcho">لسه مفيش برنامج — رتّب فقرة أو اتنين من فوق.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input type="text" id="fName" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input type="text" id="fContact" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>البرنامج<textarea id="fPlan" rows="3" readonly placeholder="بيتكتب لوحده من المخطّط"></textarea></label>
+      <label>ملاحظات<input type="text" id="fNote" placeholder="المكان، عدد الضيوف، التاريخ"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت طلب التنظيم</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>إيقاع — تنظيم مناسبات. البرامج والأسعار أمثلة للعرض.</p>
+    <p><a href="https://wa.me/447700900123">واتساب</a> · <a href="#ask">طلب تنظيم</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
