@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نِطاق — خطط وأسعار</title>
+<meta name="description" content="نِطاق: قالب صفحة أسعار بثلاث خطط، تبديل شهري وسنوي، جدول مقارنة كامل، وأسئلة شائعة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d2b2b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%237ee0c0' stroke-width='2.6'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#plans">تخطَّ إلى الخطط</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>نِطاق<small>خطط وأسعار</small></a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#plans">الخطط</a>
+      <a href="#compare">المقارنة</a>
+      <a href="#faq">أسئلة</a>
+      <a class="navcta" href="#contact">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <p class="kicker">خطط واضحة</p>
+    <h1>اختار الخطة اللي على مقاس شغلك.</h1>
+    <p class="lede">تلات خطط، سعر مكتوب من غير نجوم، وتبديل شهري وسنوي في نفس الصفحة. السنوي بيوفّر 20%.</p>
+
+    <div class="toggleRow">
+      <div class="toggle" role="group" aria-label="دورة الفوترة">
+        <button type="button" class="tg on" id="tgM" aria-pressed="true">شهري</button>
+        <button type="button" class="tg" id="tgY" aria-pressed="false">سنوي <span class="save">-20%</span></button>
+      </div>
+      <label class="curWrap">العملة
+        <select id="cur">
+          <option value="USD" selected>دولار</option>
+          <option value="EUR">يورو</option>
+          <option value="GBP">جنيه إسترليني</option>
+          <option value="AED">درهم</option>
+          <option value="SAR">ريال</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="plans">
+  <div class="wrap">
+    <div class="grid3">
+      <article class="plan">
+        <h2>أساسي</h2>
+        <p class="who">لصفحة واحدة بتعرض شغلك.</p>
+        <p class="price"><span class="amt" data-usd="12"></span><span class="per" data-per="mo">/ شهر</span></p>
+        <p class="bill" data-bill>بيتحاسب شهري، وتقدر توقف في أي وقت.</p>
+        <ul class="feats">
+          <li>صفحة واحدة</li>
+          <li>استضافة على GitHub Pages</li>
+          <li>تحديث المحتوى بنفسك</li>
+          <li>دعم على الإيميل</li>
+        </ul>
+        <a class="btn ghost wide" href="#contact">استفسر عن الخطة</a>
+      </article>
+
+      <article class="plan rec">
+        <span class="tag">الأكتر طلبًا</span>
+        <h2>احترافي</h2>
+        <p class="who">لصاحب شغل عايز صفحات وأقسام.</p>
+        <p class="price"><span class="amt" data-usd="29"></span><span class="per" data-per="mo">/ شهر</span></p>
+        <p class="bill" data-bill>بيتحاسب شهري، وتقدر توقف في أي وقت.</p>
+        <ul class="feats">
+          <li>لحد 6 صفحات</li>
+          <li>أقسام وكتالوج بسيط</li>
+          <li>فورم استفسار</li>
+          <li>مراجعة محتوى مرة كل شهر</li>
+          <li>دعم على واتساب</li>
+        </ul>
+        <a class="btn wide" href="#contact">استفسر عن الخطة</a>
+      </article>
+
+      <article class="plan">
+        <h2>مؤسسات</h2>
+        <p class="who">لفريق بيشتغل على أكتر من علامة.</p>
+        <p class="price"><span class="amt" data-usd="79"></span><span class="per" data-per="mo">/ شهر</span></p>
+        <p class="bill" data-bill>بيتحاسب شهري، وتقدر توقف في أي وقت.</p>
+        <ul class="feats">
+          <li>صفحات غير محدودة</li>
+          <li>أكتر من علامة تحت حساب واحد</li>
+          <li>تسليم ملفات مفتوحة</li>
+          <li>مراجعة محتوى كل أسبوعين</li>
+          <li>دعم بأولوية</li>
+        </ul>
+        <a class="btn ghost wide" href="#contact">استفسر عن الخطة</a>
+      </article>
+    </div>
+    <p class="fine">الأسعار بالعملة المختارة. الدفع مش على الصفحة: الفورم للاستفسار بس.</p>
+  </div>
+</section>
+
+<section id="compare" class="compare">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">02 — المقارنة</p>
+      <h2>إيه الفرق بينهم</h2>
+    </div>
+    <div class="tableWrap">
+      <table class="matrix">
+        <caption class="sr">مقارنة الخطط</caption>
+        <thead>
+          <tr><th scope="col">البند</th><th scope="col">أساسي</th><th scope="col" class="recCol">احترافي</th><th scope="col">مؤسسات</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">عدد الصفحات</th><td>1</td><td class="recCol">6</td><td>غير محدود</td></tr>
+          <tr><th scope="row">كتالوج / أقسام</th><td><span class="no">—</span></td><td class="recCol"><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><th scope="row">فورم استفسار</th><td><span class="no">—</span></td><td class="recCol"><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><th scope="row">مراجعة محتوى</th><td><span class="no">—</span></td><td class="recCol">شهرية</td><td>كل أسبوعين</td></tr>
+          <tr><th scope="row">ملفات مفتوحة</th><td><span class="yes">✓</span></td><td class="recCol"><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><th scope="row">أكتر من علامة</th><td><span class="no">—</span></td><td class="recCol"><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><th scope="row">دعم</th><td>إيميل</td><td class="recCol">واتساب</td><td>بأولوية</td></tr>
+          <tr><th scope="row">مدة الرد المتوقعة</th><td>يوم عمل</td><td class="recCol">نفس اليوم</td><td>خلال ساعات</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap faqGrid">
+    <div>
+      <p class="kicker">03 — أسئلة</p>
+      <h2>أسئلة بتتكرر</h2>
+      <p class="lede small">لو سؤالك مش هنا، ابعته من الفورم تحت.</p>
+    </div>
+    <div class="faqList" id="faqList">
+      <details><summary>أقدر أغيّر الخطة بعدين؟</summary><p>أيوه، الترقية بتتفعّل على طول والفرق بيتحسب بالتناسب عن الأيام الباقية. التنزيل بيبدأ من دورة الفوترة اللي بعدها.</p></details>
+      <details><summary>في تجربة مجانية؟</summary><p>مفيش تجربة تلقائية. بنعمل مراجعة أولى على صفحة واحدة قبل الاشتراك، وبعدها تقرر.</p></details>
+      <details><summary>السعر ثابت ولا بيتغير؟</summary><p>السعر المكتوب هو سعر الدورة الحالية. أي تغيير بيتم إبلاغه قبل دورة كاملة على الأقل.</p></details>
+      <details><summary>بدفع إزاي؟</summary><p>الدفع مش على الصفحة دي. بعد الاستفسار بنبعت طرق الدفع المتاحة، والاشتراك بيتفعّل بعد التحصيل.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contactGrid">
+    <div>
+      <p class="kicker">04 — استفسار</p>
+      <h2>محتاج تعرف أنهي خطة؟</h2>
+      <p class="lede small">اكتب اللي محتاجه، وإحنا نقولك الخطة المناسبة. مفيش دفع على الصفحة ومفيش التزام.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الخطة
+        <select id="fPlan">
+          <option>أساسي</option>
+          <option selected>احترافي</option>
+          <option>مؤسسات</option>
+          <option>مش متأكد</option>
+        </select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن شغلك"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>نِطاق · قالب صفحة أسعار. الأرقام أمثلة للعرض.</p>
+    <p><a href="#plans">الخطط</a> · <a href="#contact">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
