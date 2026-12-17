@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميزان — عرض سعر للمستقلين</title>
+<meta name="description" content="ميزان: قالب صفحة واحدة لبناء عرض سعر ببنود وحساب تلقائي للخصم والضريبة والإجمالي، مع ورقة عرض قابلة للطباعة وطلب استفسار.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101828'/%3E%3Cpath d='M9 21h14M16 9v12M11 13h10' stroke='%23ffcf5c' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#build">تخطَّ إلى بناء العرض</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>ميزان<small>عروض أسعار</small></a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#build">البناء</a>
+      <a href="#preview">المعاينة</a>
+      <a href="#services">الخدمات</a>
+      <a class="navcta" href="#contact">اطلب عرض</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">للمستقلين والوكالات</p>
+      <h1>عرض سعر مرتّب في دقيقتين.</h1>
+      <p class="lede">اكتب البنود والكميات، والخصم والضريبة والإجمالي بيتحسبوا لوحدهم، وتطلع ورقة عرض جاهزة للطباعة أو للتصدير PDF من المتصفح.</p>
+      <div class="heroBtns">
+        <a class="btn" href="#build">ابدأ العرض</a>
+        <a class="btn ghost" href="#preview">شوف المعاينة</a>
+      </div>
+      <ul class="heroList">
+        <li>حساب لحظي لكل بند</li>
+        <li>عملة قابلة للتغيير</li>
+        <li>ورقة عرض للطباعة</li>
+      </ul>
+    </div>
+    <figure class="heroCard">
+      <div class="miniSheet">
+        <div class="msHead"><b>عرض سعر</b><span id="miniNo">Q-1042</span></div>
+        <div class="msRow"><span>تصميم هوية</span><b>1 × 900</b></div>
+        <div class="msRow"><span>صفحات الموقع</span><b>5 × 180</b></div>
+        <div class="msRow"><span>كتابة المحتوى</span><b>3 × 120</b></div>
+        <div class="msTotal"><span>الإجمالي</span><b id="miniTotal">$2,160</b></div>
+      </div>
+      <figcaption>الورقة اللي بتطلع في الآخر.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="build" class="build">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">01 — البناء</p>
+      <h2>ابنِ العرض بند بند</h2>
+      <p class="lede small">كل صف بند: وصف، كمية، سعر وحدة. الإجمالي بيتحدّث مع أي حرف.</p>
+    </div>
+
+    <div class="buildGrid">
+      <div class="panel">
+        <div class="fields">
+          <label>اسم العميل<input id="client" type="text" placeholder="مثال: شركة نُور" autocomplete="off"></label>
+          <label>اسم المشروع<input id="project" type="text" placeholder="مثال: موقع تعريفي" autocomplete="off"></label>
+          <label>رقم العرض<input id="qno" type="text" value="Q-1042" autocomplete="off"></label>
+          <label>التاريخ<input id="qdate" type="date"></label>
+        </div>
+
+        <div class="tableWrap">
+          <table class="items" id="itemsTable">
+            <caption class="sr">بنود عرض السعر</caption>
+            <thead>
+              <tr><th scope="col">البند</th><th scope="col">الكمية</th><th scope="col">سعر الوحدة</th><th scope="col">الإجمالي</th><th scope="col"><span class="sr">حذف</span></th></tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div class="empty" id="empty" hidden>
+            <p><b>مفيش بنود لسه.</b></p>
+            <p>ضيف أول بند تحت، أو ابدأ من بند جاهز.</p>
+          </div>
+        </div>
+
+        <div class="addRow">
+          <button class="btn small" type="button" id="addBtn">+ ضيف بند</button>
+          <span class="presets" id="presets">
+            <button type="button" class="chip" data-p="تصميم هوية|1|900">تصميم هوية</button>
+            <button type="button" class="chip" data-p="صفحة موقع|1|180">صفحة موقع</button>
+            <button type="button" class="chip" data-p="كتابة محتوى|1|120">كتابة محتوى</button>
+          </span>
+        </div>
+
+        <div class="fields fields2">
+          <label>خصم %<input id="disc" type="number" min="0" max="100" step="1" value="0" inputmode="numeric"></label>
+          <label>ضريبة %<input id="tax" type="number" min="0" max="40" step="1" value="14" inputmode="numeric"></label>
+          <label>العملة
+            <select id="cur">
+              <option value="USD" selected>دولار أمريكي</option>
+              <option value="EUR">يورو</option>
+              <option value="GBP">جنيه إسترليني</option>
+              <option value="AED">درهم إماراتي</option>
+              <option value="SAR">ريال سعودي</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <aside class="sum" aria-live="polite">
+        <p class="sumTitle">ملخّص العرض</p>
+        <div class="sumRow"><span>عدد البنود</span><b id="sCount">3</b></div>
+        <div class="sumRow"><span>المجموع</span><b id="sSub">0</b></div>
+        <div class="sumRow"><span>الخصم</span><b id="sDisc">0</b></div>
+        <div class="sumRow"><span>الضريبة</span><b id="sTax">0</b></div>
+        <div class="sumRow total"><span>الإجمالي</span><b id="sTotal">0</b></div>
+        <p class="sumNote" id="sumNote">الأسعار تقديرية، والدفع مش على الصفحة.</p>
+        <div class="sumBtns">
+          <button class="btn wide" type="button" id="printBtn">اطبع العرض</button>
+          <button class="btn ghost wide" type="button" id="resetBtn">تفريغ البنود</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="preview" class="preview">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">02 — المعاينة</p>
+      <h2>الورقة اللي بتطلع</h2>
+      <p class="lede small">نفس اللي فوق، بس في شكل ورقة عرض: رقم وتاريخ وعميل وبنود وإجمالي.</p>
+    </div>
+
+    <div class="sheet" id="sheet">
+      <div class="shTop">
+        <div class="shBrand"><span class="mk"></span><div><b>ميزان</b><small>عروض أسعار واستشارات</small></div></div>
+        <div class="shMeta">
+          <div><span>رقم العرض</span><b id="shNo">Q-1042</b></div>
+          <div><span>التاريخ</span><b id="shDate">—</b></div>
+        </div>
+      </div>
+      <div class="shClient">
+        <div><span>السيد / الشركة</span><b id="shClient">—</b></div>
+        <div><span>المشروع</span><b id="shProject">—</b></div>
+      </div>
+      <table class="shTable">
+        <thead><tr><th>البند</th><th>الكمية</th><th>سعر الوحدة</th><th>الإجمالي</th></tr></thead>
+        <tbody id="shRows"></tbody>
+      </table>
+      <div class="shTotals">
+        <div><span>المجموع</span><b id="shSub">0</b></div>
+        <div><span>الخصم</span><b id="shDisc">0</b></div>
+        <div><span>الضريبة</span><b id="shTax">0</b></div>
+        <div class="big"><span>الإجمالي</span><b id="shTotal">0</b></div>
+      </div>
+      <p class="shNote">صلاحية العرض 14 يوم من تاريخه. الأسعار بالعملة المختارة، والتنفيذ يبدأ بعد الموافقة المكتوبة.</p>
+      <div class="shSign"><span>توقيع المُصدر</span><span>توقيع العميل</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="secHead">
+      <p class="kicker">03 — الخدمات</p>
+      <h2>اللي بيدخل في العروض</h2>
+    </div>
+    <div class="cards">
+      <article class="card"><h3>تصميم واجهات</h3><p>هوية وصفحات، بتسليم ملفات مفتوحة ومراجعتين.</p></article>
+      <article class="card"><h3>تطوير صفحات</h3><p>صفحات ستاتيك سريعة، من غير سيرفر ولا لوحة تحكم.</p></article>
+      <article class="card"><h3>محتوى ونسخ</h3><p>نصوص عربية مكتوبة للجمهور، مع تعديل واحد مجاني.</p></article>
+    </div>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>تكتب البنود</h3><p>أو تبدأ من بند جاهز وتعدّله.</p></div>
+      <div class="step"><span>2</span><h3>تظبط الخصم والضريبة</h3><p>الإجمالي بيتحسب لوحده.</p></div>
+      <div class="step"><span>3</span><h3>تطبع أو تصدّر</h3><p>Ctrl/Cmd + P وتختار «حفظ PDF».</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contactGrid">
+    <div>
+      <p class="kicker">04 — استفسار</p>
+      <h2>عايز العرض ده لشغلك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة، ومفيش التزام بعرض سعر معيّن.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع الشغل
+        <select id="fType">
+          <option>موقع تعريفي</option>
+          <option>متجر</option>
+          <option>هوية بصرية</option>
+          <option>حاجة تانية</option>
+        </select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن المشروع"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>ميزان · قالب عرض سعر. الأرقام في الصفحة أمثلة للعرض.</p>
+    <p><a href="#build">البناء</a> · <a href="#contact">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
