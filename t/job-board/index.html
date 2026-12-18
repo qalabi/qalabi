@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>باب — وظائف وشواغر</title>
+<meta name="description" content="باب: قالب صفحة وظائف بفلترة بنوع العمل والمستوى، شواغر بتتفتح بتفاصيلها، وحالة فراغ وفورم تقديم.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171b3d'/%3E%3Cpath d='M9 22V12a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v10' fill='none' stroke='%238fb4ff' stroke-width='2.4'/%3E%3Cpath d='M9 17h14' stroke='%238fb4ff' stroke-width='2.4'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#jobs">تخطَّ إلى الشواغر</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>باب<small>وظائف</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#jobs">الشواغر</a>
+      <a href="#apply">قدّم</a>
+      <a href="#how">إزاي بنختار</a>
+      <a class="navcta" href="#apply">ابعت سيرتك</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">وظائف مفتوحة</p>
+      <h1>شواغر مكتوبة بوضوح.</h1>
+      <p class="lede">كل شاغر فيه المهام والمتطلبات والمدى السعري من الأول. من غير «برجاء إرسال السيرة الذاتية» وخلاص.</p>
+      <div class="heroStats">
+        <div><b id="openCount">6</b><span>شواغر مفتوحة</span></div>
+        <div><b>3</b><span>أنواع عمل</span></div>
+        <div><b>7</b><span>أيام للرد</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">إيه اللي بتلاقيه في كل شاغر</p>
+      <ul>
+        <li>المهام اليومية مكتوبة</li>
+        <li>المتطلبات الأساسية والمفيدة</li>
+        <li>المدى السعري بالدولار</li>
+        <li>نوع العمل والمستوى</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="jobs" class="jobs">
+  <div class="wrap">
+    <div class="filters">
+      <div class="fgroup" role="group" aria-label="نوع العمل">
+        <span class="flabel">نوع العمل</span>
+        <button type="button" class="fbtn on" data-type="all">كلها</button>
+        <button type="button" class="fbtn" data-type="full">دوام كامل</button>
+        <button type="button" class="fbtn" data-type="part">جزئي</button>
+        <button type="button" class="fbtn" data-type="remote">عن بعد</button>
+      </div>
+      <div class="fgroup" role="group" aria-label="المستوى">
+        <span class="flabel">المستوى</span>
+        <button type="button" class="fbtn lvl on" data-level="all">كلها</button>
+        <button type="button" class="fbtn lvl" data-level="junior">مبتدئ</button>
+        <button type="button" class="fbtn lvl" data-level="mid">متوسط</button>
+        <button type="button" class="fbtn lvl" data-level="senior">خبير</button>
+      </div>
+      <label class="search">بحث
+        <input id="q" type="search" placeholder="اكتب مسمى الوظيفة أو مهارة" autocomplete="off">
+      </label>
+    </div>
+
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+    <div id="list"></div>
+
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش شاغر مطابق للفلتر ده.</b></p>
+      <p>جرّب تشيل فلتر أو تبحث بكلمة أقصر.</p>
+      <button class="btn ghost" type="button" id="resetF">شيل كل الفلاتر</button>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <p class="kicker">02 — الاختيار</p>
+    <h2>إزاي بنختار</h2>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>بنسيب السيرة</h3><p>بنقرا المهام اللي اشتغلت عليها، مش عدد الصفحات.</p></div>
+      <div class="step"><span>2</span><h3>مكالمة 20 دقيقة</h3><p>عن الشغل نفسه، وأسئلتك إنت الأول.</p></div>
+      <div class="step"><span>3</span><h3>مهمة مصغّرة</h3><p>ساعتين شغل مدفوعين، وبعدها قرار في 7 أيام.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="apply" class="apply">
+  <div class="wrap applyGrid">
+    <div>
+      <p class="kicker">03 — تقديم</p>
+      <h2>قدّم على شاغر</h2>
+      <p class="lede small">الفورم للاستفسار والتقديم على القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+      <div class="pickEcho" id="pickEcho">مفيش شاغر مفتوح. افتح أي شاغر من فوق وهيتكتب هنا لوحده.</div>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الشاغر<input id="fRole" type="text" placeholder="بيتكتب من الشاغر المفتوح" readonly></label>
+      <label>لينك أعمال أو سيرة<input id="fLink" type="text" placeholder="https://…"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت التقديم</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>باب · قالب وظائف. الشواغر أمثلة للعرض.</p>
+    <p><a href="#jobs">الشواغر</a> · <a href="#apply">قدّم</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
