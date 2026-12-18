@@ -72,6 +72,7 @@ input.bad{border-color:var(--bad);background:#fdf3f2}
 .tag{font-size:.72rem;font-weight:800;background:var(--acc2);color:var(--acc);border-radius:999px;padding:3px 10px}
 .tag.lvl{background:#f1f3fb;color:var(--ink2)}
 .job .jpay{font-family:var(--num);font-size:var(--f4);font-weight:800;color:var(--ok);white-space:nowrap}
+.job .jpay bdi{unicode-bidi:isolate}
 .job[open] summary{border-bottom:1px solid var(--line);background:#fafbff}
 .job .jbody{padding:var(--s2) 16px;font-size:var(--f4);color:var(--ink2)}
 .job .jbody h4{margin:0 0 6px;font-size:var(--f5);color:var(--muted);letter-spacing:.06em}
