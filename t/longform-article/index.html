@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مِداد — مقال طويل بفهرس وشريط قراءة</title>
+<meta name="description" content="مِداد: قالب مقال طويل بفهرس جانبي بيتحرّك مع القراءة، شريط تقدّم، مربّع اقتباس، وزر نسخ الرابط.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23241f1a'/%3E%3Cpath d='M11 9h10M11 16h10M11 23h6' stroke='%23e8b64c' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<a class="skip" href="#body">تخطَّ إلى المقال</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>مِداد<small>مقالات</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#body">المقال</a>
+      <a href="#author">الكاتب</a>
+      <a href="#more">مقالات تانية</a>
+      <a class="navcta" href="#contact">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<article>
+  <header class="artHead">
+    <div class="wrap narrow">
+      <p class="kicker">كتابة المحتوى</p>
+      <h1>إزاي تكتب صفحة تعريفية بتخلّي الزائر يكمّل قراية؟</h1>
+      <p class="dek">الصفحة التعريفية مش «من نحن». دي أول 30 ثانية بيقرر فيها الزائر إذا كان شغلك يخصه ولا لأ. تحت سبع خطوات بتفرق فعلاً.</p>
+      <div class="meta">
+        <span class="who"><span class="av" aria-hidden="true"></span> بقلم فريق مِداد</span>
+        <span>18 ديسمبر 2026</span>
+        <span id="readTime">7 دقايق قراية</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="toc" aria-label="فهرس المقال">
+      <p class="tocTitle">في المقال</p>
+      <ol id="tocList">
+        <li><a href="#s1">ابدأ بالنتيجة</a></li>
+        <li><a href="#s2">اكتب للقارئ مش لنفسك</a></li>
+        <li><a href="#s3">خلّي الأرقام قليلة</a></li>
+        <li><a href="#s4">عنوان لكل قسم</a></li>
+        <li><a href="#s5">زر واحد واضح</a></li>
+        <li><a href="#s6">اختبر الصفحة قبل النشر</a></li>
+      </ol>
+      <button class="copyBtn" type="button" id="copyBtn">انسخ رابط المقال</button>
+      <p class="copied" id="copied" role="status" aria-live="polite"></p>
+    </aside>
+
+    <div class="body" id="body">
+      <p class="lead">أغلب الصفحات التعريفية بتتكتب مرة واحدة وبتتنسى. والنتيجة إن الزائر بيقرا سطرين ويمشي، لأن أول سطرين بيتكلموا عن الشركة مش عنه. الترتيب تحت مش نظرية: كل خطوة ليها أثر ظاهر على الصفحة نفسها.</p>
+
+      <h2 id="s1">1. ابدأ بالنتيجة</h2>
+      <p>أول جملة لازم تجاوب على سؤال واحد: «إيه اللي هيتغير عندي لو اشتغلت معاكم؟» مش «إحنا شركة تأسست سنة كذا». التأسيس والرؤية مكانهم آخر الصفحة أو في الفوتر، لأن الزائر مش بيدور عليهم في أول 30 ثانية.</p>
+      <p>جرّب الصيغة دي: <b>[النتيجة]</b> لـ<b>[مين]</b> من غير <b>[العقبة المعتادة]</b>. سطر واحد، وبعده سطر تاني يقول إزاي.</p>
+
+      <blockquote>
+        <p>لو الجملة الأولى تصلح لأي شركة تانية في نفس المجال، فهي مش بتوصف شغلك.</p>
+      </blockquote>
+
+      <h2 id="s2">2. اكتب للقارئ مش لنفسك</h2>
+      <p>قبل ما تكتب أي فقرة، حدّد مين اللي هتقراها. «كل الناس» مش جمهور، و«الشركات» مش جمهور. الجمهور بيبان من التفاصيل: حجم الشغل، الميزانية، المشكلة اللي بتتكرر.</p>
+      <div class="note">
+        <b>تمرين سريع:</b> اكتب في ورقة اسم عميل واحد حقيقي، واكتب الصفحة له هو بس. بعدين شيل أي اسم وشوف النص لسه مقنع ولا لأ.
+      </div>
+
+      <h2 id="s3">3. خلّي الأرقام قليلة ومظبوطة</h2>
+      <p>رقم واحد مؤكد أقوى من خمسة أرقام تقريبية. ولو الرقم مش موثّق، شيله: العميل بيسأل عنه، ولو معرفتش تجاوب بتخسر ثقته في باقي الصفحة.</p>
+      <figure class="fig">
+        <div class="bars" role="img" aria-label="مقارنة بين صفحة بأرقام كتير وصفحة برقم واحد واضح">
+          <div class="barRow"><span>صفحة بأرقام كتير</span><span class="track"><span class="fill f1"></span></span><b>42%</b></div>
+          <div class="barRow"><span>صفحة برقم واحد واضح</span><span class="track"><span class="fill f2"></span></span><b>78%</b></div>
+        </div>
+        <figcaption>الأرقام هنا للتوضيح بس. القاعدة: رقم تقدر تدافع عنه.</figcaption>
+      </figure>
+
+      <h2 id="s4">4. عنوان لكل قسم</h2>
+      <p>القارئ بيمسح الصفحة بعينه قبل ما يقرا. العناوين لوحدها لازم تحكي القصة كاملة. لو جمعت العناوين في قائمة وكانت مفهومة، فالصفحة مبنية صح.</p>
+
+      <h2 id="s5">5. زر واحد واضح</h2>
+      <p>كل قسم بيعرض خدمة لازم ينتهي بخطوة واحدة: «اطلب عرض» أو «شوف الأعمال». زرارين بنفس الوزن في نفس المكان = الزائر بيختار ولا حاجة.</p>
+
+      <h2 id="s6">6. اختبر الصفحة قبل النشر</h2>
+      <p>افتح الصفحة على موبايل حقيقي، واقرا أول شاشة بس. لو مفهمتش مين بيعمل إيه، المشكلة في أول شاشة مش في باقي الصفحة. وبعد النشر، راقب أي قسم الناس بتسيبه.</p>
+
+      <div class="endNote">
+        <p><b>الخلاصة:</b> نتيجة أولاً، جمهور محدّد، رقم واحد مؤكد، عناوين بتحكي القصة، وزرار واحد في كل قسم.</p>
+      </div>
+
+      <div class="author" id="author">
+        <span class="av big" aria-hidden="true"></span>
+        <div>
+          <b>فريق مِداد</b>
+          <p>بيكتب ويراجع محتوى صفحات التعريف. المقال ده جزء من سلسلة عن كتابة المحتوى العربي.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="more" id="more">
+    <div class="wrap">
+      <h2>مقالات تانية</h2>
+      <div class="moreGrid">
+        <a class="moreCard" href="#body"><span class="tagT">هيكل</span><h3>خريطة صفحة تعريفية في ستة أقسام</h3><p>ترتيب الأقسام وأسباب كل ترتيب.</p></a>
+        <a class="moreCard" href="#body"><span class="tagT">نصوص</span><h3>عشر جمل بتضعّف صفحتك</h3><p>وعشر بدائل مكتوبة تكتبها مكانها.</p></a>
+        <a class="moreCard" href="#body"><span class="tagT">قياس</span><h3>إيه اللي تراقبه بعد النشر</h3><p>ثلاث إشارات بسيطة من غير أدوات معقدة.</p></a>
+      </div>
+    </div>
+  </section>
+</article>
+
+<section id="contact" class="contact">
+  <div class="wrap contactGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لمدونتك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع الموقع
+        <select id="fType">
+          <option>مدونة</option>
+          <option>مجلة إلكترونية</option>
+          <option>صفحة مقالات لشركة</option>
+        </select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن المحتوى"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مِداد · قالب مقال. المحتوى مثال للعرض.</p>
+    <p><a href="#top">فوق</a> · <a href="#contact">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
