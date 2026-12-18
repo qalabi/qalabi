@@ -45,10 +45,15 @@
     return n + ' ' + one;
   }
 
+  function payHtml(p) {
+    var parts = String(p).split(' / ');
+    return '<bdi dir="ltr">' + parts[0] + '</bdi>' + (parts[1] ? ' / ' + parts[1] : '');
+  }
+
   function jobHtml(j) {
     return '<details class="job" data-id="' + j.id + '"' + (state.open === j.id ? ' open' : '') + '>' +
       '<summary><span class="jt">' + j.t + '</span>' +
-      '<span class="jpay">' + j.pay + '</span>' +
+      '<span class="jpay">' + payHtml(j.pay) + '</span>' +
       '<span class="jm">' + j.co + '</span>' +
       '<span class="jtags"><span class="tag">' + j.typeT + '</span><span class="tag lvl">' + j.levelT + '</span></span></summary>' +
       '<div class="jbody">' +
