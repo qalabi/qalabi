@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فروع — دليل فروع بساعات عمل</title>
+<meta name="description" content="فروع: قالب دليل فروع بفلترة بالمدينة، وحالة مفتوح أو مقفول بتتحسب من ساعات العمل، وفورم حجز زيارة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2a3d'/%3E%3Cpath d='M16 24s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z' fill='none' stroke='%2367c7e8' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='13' r='2.4' fill='%2367c7e8'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#list">تخطَّ إلى الفروع</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>فروع<small>دليل الفروع</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#list">الفروع</a>
+      <a href="#hours">المواعيد</a>
+      <a href="#book">احجز زيارة</a>
+      <a class="navcta" href="#book">احجز</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">ستة فروع</p>
+      <h1>لاقي الفرع الأقرب ليك.</h1>
+      <p class="lede">اختار المدينة، شوف مين مفتوح دلوقتي بالساعة، وابعت حجز زيارة للفرع اللي يعجبك.</p>
+      <div class="stats">
+        <div><b id="stCount">6</b><span>فرع</span></div>
+        <div><b id="stOpen">—</b><span>مفتوح دلوقتي</span></div>
+        <div><b>5</b><span>مدن</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">الساعات في كل فرع</p>
+      <ul id="heroHours"></ul>
+      <p class="hcN" id="nowLine">—</p>
+    </div>
+  </div>
+</section>
+
+<section id="list" class="list">
+  <div class="wrap">
+    <div class="filters">
+      <label class="sel">المدينة
+        <select id="city"><option value="all">كل المدن</option></select>
+      </label>
+      <label class="srch">بحث
+        <input id="q" type="search" placeholder="اسم الفرع أو الحي" autocomplete="off">
+      </label>
+      <label class="chk">
+        <input id="openNow" type="checkbox">
+        <span>مفتوح دلوقتي بس</span>
+      </label>
+    </div>
+
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+    <div class="grid" id="branches"></div>
+
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش فرع مطابق للفلتر ده.</b></p>
+      <p>جرّب مدينة تانية، أو شيل «مفتوح دلوقتي».</p>
+      <button class="btn ghost" type="button" id="resetF">شيل كل الفلاتر</button>
+    </div>
+  </div>
+</section>
+
+<section id="hours" class="hours">
+  <div class="wrap">
+    <p class="kicker">02 — المواعيد</p>
+    <h2>ساعات العمل</h2>
+    <p class="lede small">نفس المواعيد في كل الفروع، ما عدا الجمعة.</p>
+    <div class="hoursGrid" id="hoursGrid"></div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap bookGrid">
+    <div>
+      <p class="kicker">03 — حجز</p>
+      <h2>احجز زيارة</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+      <p class="pickEcho" id="pickEcho">مفيش فرع مختار. اضغط «احجز في الفرع ده» على أي فرع.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الفرع<input id="fBranch" type="text" placeholder="بيتكتب من الفرع المختار" readonly></label>
+      <label>اليوم المناسب
+        <select id="fDay">
+          <option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option>
+          <option>الأربعاء</option><option>الخميس</option><option>الجمعة</option>
+        </select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن الزيارة"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الحجز</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>فروع · قالب دليل فروع. البيانات أمثلة للعرض.</p>
+    <p><a href="#list">الفروع</a> · <a href="#book">حجز</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
