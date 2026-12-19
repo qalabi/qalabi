@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مائدة — قائمة طعام بأقسام وطلبات</title>
+<meta name="description" content="مائدة: قالب قائمة طعام بأقسام وتبويبات، أسعار بالعملة، وعلامات نباتي وحار، وقائمة مختارات بتتحوّل لاستفسار.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b1d16'/%3E%3Cpath d='M11 9v14M16 9v7a3 3 0 0 0 6 0V9' stroke='%23e2a04a' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#menu">تخطَّ إلى القائمة</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>مائدة<small>قائمة الطعام</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#menu">القائمة</a>
+      <a href="#ask">مختاراتك</a>
+      <a href="#ask">استفسر</a>
+      <a class="navcta" href="#ask">احجز طاولة</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">مطبخ مفتوح</p>
+      <h1>القائمة كاملة، والأسعار واضحة.</h1>
+      <p class="lede">أربعة أقسام، كل طبق بوصفه ومكوناته الأساسية، وعلامات نباتي وحار ومن غير غلوتين. اختار اللي يعجبك وابعت مختاراتك قبل ما تيجي.</p>
+      <div class="heroRow">
+        <label class="curWrap">العملة
+          <select id="cur">
+            <option value="USD" selected>دولار</option>
+            <option value="EUR">يورو</option>
+            <option value="GBP">جنيه إسترليني</option>
+            <option value="AED">درهم</option>
+            <option value="SAR">ريال</option>
+          </select>
+        </label>
+        <a class="btn ghost" href="#ask">شوف مختاراتك</a>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">علامات القائمة</p>
+      <ul class="legend">
+        <li><span class="dot veg"></span> نباتي</li>
+        <li><span class="dot hot"></span> حار</li>
+        <li><span class="dot gf"></span> من غير غلوتين</li>
+      </ul>
+      <p class="hcN">الأطباق بتتغيّر مع الموسم، والسعر النهائي على الفاتورة.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="أقسام القائمة" id="tabs"></div>
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+    <div class="grid" id="dishes"></div>
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش أطباق في القسم ده.</b></p>
+      <p>جرّب قسم تاني من التبويبات فوق.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="traySec">
+  <div class="wrap trayGrid">
+    <div>
+      <p class="kicker">مختاراتك</p>
+      <h2>اللي اخترته</h2>
+      <p class="lede small">المختارات بتتبعت كاستفسار مع الحجز. مفيش دفع على الصفحة.</p>
+      <div class="trayBox">
+        <ul id="trayList"></ul>
+        <div class="trayTot"><span>الإجمالي التقديري</span><b id="trayTotal">$0</b></div>
+        <button class="btn ghost small" type="button" id="clearTray">فضّي المختارات</button>
+      </div>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>عدد الأفراد<input id="fPeople" type="number" min="1" max="20" value="2" inputmode="numeric"></label>
+      <label>مختاراتك<input id="fTray" type="text" placeholder="بتتكتب من المختارات" readonly></label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="أي حساسية أو طلب خاص"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الحجز</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مائدة · قالب قائمة طعام. الأطباق والأسعار أمثلة للعرض.</p>
+    <p><a href="#menu">القائمة</a> · <a href="#ask">حجز</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
