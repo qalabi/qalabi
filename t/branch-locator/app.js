@@ -36,7 +36,7 @@
     return m >= h[0] * 60 && m < h[1] * 60;
   }
 
-  function fmt(h) { return h[0] + ':00 – ' + h[1] + ':00'; }
+  function fmt(h) { return '<bdi dir="ltr">' + h[0] + ':00 – ' + h[1] + ':00</bdi>'; }
 
   function match(b) {
     if (state.city !== 'all' && b.city !== state.city) return false;
