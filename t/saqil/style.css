@@ -145,3 +145,19 @@ legend{font-weight:800;font-size:.9rem;padding:0 6px}
   .bar{height:58px}
   .logo small{display:none}
 }
+
+/* mobile: the services table stacks instead of scrolling sideways */
+@media (max-width:700px){
+  .tableWrap{overflow-x:visible}
+  .svc{min-width:0;display:block}
+  .svc thead{display:none}
+  .svc tbody{display:block}
+  .svc tbody tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}
+  .svc tbody tr:last-child{border-bottom:0}
+  .svc td{display:block;border:0;padding:0}
+  .svc td:nth-child(1){font-weight:800;font-size:1rem;margin-bottom:2px}
+  .svc td:nth-child(2){color:var(--muted);font-size:.9rem;line-height:1.6;margin-bottom:6px}
+  .svc td:nth-child(3),.svc td:nth-child(4){font-size:.86rem}
+  .svc td:nth-child(3)::before{content:"تبدأ من: ";color:var(--muted);font-weight:600}
+  .svc td:nth-child(4)::before{content:"المدة: ";color:var(--muted);font-weight:600}
+}
