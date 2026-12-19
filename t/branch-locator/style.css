@@ -53,6 +53,8 @@ section{scroll-margin-top:76px}
 .heroCard li b{font-family:var(--num);white-space:nowrap}
 .hcN{font-size:var(--f5);color:var(--muted);margin:0}
 
+.demoBar{background:#fff7e6;border:1px solid #f0d9a8;border-inline-start:4px solid #c9962a;border-radius:10px;padding:10px 14px;font-size:var(--f5);color:#6b4d10;margin:0 0 var(--s2);line-height:1.7}
+.demoBar b{color:#4a3506}
 .list{padding:var(--s4) 0}
 .filters{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:end;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:var(--s2);margin-bottom:var(--s2)}
 .sel,.srch{display:grid;gap:5px;font-size:var(--f5);font-weight:800;color:var(--muted)}
