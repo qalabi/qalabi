@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تهيئة — خطوات بدء العمل مع عميل جديد</title>
+<meta name="description" content="تهيئة: قالب صفحة تشغيل عميل جديد بخطوات بتتعلّم عليها، مراحل، شريط تقدّم، ونسخة للطباعة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2340'/%3E%3Cpath d='M10 17l4 4 8-9' fill='none' stroke='%237ce0b0' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#steps">تخطَّ إلى الخطوات</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>تهيئة<small>بدء العمل</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#steps">الخطوات</a>
+      <a href="#next">الخطوة الجاية</a>
+      <a href="#ask">استفسر</a>
+      <a class="navcta" href="#ask">ابدأ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">تشغيل عميل جديد</p>
+      <h1>اثنا عشر خطوة، وبعدها الشغل يبدأ.</h1>
+      <p class="lede">كل عميل جديد بيمر بنفس المراحل: اتفاق، وصولات، محتوى، تسليم أول. الصفحة دي بتوريك إنت فين بالظبط، وإيه اللي ناقص.</p>
+      <div class="heroRow">
+        <label class="curWrap">العملة
+          <select id="cur">
+            <option value="USD" selected>دولار</option>
+            <option value="EUR">يورو</option>
+            <option value="GBP">جنيه إسترليني</option>
+            <option value="AED">درهم</option>
+            <option value="SAR">ريال</option>
+          </select>
+        </label>
+        <span class="pkgPrice">باقة التهيئة من <b data-usd="120" id="pkgPrice"></b></span>
+      </div>
+    </div>
+    <div class="progressCard">
+      <div class="ring" id="ring" role="img" aria-label="نسبة الإنجاز">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="ringBg" cx="60" cy="60" r="52"></circle>
+          <circle class="ringFg" id="ringFg" cx="60" cy="60" r="52"></circle>
+        </svg>
+        <span class="ringTxt"><b id="pct">0%</b><small id="doneCount">0 من 12</small></span>
+      </div>
+      <p class="pcNote" id="pcNote">ابدأ بأول خطوة تحت.</p>
+      <div class="pcBtns">
+        <button class="btn small" type="button" id="printBtn">اطبع النسخة</button>
+        <button class="btn ghost small" type="button" id="resetBtn">إعادة ضبط</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="steps" class="steps">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> الخطوات والمدة والسعر أمثلة تحريرية، والعلامات بتتسجّل في الصفحة بس ومش بتتحفظ بعد ما تقفلها.</p>
+    <div id="phases"></div>
+  </div>
+</section>
+
+<section id="next" class="next">
+  <div class="wrap nextGrid">
+    <div>
+      <p class="kicker">الخطوة الجاية</p>
+      <h2 id="nextTitle">—</h2>
+      <p class="lede small" id="nextDesc">—</p>
+      <button class="btn" type="button" id="nextDone">علّمها كـ«تمّت»</button>
+    </div>
+    <div class="nextCard">
+      <p class="ncT">كل الخطوات خلصت؟</p>
+      <p class="ncB" id="allDoneNote">لسه فيه خطوات مفتوحة. لما تخلص كلها هيظهر هنا إن الملف جاهز للتسليم.</p>
+      <ul class="ncList" id="doneList"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لشغلك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>حجم الفريق
+        <select id="fSize">
+          <option>فرد</option>
+          <option selected>٢ – ٥</option>
+          <option>٦ – ١٥</option>
+          <option>أكتر من ١٥</option>
+        </select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن الشغل"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>تهيئة · قالب تشغيل عميل. الخطوات أمثلة للعرض.</p>
+    <p><a href="#steps">الخطوات</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
