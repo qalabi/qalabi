@@ -123,3 +123,9 @@ table.tiersT tr.on td:first-child::before{content:"◂ ";color:var(--red)}
   .seg{grid-template-columns:1fr 1fr}
   .ctl.two{grid-template-columns:1fr}
 }
+
+/* mobile: the discount tiers table fits instead of scrolling sideways */
+@media (max-width:430px){
+  table.tiersT{min-width:0;font-size:.8rem}
+  table.tiersT th,table.tiersT td{padding:8px 6px}
+}
