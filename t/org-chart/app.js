@@ -51,13 +51,13 @@
   function nodeHtml(p, depth) {
     var k = kids(p.id).filter(showsDeep);
     var isClosed = !!state.closed[p.id];
-    return '<div class="node' + (depth === 0 ? ' root' : '') + (isClosed ? ' closed' : '') + '" data-id="' + p.id + '">' +
+    return '<div class="sub"><div class="node' + (depth === 0 ? ' root' : '') + (isClosed ? ' closed' : '') + '" data-id="' + p.id + '">' +
       '<div class="nh"><span class="av">' + initials(p.n) + '</span>' +
       '<span class="nm"><b>' + p.n + '</b><small>' + p.r + '</small></span>' +
       '<span class="dtag">' + p.dept + '</span></div>' +
       '<p class="nd">' + p.d + '</p>' +
       (k.length ? '<button class="tgl" type="button" data-tgl="' + p.id + '">' + (isClosed ? 'افتح ' + plural(k.length, 'شخص', 'شخصين', 'أشخاص') : 'اقفل ' + plural(k.length, 'شخص', 'شخصين', 'أشخاص')) + '</button>' : '') +
-      '</div>' +
+      '</div></div>' +
       (k.length ? '<div class="row kids">' + k.map(function (c) { return nodeHtml(c, depth + 1); }).join('') + '</div>' : '');
   }
 
