@@ -83,7 +83,8 @@ input.bad{border-color:var(--bad);background:#fdf3f2}
 .dtag{font-size:.68rem;font-weight:800;border-radius:999px;padding:2px 9px;background:var(--tint);color:var(--vio);margin-inline-start:auto}
 .tgl{margin-top:8px;border:0;background:transparent;font-family:inherit;font-size:var(--f5);font-weight:800;color:var(--vio);cursor:pointer;padding:0}
 .tgl:hover{text-decoration:underline}
-.node.closed + .row.kids{display:none}
+.sub{display:grid;gap:10px}
+.node.closed ~ .row.kids{display:none}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:var(--r);padding:var(--s3);text-align:center;color:var(--muted)}
 .empty p:last-of-type{margin-bottom:12px}
 
