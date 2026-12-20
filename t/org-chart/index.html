@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هيكل — فريق وهيكل تنظيمي</title>
+<meta name="description" content="هيكل: قالب صفحة فريق بهيكل تنظيمي بيفتح ويقفل، فلترة بالإدارة، وبحث بالاسم أو الدور.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f1a33'/%3E%3Ccircle cx='16' cy='11' r='3.4' fill='%23b7a6ff'/%3E%3Ccircle cx='9' cy='21' r='3' fill='%23b7a6ff'/%3E%3Ccircle cx='23' cy='21' r='3' fill='%23b7a6ff'/%3E%3Cpath d='M16 14.5v3M9 18v-1.5h14V18' stroke='%23b7a6ff' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#tree">تخطَّ إلى الهيكل</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>هيكل<small>الفريق</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#tree">الهيكل</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a href="#join">انضم</a>
+      <a class="navcta" href="#join">ابعت سيرتك</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">تسعة أشخاص</p>
+      <h1>مين بيعمل إيه، ومن بيسأل مين.</h1>
+      <p class="lede">هيكل الفريق مكتوب بدل ما يكون في رأس حد. اضغط على أي إدارة تشوف فريقها، أو ابحث بالاسم.</p>
+      <div class="stats">
+        <div><b id="stPeople">9</b><span>شخص</span></div>
+        <div><b id="stDept">4</b><span>إدارات</span></div>
+        <div><b>2</b><span>مستويات</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">قراءة الهيكل</p>
+      <ul>
+        <li>المستوى الأول: القيادة</li>
+        <li>المستوى التاني: قائد إدارة</li>
+        <li>المستوى التالت: فريق الإدارة</li>
+      </ul>
+      <p class="hcN">كل كارت فيه الدور والإدارة وسطر عن المسؤولية.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tree" class="tree">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> الأسماء والأدوار والمسؤوليات أمثلة تحريرية، ومش بيانات فريق حقيقي.</p>
+    <div class="bar2">
+      <div class="chips" role="group" aria-label="فلترة بالإدارة" id="deptChips"></div>
+      <label class="srch">بحث
+        <input id="q" type="search" placeholder="اسم أو دور" autocomplete="off">
+      </label>
+      <div class="ctl">
+        <button class="btn ghost small" type="button" id="expandAll">افتح الكل</button>
+        <button class="btn ghost small" type="button" id="collapseAll">اقفل الكل</button>
+      </div>
+    </div>
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+    <div id="org"></div>
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش حد مطابق للفلتر ده.</b></p>
+      <p>جرّب إدارة تانية أو كلمة أقصر.</p>
+      <button class="btn ghost" type="button" id="resetF">شيل الفلاتر</button>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <p class="kicker">02 — الشغل</p>
+    <h2>إزاي بنشتغل</h2>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>قائد إدارة واحدة</h3><p>كل إدارة ليها قائد واحد، والقرار عنده.</p></div>
+      <div class="step"><span>2</span><h3>تسليم مكتوب</h3><p>أي شغل بيتسلّم بملف وقائمة تغييرات.</p></div>
+      <div class="step"><span>3</span><h3>مراجعة أسبوعية</h3><p>٣٠ دقيقة لكل إدارة، بقرارات مكتوبة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="join">
+  <div class="wrap joinGrid">
+    <div>
+      <p class="kicker">03 — انضم</p>
+      <h2>في مكان جديد؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الإدارة
+        <select id="fDept"></select>
+      </label>
+      <label>لينك أعمال<input id="fLink" type="text" placeholder="https://…"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>هيكل · قالب هيكل تنظيمي. الأسماء أمثلة للعرض.</p>
+    <p><a href="#tree">الهيكل</a> · <a href="#join">انضم</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
