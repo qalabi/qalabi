@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقاس — دليل مقاسات بالسم والبوصة</title>
+<meta name="description" content="مقاس: دليل مقاسات بتبويبات لكل نوع، تبديل سم وبوصة، جدول قياسات، وطريقة القياس خطوة بخطوة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a2320'/%3E%3Cpath d='M8 12h16v8H8z' fill='none' stroke='%23e9c46a' stroke-width='2'/%3E%3Cpath d='M12 12v4M16 12v6M20 12v4' stroke='%23e9c46a' stroke-width='1.8'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#guide">تخطَّ إلى الجدول</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>مقاس<small>دليل المقاسات</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#guide">الجدول</a>
+      <a href="#how">إزاي تقيس</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">قبل ما تختار</p>
+      <h1>قيس مرة، واختار صح.</h1>
+      <p class="lede">جدول مقاسات لكل نوع، بالسم أو بالبوصة، وطريقة القياس خطوة بخطوة. لو بين مقاسين، اختار الأكبر.</p>
+      <div class="unitRow">
+        <div class="toggle" role="group" aria-label="وحدة القياس">
+          <button type="button" class="tg on" id="tgCm" aria-pressed="true">سم</button>
+          <button type="button" class="tg" id="tgIn" aria-pressed="false">بوصة</button>
+        </div>
+        <span class="unitHint" id="unitHint">الأرقام بالسنتيمتر.</span>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">خطوتين بس</p>
+      <ol>
+        <li>قيس الصدر والوسط والطول.</li>
+        <li>قارن بالجدول تحت، واختار الأكبر لو بين اتنين.</li>
+      </ol>
+      <p class="hcN">القياسات على الجسم مش على الهدوم.</p>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="guide">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> المقاسات دي أمثلة تحريرية، ومش جدول مقاسات متجر حقيقي. القالب بيوري الشكل والتفاعل بس.</p>
+    <div class="tabs" role="tablist" aria-label="نوع المقاس" id="tabs"></div>
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+    <div class="tableWrap">
+      <table class="sizeT" id="sizeTable">
+        <caption class="sr" id="tableCap">جدول المقاسات</caption>
+        <thead id="thead"></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش مقاسات للنوع ده.</b></p>
+      <p>اختار نوع تاني من التبويبات فوق.</p>
+    </div>
+    <p class="note">المقاسات تقريبية بفارق ١ سم. لو الشغل ضيق أو واسع عن المعتاد، اكتب ده في ملاحظات الطلب.</p>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <p class="kicker">02 — القياس</p>
+    <h2>إزاي تقيس</h2>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>الصدر</h3><p>حوّل الشريط على أعرض جزء من الصدر، من غير ما تشدّه.</p></div>
+      <div class="step"><span>2</span><h3>الوسط</h3><p>حوّل عند أضيق جزء، والشريط مستوي على الأرض.</p></div>
+      <div class="step"><span>3</span><h3>الطول</h3><p>من أعلى الكتف لحد الطول اللي تحبه، وإنت واقف مستوي.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لمتجرك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع المتجر
+        <select id="fType"><option>ملابس</option><option>أحذية</option><option>إكسسوارات</option><option>حاجة تانية</option></select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن المقاسات"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مقاس · قالب دليل مقاسات. الأرقام أمثلة للعرض.</p>
+    <p><a href="#guide">الجدول</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
