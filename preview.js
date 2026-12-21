@@ -72,7 +72,8 @@
       var alt = v ? alsoEn(v) : null;
       var shown = 0;
       all.forEach(function (c, i) {
-        var ok = !v || texts[i].indexOf(v) >= 0 || (alt && texts[i].indexOf(alt) >= 0);
+        var cur = norm(c.innerText);
+        var ok = !v || texts[i].indexOf(v) >= 0 || cur.indexOf(v) >= 0 || (alt && (texts[i].indexOf(alt) >= 0 || cur.indexOf(alt) >= 0));
         c.hidden = !ok;
         if (ok) shown++;
       });
