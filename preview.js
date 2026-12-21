@@ -69,11 +69,16 @@
     var texts = all.map(function (c) { return norm(c.innerText); });
     function apply() {
       var v = norm(q.value).trim();
-      var alt = v ? alsoEn(v) : null;
+      var alt = v ? alsoEn(v) : [];
       var shown = 0;
       all.forEach(function (c, i) {
         var cur = norm(c.innerText);
-        var ok = !v || texts[i].indexOf(v) >= 0 || cur.indexOf(v) >= 0 || (alt && (texts[i].indexOf(alt) >= 0 || cur.indexOf(alt) >= 0));
+        var ok = !v || texts[i].indexOf(v) >= 0 || cur.indexOf(v) >= 0;
+        if (!ok && alt.length) {
+          for (var j = 0; j < alt.length; j++) {
+            if (alt[j] && (texts[i].indexOf(alt[j]) >= 0 || cur.indexOf(alt[j]) >= 0)) { ok = true; break; }
+          }
+        }
         c.hidden = !ok;
         if (ok) shown++;
       });
@@ -99,13 +104,13 @@
 
     /* البحث بالعربي أو الإنجليزي في أي وضع لغة: لو الكلمة عربي، بندوّر بمعناها الإنجليزي كمان */
     function alsoEn(v) {
-      var d = window.__qdict; if (!d || !v) return null;
-      var best = null;
+      var d = window.__qdict; if (!d || !v) return [];
+      var out = [];
       for (var k in d) {
         if (!Object.prototype.hasOwnProperty.call(d, k)) continue;
-        if (norm(k).indexOf(v) >= 0) { best = norm(d[k]); break; }
+        if (norm(k).indexOf(v) >= 0) { out.push(norm(d[k])); if (out.length >= 8) break; }
       }
-      return best;
+      return out;
     }
 
     q.addEventListener('input', apply);
