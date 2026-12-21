@@ -115,3 +115,17 @@ table.servT td:last-child{direction:ltr;font-weight:800;color:var(--navy)}
 @media (max-width:680px){
   .nav a:not(.navcta){display:none}
 }
+
+/* mobile: servT stacks instead of scrolling sideways */
+@media (max-width:700px){
+  table.servT{min-width:0;display:block}
+  table.servT thead{display:none}
+  table.servT tbody{display:block}
+  table.servT tbody tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}
+  table.servT tbody tr:last-child{border-bottom:0}
+  table.servT td{display:block;border:0;padding:0}
+  table.servT td:nth-child(1){font-weight:800;font-size:1rem;margin-bottom:2px}
+  table.servT td:nth-child(2){color:var(--muted);font-size:.9rem;line-height:1.6;margin-bottom:6px}
+  table.servT td:nth-child(3)::before{content:"نطاق السعر: ";color:var(--muted);font-weight:600}
+  table.servT td:nth-child(3){font-size:.86rem}
+}
