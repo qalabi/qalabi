@@ -127,3 +127,17 @@ table.ratesT td:last-child{font-weight:800;color:var(--green);direction:ltr}
   .mini{height:88px}
   .palette button{width:36px;height:36px}
 }
+
+/* mobile: ratesT stacks instead of scrolling sideways */
+@media (max-width:700px){
+  table.ratesT{min-width:0;display:block}
+  table.ratesT thead{display:none}
+  table.ratesT tbody{display:block}
+  table.ratesT tbody tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}
+  table.ratesT tbody tr:last-child{border-bottom:0}
+  table.ratesT td{display:block;border:0;padding:0}
+  table.ratesT td:nth-child(1){font-weight:800;font-size:1rem;margin-bottom:2px}
+  table.ratesT td:nth-child(2){color:var(--muted);font-size:.9rem;line-height:1.6;margin-bottom:6px}
+  table.ratesT td:nth-child(3)::before{content:"سعر المتر: ";color:var(--muted);font-weight:600}
+  table.ratesT td:nth-child(3){font-size:.86rem}
+}
