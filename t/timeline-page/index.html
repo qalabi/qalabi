@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خط — مسيرة الشركة في محطات</title>
+<meta name="description" content="خط: قالب صفحة مسيرة بخط زمني رأسي، محطات بتتفتح بالتفاصيل، فلترة بالنوع، وسنة مثبّتة مع كل مرحلة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161512'/%3E%3Cpath d='M16 8v16' stroke='%23f0b64e' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='11' r='2.6' fill='%23f0b64e'/%3E%3Ccircle cx='16' cy='21' r='2.6' fill='%23f0b64e'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#line">تخطَّ إلى الخط الزمني</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>خط<small>مسيرتنا</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#line">المحطات</a>
+      <a href="#now">النهارده</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">من 2016</p>
+      <h1>كل محطة، واللي اتغيّر فيها.</h1>
+      <p class="lede">سبع محطات من أول شغل لحد النهارده: إيه اللي بدأنا بيه، وإيه اللي وقفناه، وإيه اللي اتعلمناه.</p>
+      <div class="stats">
+        <div><b id="stStops">7</b><span>محطة</span></div>
+        <div><b id="stYears">9</b><span>سنين</span></div>
+        <div><b>3</b><span>أنواع محطات</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">أنواع المحطات</p>
+      <ul class="legend">
+        <li><span class="dot start"></span> بداية</li>
+        <li><span class="dot turn"></span> تحوّل</li>
+        <li><span class="dot stop"></span> توقّف</li>
+      </ul>
+      <p class="hcN">كل محطة ليها سنة ووصف قصير وتفاصيل بتتفتح.</p>
+    </div>
+  </div>
+</section>
+
+<section id="line" class="line">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> المحطات والسنين أمثلة تحريرية، ومش تاريخ شركة حقيقي.</p>
+    <div class="bar2">
+      <div class="chips" role="group" aria-label="فلترة بنوع المحطة" id="chips"></div>
+      <div class="ctl">
+        <button class="btn ghost small" type="button" id="openAll">افتح كل التفاصيل</button>
+        <button class="btn ghost small" type="button" id="closeAll">اقفل الكل</button>
+      </div>
+    </div>
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+    <ol class="tl" id="tl"></ol>
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش محطة من النوع ده.</b></p>
+      <button class="btn ghost" type="button" id="resetF">شيل الفلتر</button>
+    </div>
+  </div>
+</section>
+
+<section id="now" class="now">
+  <div class="wrap nowGrid">
+    <div>
+      <p class="kicker">النهارده</p>
+      <h2>إحنا فين دلوقتي</h2>
+      <p class="lede small">فريق صغير، شغل على صفحات ومواقع بملفات مفتوحة، وقرارات مكتوبة.</p>
+    </div>
+    <ul class="nowList">
+      <li><b>الشغل:</b> صفحات تعريفية وقوالب جاهزة.</li>
+      <li><b>الفريق:</b> أربع إدارات، تسليم مكتوب.</li>
+      <li><b>القرار:</b> أي محطة جديدة بتتكتب هنا الأول.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لشركتك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع النشاط
+        <select id="fType"><option>شركة</option><option>استوديو</option><option>مؤسسة</option><option>حاجة تانية</option></select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن المسيرة"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>خط · قالب مسيرة. المحطات أمثلة للعرض.</p>
+    <p><a href="#line">المحطات</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
