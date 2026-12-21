@@ -267,6 +267,17 @@ function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
     .price .local-price{font-size:20px}
     .block ul{font-size:13.5px;line-height:1.6}
   }
+
+  /* شريط بحث وترتيب القوالب */
+  .tpl-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+  .tpl-search{flex:1 1 260px;min-width:220px}
+  .tpl-search input{width:100%;font:inherit;font-size:15px;padding:10px 14px;border:1px solid var(--line-2);border-radius:12px;background:#fff;color:var(--ink)}
+  .tpl-search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .tpl-bar select{font:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line-2);border-radius:12px;background:#fff;color:var(--ink)}
+  .tpl-count{font-size:13.5px;color:var(--ink-2);font-weight:600}
+  .tpl-empty{margin:0 0 14px;padding:14px 16px;border:1px dashed var(--line-2);border-radius:12px;color:var(--ink-2)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .pkg[hidden]{display:none}
 </style>
 <link rel="stylesheet" href="restyle.css?v=20">
 <link rel="canonical" href="https://qalabi.github.io/qalabi/"><meta property="og:url" content="https://qalabi.github.io/qalabi/"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="قالبي"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "قالبي", "url": "https://qalabi.github.io/qalabi/", "inLanguage": "ar", "description": "قالبي: قوالب مواقع عربية جاهزة، وحزم موارد لأصحاب المشاريع الصغيرة — فواتير، شيتات، وتصميمات. كتالوج بديمو حي، وأسعار معلنة، وديمو حي لكل قالب.", "applicationCategory": "WebApplication", "operatingSystem": "Any"}</script>
@@ -471,6 +482,19 @@ small,.note,.muted{font-size:13px}
         <p>كل قالب له ديمو شغّال على لينك مباشر — تفتحه، تجرّب الفلترة والفورم بنفسك، وبعدها تقرر لو يناسبك.</p>
       </div>
 
+      <div class="tpl-bar">
+        <label class="tpl-search">
+          <span class="sr-only">ابحث في القوالب</span>
+          <input type="search" id="tpl-q" placeholder="ابحث باسم القالب أو نوع النشاط…" aria-label="ابحث في القوالب" autocomplete="off">
+        </label>
+        <select id="tpl-sort" aria-label="ترتيب القوالب">
+          <option value="default">الترتيب الافتراضي</option>
+          <option value="price-asc">السعر: الأقل أولًا</option>
+          <option value="price-desc">السعر: الأعلى أولًا</option>
+        </select>
+        <span class="tpl-count" id="tpl-count" aria-live="polite"></span>
+      </div>
+      <p class="tpl-empty" id="tpl-empty" hidden>مفيش قالب بالاسم ده. جرّب كلمة تانية أو امسح البحث.</p>
       <div class="grid3">
 
         <article class="pkg">
@@ -1755,6 +1779,42 @@ small,.note,.muted{font-size:13px}
   document.querySelectorAll('#cur button').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.c;try{localStorage.setItem('qalabi:cur',cur)}catch(e){}render();});});
   render();
   window.__qr=render;
+})();
+</script>
+
+<script>
+/* بحث وترتيب القوالب: نفس فكرة الفلترة في ThemeForest/TemplateMonster — بتدوّر بالاسم أو النشاط،
+   وترتّب بالسعر. كله في المتصفح، من غير أي طلب للسيرفر. */
+(function(){
+  var sec=document.getElementById('ready'); if(!sec) return;
+  var grid=sec.querySelector('.grid3'); if(!grid) return;
+  var q=document.getElementById('tpl-q'), sort=document.getElementById('tpl-sort'),
+      count=document.getElementById('tpl-count'), empty=document.getElementById('tpl-empty');
+  var cards=[].slice.call(grid.querySelectorAll('.pkg'));
+  var base=cards.slice();
+  cards.forEach(function(c,i){ c.dataset.orig=String(i); });
+  function priceOf(c){ var e=c.querySelector('.local-price'); var v=e?parseFloat(e.getAttribute('data-usd')):NaN; return isNaN(v)?Infinity:v; }
+  function apply(){
+    var term=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var hit = !term || c.textContent.toLowerCase().indexOf(term)>=0;
+      c.hidden = !hit; if(hit) shown++;
+    });
+    var mode=sort.value;
+    var order=base.slice();
+    if(mode==='price-asc') order.sort(function(a,b){ return priceOf(a)-priceOf(b); });
+    else if(mode==='price-desc') order.sort(function(a,b){ return priceOf(b)-priceOf(a); });
+    order.forEach(function(c){ grid.appendChild(c); });
+    var en = document.documentElement.lang==='en';
+    if(count) count.textContent = en ? (shown + ' of ' + cards.length + ' templates') : (shown + ' من ' + cards.length + ' قالب');
+    if(empty) empty.hidden = shown>0;
+  }
+  if(q) q.addEventListener('input', apply);
+  if(sort) sort.addEventListener('change', apply);
+  var sw=document.getElementById('lang-sw');
+  if(sw) sw.addEventListener('click', function(){ setTimeout(apply, 30); });
+  apply();
 })();
 </script>
 <script>
