@@ -1792,13 +1792,13 @@ small,.note,.muted{font-size:13px}
       count=document.getElementById('tpl-count'), empty=document.getElementById('tpl-empty');
   var cards=[].slice.call(grid.querySelectorAll('.pkg'));
   var base=cards.slice();
-  cards.forEach(function(c,i){ c.dataset.orig=String(i); c.dataset.ar=(c.textContent||'').toLowerCase(); });
+  cards.forEach(function(c,i){ c.dataset.orig=String(i); });
   function priceOf(c){ var e=c.querySelector('.local-price'); var v=e?parseFloat(e.getAttribute('data-usd')):NaN; return isNaN(v)?Infinity:v; }
   function apply(){
     var term=(q.value||'').trim().toLowerCase();
     var shown=0;
     cards.forEach(function(c){
-      var hit = !term || c.textContent.toLowerCase().indexOf(term)>=0 || (c.dataset.ar||'').indexOf(term)>=0;   /* البحث بالعربي أو الإنجليزي في أي وضع لغة */
+      var hit = !term || c.textContent.toLowerCase().indexOf(term)>=0;
       c.hidden = !hit; if(hit) shown++;
     });
     var mode=sort.value;
