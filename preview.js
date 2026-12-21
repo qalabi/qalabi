@@ -44,6 +44,11 @@
     var bar = document.createElement('div');
     bar.className = 'cat-search';
     bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off" aria-label="بحث في القوالب">' +
+      '<select class="cat-sort" aria-label="ترتيب القوالب">' +
+      '<option value="default">الترتيب الافتراضي</option>' +
+      '<option value="price-asc">السعر: الأقل أولًا</option>' +
+      '<option value="price-desc">السعر: الأعلى أولًا</option>' +
+      '</select>' +
       '<span class="cat-n" aria-live="polite"></span>';
     var box = document.createElement('p');
     box.className = 'cat-empty';
@@ -64,15 +69,44 @@
     var texts = all.map(function (c) { return norm(c.innerText); });
     function apply() {
       var v = norm(q.value).trim();
+      var alt = v ? alsoEn(v) : null;
       var shown = 0;
       all.forEach(function (c, i) {
-        var ok = !v || texts[i].indexOf(v) >= 0;
+        var ok = !v || texts[i].indexOf(v) >= 0 || (alt && texts[i].indexOf(alt) >= 0);
         c.hidden = !ok;
         if (ok) shown++;
       });
       n.textContent = shown + ' / ' + all.length;
       box.hidden = shown !== 0;
     }
+    /* الترتيب بالسعر: مفيش في الكتالوج الأصلي، والمنافسين (ThemeForest/TemplateMonster) بيعرضوه */
+    var srt = bar.querySelector('.cat-sort');
+    var base = all.slice();
+    function priceOf(c) {
+      var e = c.querySelector('.local-price');
+      var v = e ? parseFloat(e.getAttribute('data-usd')) : NaN;
+      return isNaN(v) ? Infinity : v;
+    }
+    function reorder() {
+      var mode = srt ? srt.value : 'default';
+      var order = base.slice();
+      if (mode === 'price-asc') order.sort(function (a, b) { return priceOf(a) - priceOf(b); });
+      else if (mode === 'price-desc') order.sort(function (a, b) { return priceOf(b) - priceOf(a); });
+      order.forEach(function (c) { grid.appendChild(c); });
+    }
+    if (srt) srt.addEventListener('change', reorder);
+
+    /* البحث بالعربي أو الإنجليزي في أي وضع لغة: لو الكلمة عربي، بندوّر بمعناها الإنجليزي كمان */
+    function alsoEn(v) {
+      var d = window.__qdict; if (!d || !v) return null;
+      var best = null;
+      for (var k in d) {
+        if (!Object.prototype.hasOwnProperty.call(d, k)) continue;
+        if (norm(k).indexOf(v) >= 0) { best = norm(d[k]); break; }
+      }
+      return best;
+    }
+
     q.addEventListener('input', apply);
     apply();
   })();
