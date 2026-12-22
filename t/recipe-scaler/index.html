@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقادير — وصفات بتتظبط على عدد الأفراد</title>
+<meta name="description" content="مقادير: قالب وصفات بيحوّل كل مقدار على عدد الأفراد، بقائمة مشتريات ونسخ للقائمة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d1a16'/%3E%3Cpath d='M10 8h12v3H10zM11 13h10v11a2 2 0 0 1-2 2H13a2 2 0 0 1-2-2z' fill='%23f6ead8'/%3E%3Ccircle cx='16' cy='19' r='2.4' fill='%23b3401f'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#recipe">تخطَّ إلى الوصفة</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>مقادير<small>وصفات</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#recipe">الوصفة</a>
+      <a href="#steps">الخطوات</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">مطبخ</p>
+      <h1>المقادير بتتظبط على عدد الأفراد.</h1>
+      <p class="lede">اختار وصفة، غيّر عدد الأفراد، وكل مقدار بيتحسب من جديد. علّم على اللي اشتريته، وانسخ القائمة وانت رايح السوق.</p>
+      <div class="stats">
+        <div><b id="stRecipes">3</b><span>وصفات</span></div>
+        <div><b id="stServings">4</b><span>أفراد</span></div>
+        <div><b id="stItems">7</b><span>مقادير</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">إزاي بيتحسب</p>
+      <p class="hcN">بنقسم عدد الأفراد اللي انت مختاره على أفراد الأساس، ونضرب الناتج في كل مقدار. والأعداد بتتقرب لأقرب ربع، عشان تتحوّل لكوباية أو معلقة من غير كسر غريب.</p>
+    </div>
+  </div>
+</section>
+
+<section id="recipe" class="recipe">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> الوصفات والمقادير أمثلة للعرض، ومش وصفة منشورة لمطبخ حقيقي.</p>
+
+    <div class="tabs" role="tablist" aria-label="اختيار الوصفة" id="tabs"></div>
+
+    <div class="recipeGrid">
+      <div class="panel">
+        <div class="panelHead">
+          <div>
+            <h2 id="rName">شوربة عدس</h2>
+            <p class="sub" id="rSub">وقت التحضير 35 دقيقة · 5 خطوات</p>
+          </div>
+          <div class="stepper" role="group" aria-label="عدد الأفراد">
+            <button type="button" id="minus" aria-label="أقل فرد">−</button>
+            <output id="servings" aria-live="polite">4</output>
+            <button type="button" id="plus" aria-label="فرد أكتر">+</button>
+          </div>
+        </div>
+
+        <div class="quick">
+          <span class="qlbl">تكبير سريع:</span>
+          <button type="button" class="qbtn" data-mult="0.5">نص</button>
+          <button type="button" class="qbtn" data-mult="2">ضعف</button>
+          <button type="button" class="qbtn" data-mult="reset">الأساس</button>
+          <span class="qlbl" id="baseLine"></span>
+        </div>
+
+        <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+        <ul class="ings" id="ings"></ul>
+      </div>
+
+      <aside class="shop">
+        <p class="dKicker">قائمة المشتريات</p>
+        <p class="shopCount"><b id="shopDone">0</b> من <b id="shopTotal">7</b> اتظبطوا</p>
+        <div class="shopBar"><span id="shopBar"></span></div>
+        <ol class="shopList" id="shopList"></ol>
+        <button class="btn ghost wide" type="button" id="copyBtn">انسخ القائمة</button>
+        <p class="msg" id="copyMsg" role="status" aria-live="polite"></p>
+        <button class="btn wide" type="button" id="resetShop">ابدأ القائمة من جديد</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="steps" class="steps">
+  <div class="wrap">
+    <p class="kicker">الخطوات</p>
+    <h2>الطريقة بالترتيب.</h2>
+    <ol class="stepList" id="stepList"></ol>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لمطبخك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع المطبخ
+        <select id="fKind"><option>مطبخ منزلي</option><option>مطعم صغير</option><option>تعليم طبخ</option><option>حاجة تانية</option></select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن الوصفات"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مقادير · قالب وصفات. المقادير أمثلة للعرض.</p>
+    <p><a href="#recipe">الوصفة</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
