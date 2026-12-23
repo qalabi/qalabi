@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جملة — قائمة أسعار قابلة للفرز</title>
+<meta name="description" content="جملة: قالب قائمة أسعار بجدول بيفرز بالأعمدة وبيتصفّح، بحث بكود الصنف، وحالة مخزون لكل بند.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2430'/%3E%3Crect x='8' y='9' width='16' height='3' rx='1.5' fill='%23e2b13c'/%3E%3Crect x='8' y='15' width='16' height='3' rx='1.5' fill='%23f2f4f7'/%3E%3Crect x='8' y='21' width='10' height='3' rx='1.5' fill='%23f2f4f7'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#list">تخطَّ إلى الجدول</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>جملة<small>أسعار الجملة</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#list">الأسعار</a>
+      <a href="#how">الطلب</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">قائمة أسعار</p>
+      <h1>كل صنف بسعره، مرتّب زي ما تحب.</h1>
+      <p class="lede">اضغط على أي عمود تفرز الجدول، ابحث بكود الصنف، واعرف المخزون قبل ما تطلب. الصفحة بتتصفّح صفحة صفحة عشان تفضل مقروءة.</p>
+      <div class="stats">
+        <div><b id="stRows">24</b><span>صنف</span></div>
+        <div><b id="stCats">4</b><span>أقسام</span></div>
+        <div><b id="stPage">8</b><span>في الصفحة</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">قبل ما تطلب</p>
+      <ul class="legend">
+        <li><span class="dot ok"></span> متوفّر</li>
+        <li><span class="dot low"></span> كمية محدودة</li>
+        <li><span class="dot out"></span> خلص</li>
+      </ul>
+      <p class="hcN">الأسعار بالدولار للوحدة، والحد الأدنى للطلب مكتوب في قسم الطلب.</p>
+    </div>
+  </div>
+</section>
+
+<section id="list" class="list">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> الأصناف والأكواد والأسعار أمثلة للعرض، ومش قائمة أسعار مورد حقيقي.</p>
+
+    <div class="bar2">
+      <div class="searchWrap">
+        <label class="sr" for="q">ابحث بالاسم أو الكود</label>
+        <input id="q" type="search" placeholder="ابحث بالاسم أو الكود…" autocomplete="off">
+        <button type="button" class="clearBtn" id="clearQ" hidden>امسح</button>
+      </div>
+      <div class="chips" role="group" aria-label="فلترة بالقسم" id="chips"></div>
+    </div>
+
+    <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+
+    <div class="tableWrap">
+      <table class="tbl" id="tbl">
+        <thead>
+          <tr>
+            <th scope="col" aria-sort="none"><button type="button" data-sort="name">الصنف<span class="ar"></span></button></th>
+            <th scope="col" aria-sort="none"><button type="button" data-sort="code">الكود<span class="ar"></span></button></th>
+            <th scope="col" class="num" aria-sort="none"><button type="button" data-sort="price">السعر<span class="ar"></span></button></th>
+            <th scope="col" class="num" aria-sort="none"><button type="button" data-sort="stock">المخزون<span class="ar"></span></button></th>
+            <th scope="col">الحالة</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="empty" id="empty" hidden>
+      <p><b>مفيش صنف بالاسم أو الكود ده.</b></p>
+      <p class="sub">جرّب كلمة أقصر، أو شيل فلتر القسم.</p>
+      <button class="btn ghost" type="button" id="resetF">امسح البحث والفلتر</button>
+    </div>
+
+    <nav class="pager" id="pager" aria-label="تنقل بين الصفحات"></nav>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap howGrid">
+    <div>
+      <p class="kicker">الطلب</p>
+      <h2>إزاي بيتم الطلب.</h2>
+      <p class="lede small">الصفحة دي قائمة أسعار للعرض. الطلب نفسه بيتبعت باستفسار، وبنرد بتأكيد الكميات وموعد التوريد.</p>
+    </div>
+    <ol class="howList">
+      <li><b>اختار الأصناف</b> من الجدول، واكتب الأكواد والكميات في الاستفسار.</li>
+      <li><b>الحد الأدنى للطلب</b> مكتوب جنب كل قسم، وممكن يتغيّر حسب الكمية.</li>
+      <li><b>بنأكد المخزون</b> قبل أي التزام، لأن الأرقام دي أمثلة للعرض.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لموردك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع النشاط
+        <select id="fKind"><option>مورد</option><option>متجر جملة</option><option>مصنع</option><option>حاجة تانية</option></select>
+      </label>
+      <label>أكواد أو كميات<input id="fNote" type="text" placeholder="اكتب كود الصنف لو عندك"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>جملة · قالب قائمة أسعار. الأصناف أمثلة للعرض.</p>
+    <p><a href="#list">الأسعار</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
