@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميزانية — خطّة مصروف شهر</title>
+<meta name="description" content="ميزانية: قالب خطة مصروف شهري بشرائح لكل بند، رسم دائري بيتحدّث لحظيًا، وتنبيه لما المصروف يعدّي الدخل.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314231f'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%230e7a5f' stroke-width='3'/%3E%3Cpath d='M16 8a8 8 0 0 1 8 8' fill='none' stroke='%23e6c46a' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#plan">تخطَّ إلى الخطة</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>ميزانية<small>مصروف الشهر</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#plan">الخطة</a>
+      <a href="#rule">التوزيع</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">خطة شهر</p>
+      <h1>اكتب دخلك، ووزّع البنود بإيدك.</h1>
+      <p class="lede">سبع بنود بشرائح: حرّك أي شريحة وتشوف المصروف والفاضي والدائرة بيتغيّروا في نفس اللحظة. لو المصروف عدّى الدخل، الصفحة بتنبهك.</p>
+      <div class="stats">
+        <div><b id="stIncome">0</b><span>الدخل</span></div>
+        <div><b id="stSpend">0</b><span>المصروف</span></div>
+        <div><b id="stLeft">0</b><span>الفاضي</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">إزاي بيتحسب</p>
+      <p class="hcN">كل بند ليه مبلغ، ومجموع البنود هو المصروف. الفاضي = الدخل ناقص المصروف. النِسب في الدائرة محسوبة من المصروف نفسه، مش من الدخل.</p>
+    </div>
+  </div>
+</section>
+
+<section id="plan" class="plan">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> البنود والأرقام أمثلة للعرض، ومش بيانات مالية لحد. جرّب بأرقامك من غير ما تكتب اسمك.</p>
+
+    <div class="topRow">
+      <label class="income">
+        <span>الدخل الشهري (بالدولار)</span>
+        <input id="income" type="number" inputmode="numeric" min="0" step="50" value="3000">
+      </label>
+      <div class="topBtns">
+        <button class="btn ghost" type="button" id="resetBtn">رجّع المثال</button>
+        <button class="btn" type="button" id="copyBtn">انسخ الخطة</button>
+      </div>
+    </div>
+    <p class="msg" id="copyMsg" role="status" aria-live="polite"></p>
+
+    <div class="planGrid">
+      <div class="panel">
+        <p class="panelT">البنود</p>
+        <div id="rows"></div>
+      </div>
+
+      <aside class="side">
+        <div class="donutWrap">
+          <div class="donut" id="donut" role="img" aria-label="توزيع المصروف على البنود">
+            <div class="hole">
+              <b id="dTotal">$0</b>
+              <span>مصروف</span>
+            </div>
+          </div>
+        </div>
+        <ul class="keys" id="keys"></ul>
+        <p class="left" id="leftLine">الفاضي: <b id="dLeft">$0</b></p>
+        <p class="warn" id="warn" role="status" aria-live="polite" hidden></p>
+      </aside>
+    </div>
+
+    <div class="empty" id="empty" hidden>
+      <p><b>اكتب الدخل الشهري الأول.</b></p>
+      <p class="sub">لما الدخل يبقى صفر، مفيش نسبة تتحسب. اكتب رقم في خانة الدخل فوق.</p>
+      <button class="btn ghost" type="button" id="fillBtn">استخدم المثال</button>
+    </div>
+  </div>
+</section>
+
+<section id="rule" class="rule">
+  <div class="wrap">
+    <p class="kicker">التوزيع</p>
+    <h2>طريقة 50 / 30 / 20 كمثال.</h2>
+    <div class="ruleGrid">
+      <div class="rcard"><b>50%</b><p>احتياجات أساسية: سكن، أكل، فواتير.</p></div>
+      <div class="rcard"><b>30%</b><p>حاجات شخصية: مواصلات، ترفيه، تعليم.</p></div>
+      <div class="rcard"><b>20%</b><p>ادخار أو سداد: مبلغ ثابت كل شهر.</p></div>
+    </div>
+    <p class="ruleNote">ده مثال للتوزيع مش قاعدة، والصفحة مش نصيحة مالية — القالب بيعرض اللي انت بتكتبه.</p>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لموقعك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الاستخدام
+        <select id="fKind"><option>مدوّنة شخصية</option><option>تطبيق صغير</option><option>محتوى تعليمي</option><option>حاجة تانية</option></select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن الفكرة"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>ميزانية · قالب خطة مصروف. الأرقام أمثلة للعرض.</p>
+    <p><a href="#plan">الخطة</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
