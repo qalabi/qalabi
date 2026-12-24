@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مؤشر — لوحة مؤشرات شهرية</title>
+<meta name="description" content="مؤشر: قالب لوحة مؤشرات بكروت أرقام، رسم أعمدة، وجدول قنوات، بتبديل بين الشهر والربع والسنة.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171b21'/%3E%3Crect x='8' y='17' width='4' height='7' rx='1' fill='%233b5bdb'/%3E%3Crect x='14' y='13' width='4' height='11' rx='1' fill='%236b8bff'/%3E%3Crect x='20' y='9' width='4' height='15' rx='1' fill='%23f2b544'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#dash">تخطَّ إلى اللوحة</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>مؤشر<small>لوحة أرقام</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#dash">اللوحة</a>
+      <a href="#chan">القنوات</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">لوحة مؤشرات</p>
+      <h1>أرقام الفترة على شاشة واحدة.</h1>
+      <p class="lede">أربعة أرقام أساسية، رسم أعمدة للفترة، وجدول قنوات بنسبة كل قناة. بدّل بين الشهر والربع والسنة وكل حاجة بتتحسب من جديد.</p>
+      <div class="stats">
+        <div><b id="stCards">4</b><span>مؤشرات</span></div>
+        <div><b id="stBars">8</b><span>أعمدة</span></div>
+        <div><b id="stChan">5</b><span>قنوات</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">إزاي بتتحسب</p>
+      <p class="hcN">كل مؤشر ليه رقم للفترة الحالية ورقم للفترة اللي قبلها، والفرق بينهم بيتعرض كنسبة. معدّل التحويل = الطلبات ÷ الزيارات، ومتوسط الطلب = الإيراد ÷ الطلبات.</p>
+    </div>
+  </div>
+</section>
+
+<section id="dash" class="dash">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> كل الأرقام والرسوم أمثلة للعرض، ومش بيانات متجر حقيقي.</p>
+
+    <div class="dashHead">
+      <div class="seg" role="group" aria-label="الفترة">
+        <button type="button" data-p="month" aria-pressed="true">شهر</button>
+        <button type="button" data-p="quarter" aria-pressed="false">ربع</button>
+        <button type="button" data-p="year" aria-pressed="false">سنة</button>
+      </div>
+      <p class="periodLine" id="periodLine">الفترة: آخر شهر · مقارنة بالشهر اللي قبله</p>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="chartCard">
+      <div class="chartTop">
+        <div>
+          <p class="ctK">الإيراد على الفترة</p>
+          <p class="ctV" id="chartTotal">—</p>
+        </div>
+        <p class="ctNote" id="chartNote">—</p>
+      </div>
+      <div class="chart" id="chart" role="img" aria-label="رسم أعمدة للإيراد على الفترة"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+  </div>
+</section>
+
+<section id="chan" class="chan">
+  <div class="wrap">
+    <p class="kicker">القنوات</p>
+    <h2>كل قناة ومساهمتها.</h2>
+    <div class="tableWrap">
+      <table class="tbl">
+        <thead>
+          <tr><th scope="col">القناة</th><th scope="col" class="num">زيارات</th><th scope="col" class="num">طلبات</th><th scope="col" class="num">تحويل</th><th scope="col">المساهمة</th></tr>
+        </thead>
+        <tbody id="chanBody"></tbody>
+      </table>
+    </div>
+    <p class="tblNote">المساهمة = نسبة زيارات القناة من إجمالي زيارات الفترة.</p>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لموقعك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>الاستخدام
+        <select id="fKind"><option>متجر</option><option>وكالة</option><option>مشروع صغير</option><option>حاجة تانية</option></select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن الأرقام اللي محتاجها"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>مؤشر · قالب لوحة مؤشرات. الأرقام أمثلة للعرض.</p>
+    <p><a href="#dash">اللوحة</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
