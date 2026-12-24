@@ -148,3 +148,10 @@ section{scroll-margin-top:76px}
   .stats{gap:var(--s2)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
+
+@media (max-width:560px){
+  .bar{height:auto;padding:9px 0;flex-wrap:wrap;row-gap:4px}
+  .nav{gap:10px;font-size:.8rem}
+  .nav a:not(.navcta){display:none}
+  .logo small{display:none}
+}
