@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وصول — مناطق التوصيل</title>
+<meta name="description" content="وصول: قالب بيحدد منطقة التوصيل من كود المنطقة، ويعرض الرسوم والمدة وموعد آخر طلب، بحالات فراغ وتحميل وخطأ.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23122b3a'/%3E%3Cpath d='M8 20h16l-3-7H11z' fill='%23f2b544'/%3E%3Ccircle cx='12' cy='22' r='2' fill='%23eaf1f5'/%3E%3Ccircle cx='20' cy='22' r='2' fill='%23eaf1f5'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#check">تخطَّ إلى فحص المنطقة</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk"></span>وصول<small>توصيل</small></a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#check">منطقتك</a>
+      <a href="#zones">المناطق</a>
+      <a href="#ask">تواصل</a>
+      <a class="navcta" href="#ask">استفسر</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroIn">
+    <div>
+      <p class="kicker">توصيل</p>
+      <h1>اعرف منطقتك قبل ما تطلب.</h1>
+      <p class="lede">اكتب كود المنطقة، والصفحة تقولك الرسوم ومدة التوصيل وآخر وقت للطلب في نفس اليوم. لو الكود مش موجود، بتوريك أقرب الأكواد المتاحة.</p>
+      <div class="stats">
+        <div><b id="stZones">6</b><span>مناطق</span></div>
+        <div><b id="stMin">4</b><span>أقل رسوم</span></div>
+        <div><b id="stMax">14</b><span>أعلى رسوم</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <p class="hcT">إزاي بنحسب</p>
+      <p class="hcN">كل منطقة ليها كود ونطاق رسوم ومدة. «آخر طلب» هو آخر وقت نقبل فيه طلب نفس اليوم — بعده الطلب بيتحسب لليوم اللي بعده.</p>
+    </div>
+  </div>
+</section>
+
+<section id="check" class="check">
+  <div class="wrap">
+    <p class="demoBar" role="note"><b>عرض تجريبي.</b> الأكواد والمناطق والرسوم أمثلة للعرض، ومش أسعار توصيل حقيقية.</p>
+
+    <div class="finder">
+      <label class="fl" for="code">كود المنطقة</label>
+      <div class="frow">
+        <input id="code" type="text" inputmode="text" placeholder="مثال: N2 أو S3" autocomplete="off" spellcheck="false">
+        <button class="btn" type="button" id="go">اتأكد من منطقتي</button>
+        <button class="btn ghost" type="button" id="clearBtn">امسح</button>
+      </div>
+      <p class="hint">الأكواد حرف واحد + رقم، زي N1 أو S3. تقدر تكتبها بحروف صغيرة.</p>
+    </div>
+
+    <div class="out" id="out" aria-live="polite">
+      <div class="state empty" id="stEmpty">
+        <p><b>اكتب كود المنطقة الأول.</b></p>
+        <p class="sub">لو مش عارف الكود، شوف جدول المناطق تحت.</p>
+      </div>
+
+      <div class="state load" id="stLoad" hidden>
+        <span class="spin" aria-hidden="true"></span>
+        <p>بندوّر على الكود…</p>
+      </div>
+
+      <div class="state err" id="stErr" hidden>
+        <p><b id="errTitle">مفيش منطقة بالكود ده.</b></p>
+        <p class="sub" id="errSub">جرّب واحد من الأكواد دي:</p>
+        <div class="sugg" id="sugg"></div>
+      </div>
+
+      <div class="zoneCard" id="zoneCard" hidden>
+        <div class="zcTop">
+          <div>
+            <p class="zcK">منطقتك</p>
+            <h2 id="zName">—</h2>
+            <p class="sub" id="zCode">—</p>
+          </div>
+          <span class="badge" id="zBadge">متاحة</span>
+        </div>
+        <dl class="zcGrid">
+          <div><dt>رسوم التوصيل</dt><dd id="zFee">—</dd></div>
+          <div><dt>مدة التوصيل</dt><dd id="zDays">—</dd></div>
+          <div><dt>آخر طلب لنفس اليوم</dt><dd id="zCut">—</dd></div>
+          <div><dt>أقل قيمة للطلب</dt><dd id="zMin">—</dd></div>
+        </dl>
+        <p class="zcNote" id="zNote"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zones" class="zones">
+  <div class="wrap">
+    <p class="kicker">المناطق</p>
+    <h2>كل المناطق في جدول واحد.</h2>
+    <div class="tableWrap">
+      <table class="tbl">
+        <thead>
+          <tr><th scope="col">المنطقة</th><th scope="col">الأكواد</th><th scope="col" class="num">الرسوم</th><th scope="col">المدة</th><th scope="col">آخر طلب</th></tr>
+        </thead>
+        <tbody id="zbody"></tbody>
+      </table>
+    </div>
+    <p class="tblNote">الرسوم بالدولار لكل طلب. المدة أيام عمل من وقت تأكيد الطلب.</p>
+  </div>
+</section>
+
+<section id="ask" class="ask">
+  <div class="wrap askGrid">
+    <div>
+      <p class="kicker">استفسار</p>
+      <h2>عايز القالب ده لمتجرك؟</h2>
+      <p class="lede small">الفورم للاستفسار عن القالب: بنرد عليك على نفس وسيلة التواصل. مفيش دفع على الصفحة.</p>
+      <p class="wa">واتساب تجريبي: <a href="https://wa.me/447700900123">+44 7700 900123</a></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اسمك" required></label>
+      <label>وسيلة تواصل<input id="fContact" type="text" placeholder="إيميل أو رقم واتساب" required></label>
+      <label>نوع النشاط
+        <select id="fKind"><option>متجر إلكتروني</option><option>مطعم</option><option>مخبز</option><option>حاجة تانية</option></select>
+      </label>
+      <label>ملاحظات<input id="fNote" type="text" placeholder="سطرين عن مناطقك"></label>
+      <button class="btn wide" type="submit" id="submitBtn">ابعت الاستفسار</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footBar">
+    <p>وصول · قالب مناطق توصيل. الأكواد أمثلة للعرض.</p>
+    <p><a href="#check">منطقتك</a> · <a href="#ask">تواصل</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
