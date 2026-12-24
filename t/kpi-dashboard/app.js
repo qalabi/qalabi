@@ -10,9 +10,8 @@
         orders: { now: 742, prev: 690 },
         aov: { now: 46.5, prev: 44.2 }
       },
-      series: [
-        { l: 'أ1', v: 3900 }, { l: 'أ2', v: 4600 }, { l: 'أ3', v: 4200 }, { l: 'أ4', v: 5700 }
-      ],
+      labels: ['الأسبوع 1', 'الأسبوع 2', 'الأسبوع 3', 'الأسبوع 4'],
+      weights: [0.22, 0.26, 0.24, 0.28],
       channels: [
         { n: 'بحث عضوي', visits: 7200, orders: 268 },
         { n: 'سوشيال', visits: 5100, orders: 214 },
@@ -28,9 +27,8 @@
         orders: { now: 2160, prev: 2240 },
         aov: { now: 45.8, prev: 43.9 }
       },
-      series: [
-        { l: 'ش1', v: 16200 }, { l: 'ش2', v: 17800 }, { l: 'ش3', v: 20100 }
-      ],
+      labels: ['الشهر 1', 'الشهر 2', 'الشهر 3'],
+      weights: [0.30, 0.33, 0.37],
       channels: [
         { n: 'بحث عضوي', visits: 21400, orders: 812 },
         { n: 'سوشيال', visits: 14600, orders: 598 },
@@ -46,9 +44,8 @@
         orders: { now: 8600, prev: 7400 },
         aov: { now: 44.9, prev: 42.1 }
       },
-      series: [
-        { l: 'ر1', v: 46000 }, { l: 'ر2', v: 51000 }, { l: 'ر3', v: 54000 }, { l: 'ر4', v: 61000 }
-      ],
+      labels: ['الربع 1', 'الربع 2', 'الربع 3', 'الربع 4'],
+      weights: [0.22, 0.25, 0.26, 0.27],
       channels: [
         { n: 'بحث عضوي', visits: 86000, orders: 3440 },
         { n: 'سوشيال', visits: 54000, orders: 2180 },
@@ -115,23 +112,47 @@
     $('periodLine').textContent = 'الفترة: ' + d.label + ' · مقارنة مع ' + d.prev;
   }
 
-  function renderChart() {
+  /* كل أرقام الرسم بتتولّد من مصدر واحد: الطلبات × متوسط الطلب.
+     الإجمالي = مجموع نفس الأعمدة، وأعلى فترة = أكبر عمود فيهم. */
+  function revenueSeries() {
     var d = DATA[state.p];
-    var max = Math.max.apply(null, d.series.map(function (s) { return s.v; }));
-    var total = d.series.reduce(function (a, s) { return a + s.v; }, 0);
+    var total = Math.round(d.kpis.orders.now * d.kpis.aov.now);
+    var n = d.labels.length;
+    var acc = 0;
+    var series = d.labels.map(function (l, i) {
+      var v;
+      if (i === n - 1) {
+        v = total - acc; /* الباقي في آخر عمود عشان المجموع يطابق الإجمالي بالظبط */
+      } else {
+        v = Math.round(total * d.weights[i]);
+        acc += v;
+      }
+      return { l: l, v: v };
+    });
+    return { series: series, total: total };
+  }
+
+  function renderChart() {
+    var r = revenueSeries();
+    var d = DATA[state.p];
+    var series = r.series;
+    var max = Math.max.apply(null, series.map(function (s) { return s.v; }));
+    var min = Math.min.apply(null, series.map(function (s) { return s.v; }));
+    var total = series.reduce(function (a, s) { return a + s.v; }, 0);
 
     var ch = $('chart');
     ch.innerHTML = '';
     var ax = $('axis');
     ax.innerHTML = '';
 
-    d.series.forEach(function (s, i) {
+    series.forEach(function (s) {
       var b = document.createElement('div');
       b.className = 'b';
       var em = document.createElement('em');
-      em.textContent = Math.round(s.v / 1000) + 'k';
+      em.textContent = num(s.v);
       var bar = document.createElement('span');
-      bar.style.height = Math.max(4, Math.round(s.v / max * 100)) + '%';
+      /* 88% سقف عشان الملصق يلاقي مكان فوق العمود */
+      bar.style.height = (s.v / max * 88).toFixed(2) + '%';
       bar.title = s.l + ': ' + money(s.v);
       b.appendChild(em); b.appendChild(bar);
       ch.appendChild(b);
@@ -142,8 +163,9 @@
     });
 
     $('chartTotal').textContent = money(total);
-    $('chartNote').textContent = d.series.length + ' فترات · أعلى فترة ' + iso(money(max));
-    $('stBars').textContent = d.series.length;
+    $('chartNote').textContent = series.length + ' فترات · أعلى فترة ' + iso(money(max)) + ' · أقل فترة ' + iso(money(min));
+    $('stBars').textContent = series.length;
+    return r;
   }
 
   function renderChannels() {
