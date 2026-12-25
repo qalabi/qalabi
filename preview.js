@@ -22,7 +22,13 @@
     b.type = 'button';
     b.className = 'pv-btn';
     b.textContent = t('btn');
-    b.setAttribute('aria-label', t('btn') + ' — ' + name);
+    var _n = name;
+    if (window.__qlang === 'en') {
+      var _q = window.__qdict || {};
+      var _k = name.replace(/\s+/g, ' ').trim();
+      _n = _q[_k] || _q[name] || name;
+    }
+    b.setAttribute('aria-label', t('btn') + ' — ' + _n);
     b.addEventListener('click', function () { open(demo.href, name); });
     holder.appendChild(b);
     cards.push({ card: card, btn: b, name: name });
@@ -43,11 +49,12 @@
     if (all.length < 6) return;
     var bar = document.createElement('div');
     bar.className = 'cat-search';
-    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off" aria-label="بحث في القوالب">' +
-      '<select class="cat-sort" aria-label="ترتيب القوالب">' +
-      '<option value="default">الترتيب الافتراضي</option>' +
-      '<option value="price-asc">السعر: الأقل أولًا</option>' +
-      '<option value="price-desc">السعر: الأعلى أولًا</option>' +
+    var _qar = (window.__qlang === 'en');
+    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off" aria-label="' + (_qar ? 'Search templates' : 'بحث في القوالب') + '">' +
+      '<select class="cat-sort" aria-label="' + (_qar ? 'Sort templates' : 'ترتيب القوالب') + '">' +
+      '<option value="default">' + (_qar ? 'Default order' : 'الترتيب الافتراضي') + '</option>' +
+      '<option value="price-asc">' + (_qar ? 'Price: low to high' : 'السعر: الأقل أولًا') + '</option>' +
+      '<option value="price-desc">' + (_qar ? 'Price: high to low' : 'السعر: الأعلى أولًا') + '</option>' +
       '</select>' +
       '<span class="cat-n" aria-live="polite"></span>';
     var box = document.createElement('p');
