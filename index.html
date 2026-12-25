@@ -1959,6 +1959,27 @@ small,.note,.muted{font-size:13px}
     var _qf=document.getElementById('qg-footer'); if(_qf){ _qf.setAttribute('dir', lang==='en'?'ltr':'rtl'); _qf.setAttribute('lang', lang); }
     window.__qlang=lang;
     if(window.__qsort) window.__qsort();
+    (function(){
+      var q=document.getElementById('catQ'), s=document.getElementById('catSort');
+      var en = (lang==='en');
+      if(q){
+        if(!q.__arPh) q.__arPh = q.getAttribute('placeholder') || '';
+        q.setAttribute('placeholder', en ? 'Search templates by name or by what they do…' : q.__arPh);
+        q.setAttribute('aria-label', en ? 'Search templates' : q.__arPh);
+      }
+      if(s){
+        if(!s.__arAria) s.__arAria = s.getAttribute('aria-label') || '';
+        s.setAttribute('aria-label', en ? 'Sort' : s.__arAria);
+        var enLab = ['Suggested','Price: low to high','Price: high to low','A–Z'];
+        for(var i=0;i<s.options.length;i++){
+          var o=s.options[i];
+          if(!o.__arTxt) o.__arTxt = o.textContent;
+          o.textContent = en ? (enLab[i] || o.__arTxt) : o.__arTxt;
+        }
+      }
+      var emp=document.querySelector('.cat-empty');
+      if(emp){ if(!emp.__arTxt) emp.__arTxt = emp.textContent; if(en) emp.textContent='No template matches. Try a broader word or clear the filters.'; }
+    })();
     if(window.__qr) window.__qr();
     if(window.__qbuild) window.__qbuild();
     try{localStorage.setItem('qalabi:lang',lang)}catch(e){}
