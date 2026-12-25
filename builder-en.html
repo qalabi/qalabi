@@ -642,7 +642,12 @@ function generate(){
   html += '<meta name="theme-color" content="' + esc(v.bg) + '">\n';
   html += '<meta property="og:title" content="' + esc(storeName + " — " + pName) + '">\n';
   html += '<meta property="og:type" content="website">\n';
-  html += '<style>' + pageCSS(v, t) + '</style>\n</head>\n<body>\n';
+  html += '<style>' + pageCSS(v, t) + '
+/* مساحة لمس ٤٤×٤٤ من غير تكبير الشكل */
+button{position:relative}
+button::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
+input,select{min-height:44px}
+</style>\n</head>\n<body>\n';
 
   /* الشريط العلوي */
   html += '<div class="topbar"><div class="wrap"><div class="brand">' + esc(storeName)

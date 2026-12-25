@@ -2008,6 +2008,11 @@ small,.note,.muted{font-size:13px}
 #qg-footer .qg-foot a{color:#c9c5bf;text-decoration:none}
 #qg-footer .qg-foot a:hover{color:#fff}
 @media(max-width:520px){#qg-footer{padding:26px 14px 20px}#qg-footer nav{gap:6px 14px}}
+
+/* مساحة لمس ٤٤×٤٤ من غير تكبير الشكل */
+button{position:relative}
+button::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
+input,select{min-height:44px}
 </style>
 <div class="qg-in">
   <div class="qg-brand"><span class="qg-dot" aria-hidden="true"></span>مسار — مجموعة مواقع</div>

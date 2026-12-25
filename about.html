@@ -73,6 +73,11 @@ h5{font-size:clamp(16px,0.5vw + 15px,20px) !important}
 h6{font-size:clamp(14.5px,0.3vw + 14px,17px) !important}
 .lead,.intro,.lede{font-size:clamp(15px,0.4vw + 14px,17px)}
 small,.note,.muted{font-size:13px}
+
+/* مساحة لمس ٤٤×٤٤ من غير تكبير الشكل */
+button{position:relative}
+button::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
+input,select{min-height:44px}
 </style>
 </head>
 <body>
