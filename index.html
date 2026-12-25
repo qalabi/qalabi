@@ -1933,7 +1933,7 @@ small,.note,.muted{font-size:13px}
   }
   function apply(lang){
     window.__qlang=lang;
-    if (window.__qmailRender) { try { window.__qmailRender(); } catch (e) {} }
+    if (window.__qmailRender) { setTimeout(function(){ try { window.__qmailRender(); } catch (e) {} }, 0); }
     document.documentElement.lang=lang; document.documentElement.dir=lang==='en'?'ltr':'rtl';
     nodes().forEach(function(n){
       if(!store.has(n)) store.set(n,n.nodeValue);
