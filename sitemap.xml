@@ -1,26 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://qalabi.github.io/qalabi/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/build.html</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/builder.html</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/about.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/clinic/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/content-factory/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/fitness-studio/</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/influencer-kit/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/interior-fitout/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/law-office/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/real-estate/</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/restaurant/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/salon/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/school/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/travel-agency/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/travel-guide/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/umrah-hajj/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/video-pricing/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/t/video-studio/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/index-en.html</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/about-en.html</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/build-en.html</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://qalabi.github.io/qalabi/builder-en.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://qalabi.github.io/qalabi/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/about.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/build.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/builder.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/index-en.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/about-en.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/build-en.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/builder-en.html</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/travel-agency/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/umrah-hajj/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/video-studio/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/video-pricing/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/content-factory/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/influencer-kit/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/clinic/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/law-office/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/restaurant/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/salon/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/school/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/travel-guide/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/interior-fitout/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/fitness-studio/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/real-estate/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/saqil/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/durra/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/minhaj/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/photo-studio/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/padel-club/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/print-shop/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/paint-contractor/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/vet-clinic/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/shipping-company/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/quote-builder/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/pricing-matrix/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/longform-article/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/job-board/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/event-planner/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/help-center/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/menu-board/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/branch-locator/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/onboarding-checklist/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/org-chart/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/timeline-page/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/size-guide/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/project-gantt/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/recipe-scaler/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/price-list-table/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/budget-planner/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/delivery-zones/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/kpi-dashboard/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/garden-design/</loc></url>
+  <url><loc>https://qalabi.github.io/qalabi/t/mattress-store/</loc></url>
 </urlset>
