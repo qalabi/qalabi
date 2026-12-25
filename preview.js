@@ -22,13 +22,7 @@
     b.type = 'button';
     b.className = 'pv-btn';
     b.textContent = t('btn');
-    var _n = name;
-    if (window.__qlang === 'en') {
-      var _q = window.__qdict || {};
-      var _k = name.replace(/\s+/g, ' ').trim();
-      _n = _q[_k] || _q[name] || name;
-    }
-    b.setAttribute('aria-label', t('btn') + ' — ' + _n);
+    b.setAttribute('aria-label', t('btn') + ' — ' + name);
     b.addEventListener('click', function () { open(demo.href, name); });
     holder.appendChild(b);
     cards.push({ card: card, btn: b, name: name });
@@ -49,12 +43,11 @@
     if (all.length < 6) return;
     var bar = document.createElement('div');
     bar.className = 'cat-search';
-    var _qar = (window.__qlang === 'en');
-    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off" aria-label="' + (_qar ? 'Search templates' : 'بحث في القوالب') + '">' +
-      '<select class="cat-sort" aria-label="' + (_qar ? 'Sort templates' : 'ترتيب القوالب') + '">' +
-      '<option value="default">' + (_qar ? 'Default order' : 'الترتيب الافتراضي') + '</option>' +
-      '<option value="price-asc">' + (_qar ? 'Price: low to high' : 'السعر: الأقل أولًا') + '</option>' +
-      '<option value="price-desc">' + (_qar ? 'Price: high to low' : 'السعر: الأعلى أولًا') + '</option>' +
+    bar.innerHTML = '<input type="search" class="cat-q" autocomplete="off">' +
+      '<select class="cat-sort">' +
+      '<option value="default"></option>' +
+      '<option value="price-asc"></option>' +
+      '<option value="price-desc"></option>' +
       '</select>' +
       '<span class="cat-n" aria-live="polite"></span>';
     var box = document.createElement('p');
@@ -64,8 +57,20 @@
     grid.parentNode.insertBefore(box, grid.nextSibling);
     var q = bar.querySelector('.cat-q');
     var n = bar.querySelector('.cat-n');
-    q.placeholder = (window.__qlang === 'en') ? 'Search templates: restaurant, clinic, store…' : '\u062f\u0648\u0631 \u0639\u0644\u0649 \u0642\u0627\u0644\u0628: \u0645\u0637\u0639\u0645\u060c \u0639\u064a\u0627\u062f\u0629\u060c \u0645\u062a\u062c\u0631\u2026';
-    box.textContent = (window.__qlang === 'en') ? 'No template matches that word.' : '\u0645\u0641\u064a\u0634 \u0642\u0627\u0644\u0628 \u0628\u064a\u0637\u0627\u0628\u0642 \u0627\u0644\u0643\u0644\u0645\u0629 \u062f\u064a.';
+    var selEl = bar.querySelector('.cat-sort');
+    function fillSort() {
+      var en = ((document.documentElement.getAttribute('lang') || window.__qlang || 'ar').indexOf('en') === 0);
+      q.setAttribute('aria-label', en ? 'Search templates' : '\u0628\u062d\u062b \u0641\u064a \u0627\u0644\u0642\u0648\u0627\u0644\u0628');
+      selEl.setAttribute('aria-label', en ? 'Sort templates' : '\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0642\u0648\u0627\u0644\u0628');
+      var op = selEl.options;
+      op[0].textContent = en ? 'Default order' : '\u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0641\u062a\u0631\u0627\u0636\u064a';
+      op[1].textContent = en ? 'Price: low to high' : '\u0627\u0644\u0633\u0639\u0631: \u0627\u0644\u0623\u0642\u0644 \u0623\u0648\u0644\u064b\u0627';
+      op[2].textContent = en ? 'Price: high to low' : '\u0627\u0644\u0633\u0639\u0631: \u0627\u0644\u0623\u0639\u0644\u0649 \u0623\u0648\u0644\u064b\u0627';
+      q.placeholder = en ? 'Search templates: restaurant, clinic, store\u2026' : '\u062f\u0648\u0631 \u0639\u0644\u0649 \u0642\u0627\u0644\u0628: \u0645\u0637\u0639\u0645\u060c \u0639\u064a\u0627\u062f\u0629\u060c \u0645\u062a\u062c\u0631\u2026';
+      box.textContent = en ? 'No template matches that word.' : '\u0645\u0641\u064a\u0634 \u0642\u0627\u0644\u0628 \u0628\u064a\u0637\u0627\u0628\u0642 \u0627\u0644\u0643\u0644\u0645\u0629 \u062f\u064a.';
+    }
+    fillSort();
+    window.__qsort = fillSort;
     function norm(t) {
       return String(t || '').toLowerCase()
         .replace(/[\u064B-\u0652\u0670\u0640]/g, '')

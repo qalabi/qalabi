@@ -1957,6 +1957,7 @@ small,.note,.muted{font-size:13px}
     });
     var b=document.getElementById('lang-sw'); if(b){ b.textContent=lang==='en'?'العربية':'English'; }
     var _qf=document.getElementById('qg-footer'); if(_qf){ _qf.setAttribute('dir', lang==='en'?'ltr':'rtl'); _qf.setAttribute('lang', lang); }
+    if(window.__qsort) window.__qsort();
     if(window.__qr) window.__qr();
     if(window.__qbuild) window.__qbuild();
     try{localStorage.setItem('qalabi:lang',lang)}catch(e){}
@@ -2003,7 +2004,7 @@ small,.note,.muted{font-size:13px}
 </div>
 </footer>
 
-<script src="preview.js?v=8" defer></script>
+<script src="preview.js?v=9" defer></script>
 <script src="counter.js?v=1" defer></script>
 <script>
 /* استفسار القالب: صف في قاعدة البيانات، من غير أي بريد ظاهر على الصفحة */
