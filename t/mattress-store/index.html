@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سَكينة — مراتب: أربع أسئلة ومرتبة واحدة تناسبك</title>
+<meta name="description" content="سَكينة: مراتب بثلاث طبقات صلابة وأربع مقاسات، بسؤال موجّه يرشّح لك المرتبة المناسبة. قالب موقع جاهز من قالبي.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><b>سَكينة</b><i>مراتب</i></a>
+  <nav class="nav" aria-label="التنقل">
+    <a href="#quiz">الأسئلة</a>
+    <a href="#all">كل المراتب</a>
+    <a href="#included">المشمول</a>
+    <a href="#form">استفسار</a>
+  </nav>
+  <div class="bar-end">
+    <div class="cur" role="group" aria-label="العملة">
+      <button class="cur-b" data-cur="USD" aria-pressed="true">USD</button>
+      <button class="cur-b" data-cur="EUR" aria-pressed="false">EUR</button>
+      <button class="cur-b" data-cur="GBP" aria-pressed="false">GBP</button>
+      <button class="cur-b" data-cur="AED" aria-pressed="false">AED</button>
+      <button class="cur-b" data-cur="SAR" aria-pressed="false">SAR</button>
+    </div>
+    <a class="btn btn-s" href="#quiz">ابدأ الأسئلة</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">سؤال موجّه</p>
+    <h1>أربع أسئلة،<br><em>ومرتبة واحدة</em></h1>
+    <p class="lede">بدل ما تقارن عشر مراتب بالسانتي والمليمتر، جاوب أربع أسئلة قصيرة ونرشّح لك واحدة — ونقولك ليه هي بالذات.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#quiz">جاوب الأربعة</a>
+      <a class="btn btn-g" href="#all">شوف المراتب الأول</a>
+    </div>
+    <ul class="facts">
+      <li><b>ثلاث مراتب</b><span>بثلاث درجات صلابة</span></li>
+      <li><b>أربع مقاسات</b><span>من المفرد للكينج</span></li>
+      <li><b>استبدال مرة واحدة</b><span>للمقاس أو درجة الصلابة خلال الشهر الأول</span></li>
+    </ul>
+  </section>
+
+  <section class="sec" id="quiz">
+    <div class="sec-head">
+      <p class="eyebrow">الأسئلة</p>
+      <h2>قولنا بتنام إزاي</h2>
+      <p class="sub">أربع أسئلة، بدون بيانات شخصية. النتيجة تظهر في نفس الصفحة.</p>
+    </div>
+    <div class="quiz" id="quizBox">
+      <div class="quiz-top">
+        <p class="q-step" id="qStep">سؤال 1 من 4</p>
+        <div class="q-bar" aria-hidden="true"><span id="qFill" style="width:25%"></span></div>
+      </div>
+      <div class="q-body" id="qBody">
+        <h3 id="qTitle">بتنام على أي وضع أكتر؟</h3>
+        <p class="q-hint" id="qHint">ده بيحدد درجة الصلابة الأنسب.</p>
+        <div class="q-opts" id="qOpts" role="group" aria-labelledby="qTitle"></div>
+        <p class="q-err" id="qErr" role="alert"></p>
+      </div>
+      <div class="q-foot">
+        <button class="btn btn-g" id="qBack" type="button" disabled>رجوع</button>
+        <button class="btn" id="qNext" type="button" disabled>التالي</button>
+      </div>
+    </div>
+
+    <div class="result" id="result" hidden>
+      <div class="res-head">
+        <p class="eyebrow">الترشيح</p>
+        <h3 id="resName">—</h3>
+        <p class="res-for" id="resFor">—</p>
+      </div>
+      <div class="res-grid">
+        <div class="res-fig" aria-hidden="true">
+          <svg viewBox="0 0 320 200" id="resArt">
+            <rect x="24" y="96" width="272" height="58" rx="10" fill="#2c3a56"/>
+            <rect x="24" y="88" width="272" height="14" rx="7" fill="#3d4f70"/>
+            <rect x="24" y="76" width="272" height="14" rx="7" fill="#54688c"/>
+            <rect x="24" y="64" width="272" height="14" rx="7" fill="#8ea0bd"/>
+            <rect x="16" y="60" width="288" height="10" rx="5" fill="#e9e2d3"/>
+            <rect x="30" y="154" width="16" height="26" rx="4" fill="#22304a"/>
+            <rect x="274" y="154" width="16" height="26" rx="4" fill="#22304a"/>
+          </svg>
+        </div>
+        <div class="res-body">
+          <p class="res-price" id="resPrice">—</p>
+          <ul class="res-why" id="resWhy"></ul>
+          <div class="res-cta">
+            <a class="btn" href="#form" id="resGo">استفسر عن المرتبة</a>
+            <button class="btn btn-g" type="button" id="qRestart">ابدأ من جديد</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="all">
+    <div class="sec-head">
+      <p class="eyebrow">كل المراتب</p>
+      <h2>ثلاث مراتب، نفس المقاسات</h2>
+      <p class="sub">الأسعار تبدأ من مقاس المفرد، وتزيد مع المقاس. كل الأرقام في الجدول والكروت من نفس القائمة.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="tbl-wrap">
+      <table class="tbl" id="tbl">
+        <caption>مقارنة سريعة بين المراتب الثلاث</caption>
+        <thead><tr><th scope="col">المرتبة</th><th scope="col">الصلابة</th><th scope="col">الارتفاع</th><th scope="col">الطبقات</th><th scope="col">المقاسات</th><th scope="col">يبدأ من</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec" id="included">
+    <div class="sec-head">
+      <p class="eyebrow">المشمول</p>
+      <h2>اللي بييجي مع المرتبة</h2>
+    </div>
+    <ul class="inc">
+      <li><b>توصيل للغرفة</b><span>داخل المدينة، والموعد يتحدد على واتساب.</span></li>
+      <li><b>استبدال المقاس</b><span>أو درجة الصلابة، مرة واحدة خلال أول 30 ليلة من الاستلام.</span></li>
+      <li><b>تركيب الإطار</b><span>لو طلبت قاعدة خشب مع المرتبة، التركيب في نفس الزيارة.</span></li>
+      <li><b>غلاف قابل للفك</b><span>الغلاف الخارجي بيتفك ويتغسل على 30 درجة.</span></li>
+    </ul>
+  </section>
+
+  <section class="sec sec-alt" id="form">
+    <div class="sec-head">
+      <p class="eyebrow">استفسار</p>
+      <h2>اسأل عن مرتبة أو مقاس</h2>
+      <p class="sub">اكتب مقاسك ودرجة الصلابة اللي تفضّلها، ونرجع لك بالسعر النهائي والمدة.</p>
+    </div>
+    <div class="formwrap">
+      <form id="inq" novalidate>
+        <div class="field">
+          <label for="f-name">الاسم</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <p class="err" data-for="f-name"></p>
+        </div>
+        <div class="field">
+          <label for="f-contact">وسيلة تواصل</label>
+          <input id="f-contact" name="contact" type="text" placeholder="بريد أو رقم واتساب" required>
+          <p class="err" data-for="f-contact"></p>
+        </div>
+        <div class="field">
+          <label for="f-model">المرتبة</label>
+          <select id="f-model" name="model" required>
+            <option value="">اختر المرتبة</option>
+          </select>
+          <p class="err" data-for="f-model"></p>
+        </div>
+        <div class="field">
+          <label for="f-size">المقاس</label>
+          <select id="f-size" name="size" required>
+            <option value="">اختر المقاس</option>
+            <option>مفرد 90×190</option>
+            <option>مزدوج 140×200</option>
+            <option>كينج 180×200</option>
+            <option>كينج كبير 200×200</option>
+          </select>
+          <p class="err" data-for="f-size"></p>
+        </div>
+        <div class="field field-wide">
+          <label for="f-note">ملاحظات</label>
+          <textarea id="f-note" name="note" rows="3" placeholder="درجة صلابة مفضّلة، دور أو سلم، أي شيء مهم"></textarea>
+        </div>
+        <div class="formfoot">
+          <button class="btn" type="submit" id="sendBtn">أرسل الاستفسار</button>
+          <p class="note">نموذج استفسار — عرض تجريبي، مفيش إرسال فعلي. للاستفسار السريع: واتساب <bdi dir="ltr">+44 7700 900123</bdi></p>
+        </div>
+        <p class="formstate" id="formState" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="foot-brand"><span class="mark" aria-hidden="true"></span><b>سَكينة</b></p>
+      <p class="foot-line">مراتب ومراتب قواعد: ثلاث درجات صلابة وأربع مقاسات، بترشيح من أربع أسئلة.</p>
+    </div>
+    <div>
+      <p class="foot-h">الصفحة</p>
+      <a href="#quiz">الأسئلة</a><a href="#all">كل المراتب</a><a href="#included">المشمول</a><a href="#form">استفسار</a>
+    </div>
+    <div>
+      <p class="foot-h">المراتب</p>
+      <a href="#all">سُحُب</a><a href="#all">وَتَد</a><a href="#all">حَجَر</a>
+    </div>
+  </div>
+  <p class="foot-base">قالب من <b>قالبي</b> — من مجموعة مسار</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
