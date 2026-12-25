@@ -1935,7 +1935,7 @@ small,.note,.muted{font-size:13px}
     window.__qlang=lang;
     document.documentElement.setAttribute('lang', lang);
     document.documentElement.setAttribute('dir', lang==='en'?'ltr':'rtl');
-    if (window.__qmailRender) { try { window.__qmailRender(); } catch (e) {} }
+    if (window.__qmailRender) { try { window.__qmailRender(lang); } catch (e) {} }
     document.documentElement.lang=lang; document.documentElement.dir=lang==='en'?'ltr':'rtl';
     nodes().forEach(function(n){
       if(!store.has(n)) store.set(n,n.nodeValue);
