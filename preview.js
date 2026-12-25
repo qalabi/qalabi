@@ -69,8 +69,8 @@
       q.placeholder = en ? 'Search templates: restaurant, clinic, store\u2026' : '\u062f\u0648\u0631 \u0639\u0644\u0649 \u0642\u0627\u0644\u0628: \u0645\u0637\u0639\u0645\u060c \u0639\u064a\u0627\u062f\u0629\u060c \u0645\u062a\u062c\u0631\u2026';
       box.textContent = en ? 'No template matches that word.' : '\u0645\u0641\u064a\u0634 \u0642\u0627\u0644\u0628 \u0628\u064a\u0637\u0627\u0628\u0642 \u0627\u0644\u0643\u0644\u0645\u0629 \u062f\u064a.';
     }
-    fillSort();
     window.__qsort = fillSort;
+    try { fillSort(); } catch (e) {}
     function norm(t) {
       return String(t || '').toLowerCase()
         .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
