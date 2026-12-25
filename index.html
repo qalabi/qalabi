@@ -1933,15 +1933,7 @@ small,.note,.muted{font-size:13px}
   }
   function apply(lang){
     window.__qlang=lang;
-    (function(){
-      var m=document.getElementById('masar-mail');
-      if(m && m.innerText && /[\u0600-\u06FF]/.test(m.innerText)){
-        m.innerHTML='';
-        var sc=document.createElement('script');
-        sc.src='https://qalabi.github.io/masar-mail.js?v=3';
-        document.body.appendChild(sc);
-      }
-    })();
+    if (window.__qmailRender) { try { window.__qmailRender(); } catch (e) {} }
     document.documentElement.lang=lang; document.documentElement.dir=lang==='en'?'ltr':'rtl';
     nodes().forEach(function(n){
       if(!store.has(n)) store.set(n,n.nodeValue);
@@ -2104,6 +2096,6 @@ small,.note,.muted{font-size:13px}
 </script>
 <script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 <script src="catalog.js?v=1" defer></script>
-<script src="https://qalabi.github.io/masar-mail.js?v=3" defer></script>
+<script src="https://qalabi.github.io/masar-mail.js?v=4" defer></script>
 </body>
 </html>
