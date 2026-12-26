@@ -677,7 +677,15 @@ window.QB_CAT = {
   "Clear filters": "Effacer les filtres",
   "Add me to the list": "Ajoutez-moi à la liste",
   "Mobile": "Mobile",
-  "Bureau": "Bureau"
+  "Bureau": "Bureau",
+  "Price: low to high": "Prix : croissant",
+  "Price: high to low": "Prix : décroissant",
+  "All": "Tout",
+  "Not sure yet": "Pas encore sûr",
+  "Suggested": "Suggéré",
+  "Cheapest": "Le moins cher",
+  "Priciest": "Le plus cher",
+  "A–Z": "A–Z"
 },
   es: {},
   de: {},
