@@ -485,3 +485,10 @@ window.QB_CAT = {
   tr: {},
   ur: {}
 };
+    "Every site works on its own, and they all share one identity.": "Chaque site fonctionne seul, et tous partagent une même identité.",
+    "Prices are in US dollars.": "Les prix sont en dollars américains.",
+    "No template matches. Try a broader word or clear the filters.": "Aucun modèle ne correspond. Essayez un mot plus large ou effacez les filtres.",
+    "No template matches that word.": "Aucun modèle ne correspond à ce mot.",
+    "Your email": "Votre e-mail",
+    "Your email or WhatsApp number": "Votre e-mail ou numéro WhatsApp",
+    "Send inquiry": "Envoyer la demande",
