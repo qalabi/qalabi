@@ -237,7 +237,7 @@ input,select{min-height:44px}
   }
   function apply(lang){
     window.__qlang=lang;
-    document.documentElement.lang=lang; document.documentElement.dir=window.QBRTL(lang)?'rtl':'ltr';
+    document.documentElement.lang=(window.QB_LANG||lang); document.documentElement.dir=window.QBRTL(window.QB_LANG||lang)?'rtl':'ltr';
     nodes().forEach(function(n){
       if(!store.has(n)) store.set(n,n.nodeValue);
       var o=store.get(n), k=norm(o), lead=o.match(/^\s*/)[0], trail=o.match(/\s*$/)[0];
