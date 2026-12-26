@@ -1976,6 +1976,8 @@ small,.note,.muted{font-size:13px}
     var b=document.getElementById('lang-sw'); if(b&&b.tagName==='SELECT'){ b.value=window.QB_LANG||lang; }
     var _qf=document.getElementById('qg-footer'); if(_qf){ _qf.setAttribute('dir', lang==='en'?'ltr':'rtl'); _qf.setAttribute('lang', lang); }
     window.__qlang=lang;
+    document.documentElement.dir = window.QBRTL(window.QB_LANG||lang)?'rtl':'ltr';
+    document.documentElement.lang = (window.QB_LANG||lang);
     if(window.__qsort) window.__qsort();
     (function(){
       var q=document.getElementById('catQ'), s=document.getElementById('catSort');
