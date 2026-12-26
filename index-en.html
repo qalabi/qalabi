@@ -1951,7 +1951,7 @@ small,.note,.muted{font-size:13px}
     window.__qlang=lang;
     document.documentElement.setAttribute('lang', lang);
     document.documentElement.setAttribute('dir', window.QBRTL(lang)?'rtl':'ltr');
-    if (window.__qmailRender) { try { window.__qmailRender((window.QB_LANG==='ar'||lang==='ar')?'ar':'en'); } catch (e) {} }
+    if (window.__qmailRender) { try { window.__qmailRender(window.QB_LANG||lang); } catch (e) {} }
     document.documentElement.lang=lang; document.documentElement.dir=window.QBRTL(lang)?'rtl':'ltr';
     nodes().forEach(function(n){
       if(!store.has(n)) store.set(n,n.nodeValue);
