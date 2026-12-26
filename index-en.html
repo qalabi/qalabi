@@ -2015,7 +2015,7 @@ small,.note,.muted{font-size:13px}
       var u=new URL(location.href); u.searchParams.set('lang',v); location.href=u.toString();
     });
   }
-  if(window.__qlang!=='ar') apply(window.__qlang);
+  if(window.__qlang!=='ar'){ apply(window.__qlang); setTimeout(function(){apply(window.__qlang)},700); setTimeout(function(){apply(window.__qlang)},1800); }
 })();
 </script>
 <!-- masar-group-footer -->
