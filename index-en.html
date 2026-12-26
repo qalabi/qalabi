@@ -2006,6 +2006,31 @@ small,.note,.muted{font-size:13px}
     /* dedicated English page: the URL is the language, not a stored preference */
   }
   window.__qapply=apply;
+  function qbTrNode(n){
+    var p=n.parentNode; if(!p||/SCRIPT|STYLE|NOSCRIPT/.test(p.nodeName))return;
+    var t=n.nodeValue, k=norm(t); if(!k)return;
+    var v=QBpick(window.QB_LANG,k,(window.__qdict&&window.__qdict[k])||k);
+    if(v&&v!==k) n.nodeValue=t.replace(k,v);
+  }
+  function qbWatch(){
+    if(!window.MutationObserver||window.__qbWatch) return;
+    if(!window.QB_LANG||window.QB_LANG==='ar'||window.QB_LANG==='en') return;
+    window.__qbWatch=1;
+    new MutationObserver(function(muts){
+      for(var i=0;i<muts.length;i++){
+        var ns=muts[i].addedNodes;
+        for(var j=0;j<ns.length;j++){
+          var el=ns[j];
+          if(el.nodeType===3){ qbTrNode(el); }
+          else if(el.nodeType===1 && !(el.id==='lang-sw') && !(el.querySelector&&el.querySelector('#lang-sw'))){
+            var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null); var nn;
+            while((nn=w.nextNode())) qbTrNode(nn);
+          }
+        }
+      }
+    }).observe(document.body,{childList:true,subtree:true});
+  }
+  qbWatch();
   var sw=document.getElementById('lang-sw');
   if(sw&&sw.tagName==='SELECT'){
     sw.value=window.QB_LANG;
