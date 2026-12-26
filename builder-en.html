@@ -3,10 +3,23 @@
 <head>
 <meta charset="utf-8"><link rel="canonical" href="https://qalabi.github.io/qalabi/builder-en.html"><link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"><link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"><link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html">
 <script>
-window.__qlang=(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}return l==='ar'?'ar':'en'})();
-document.documentElement.lang=window.__qlang;document.documentElement.dir=window.__qlang==='en'?'ltr':'rtl';
+window.QB_LANGS=['ar','en','fr','es','de','pt','ru','zh','hi','id','tr','ur'];
+window.QBRTL=function(l){return l==='ar'||l==='ur'};
+window.QB_LANG=(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}
+  if(!l){try{l=localStorage.getItem('qalabi.lang')}catch(e){}}
+  l=String(l||'').toLowerCase().slice(0,2);
+  return window.QB_LANGS.indexOf(l)>=0?l:'en'})();
+window.__qlang=(window.QB_LANG==='ar')?'ar':'en';
+document.documentElement.lang=window.__qlang;document.documentElement.dir=window.QBRTL(window.__qlang)?'rtl':'ltr';
 window.__qdict={};
-function Q(a){return (window.__qlang==='en'&&window.__qdict[a])||a}
+window.QB_CAT=window.QB_CAT||{};
+function QBpick(l,k,ek){
+  if(l==='ar') return k;
+  var c=(l==='en')?null:(window.QB_CAT[l]||null);
+  var en=(window.__qdict&&window.__qdict[k])||k;
+  return (c&&((ek&&c[ek])||c[k]))||en;
+}
+function Q(a){return QBpick(window.QB_LANG||window.__qlang,a)}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Store page generator — Qalabi</title>
@@ -174,7 +187,7 @@ small,.note,.muted{font-size:13px}
       <a href="./index.html#ready">قوالب المواقع</a>
       <a href="./about.html">عن قالبي</a>
       <a href="#faq">أسئلة</a>
-      <button type="button" id="lang-sw" class="lang-sw" aria-label="Language / اللغة">English</button>
+      <select id="lang-sw" class="lang-sw" aria-label="Language / اللغة"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ru">Русский</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option><option value="ur">اردو</option></select>
     </nav>
   </div>
 </header>
@@ -918,6 +931,7 @@ window.QalabiBuilder = {
 })();
 </script>
 <div class="legal-notice" dir="auto" style="max-width:1100px;margin:26px auto 18px;padding:0 16px;font:400 12px/1.7 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:#8a8f99;text-align:center;line-height:1.7">© 2026 قالبي · Qalabi — جميع الحقوق محفوظة. يُمنع نسخ الموقع أو تصميمه أو بياناته أو إعادة نشره دون إذن كتابي.</div>
+<script src="qalabi-i18n-cat.js?v=7"></script>
 <script>
 (function(){
   var DICT={
@@ -1035,11 +1049,11 @@ window.QalabiBuilder = {
   }
   function apply(lang){
     window.__qlang=lang;
-    document.documentElement.lang=lang; document.documentElement.dir=lang==='en'?'ltr':'rtl';
+    document.documentElement.lang=lang; document.documentElement.dir=window.QBRTL(lang)?'rtl':'ltr';
     nodes().forEach(function(n){
       if(!store.has(n)) store.set(n,n.nodeValue);
       var o=store.get(n), k=norm(o), lead=o.match(/^\s*/)[0], trail=o.match(/\s*$/)[0];
-      n.nodeValue = (lang==='en'&&DICT[k]) ? lead+DICT[k]+trail : o;
+      n.nodeValue = (lang==='ar') ? o : lead+QBpick(window.QB_LANG||lang,k,(window.__qdict&&window.__qdict[k])||k)+trail;
     });
     document.querySelectorAll('[alt],[placeholder],[aria-label],[title]').forEach(function(el){
       attrs.forEach(function(a){
@@ -1047,24 +1061,56 @@ window.QalabiBuilder = {
         var sk=el.__qo||(el.__qo={});
         if(!(a in sk)) sk[a]=el.getAttribute(a);
         var k=norm(sk[a]);
-        el.setAttribute(a,(lang==='en'&&DICT[k])?DICT[k]:sk[a]);
+        el.setAttribute(a, lang==='ar'?sk[a]:QBpick(window.QB_LANG||lang,k,(window.__qdict&&window.__qdict[k])||k));
       });
     });
     document.querySelectorAll('title,meta[name=description],meta[property="og:title"],meta[property="og:description"]').forEach(function(el){
       var isT=el.nodeName==='TITLE';
       var cur=isT?el.textContent:el.getAttribute('content');
       if(!el.__qo) el.__qo=cur; var k=norm(el.__qo);
-      var v=(lang==='en'&&DICT[k])?DICT[k]:el.__qo;
+      var v=(lang==='ar')?el.__qo:QBpick(window.QB_LANG||lang,k,(window.__qdict&&window.__qdict[k])||k);
       if(isT) el.textContent=v; else el.setAttribute('content',v);
     });
-    var b=document.getElementById('lang-sw'); if(b) b.textContent=lang==='en'?'العربية':'English';
+    var b=document.getElementById('lang-sw'); if(b&&b.tagName==='SELECT'){ b.value=window.QB_LANG||lang; }
     if(window.__qrepaint) window.__qrepaint();
     /* dedicated English page: the URL is the language, not a stored preference */
   }
   window.__qapply=apply;
+  function qbTrNode(n){
+    var p=n.parentNode; if(!p||/SCRIPT|STYLE|NOSCRIPT/.test(p.nodeName))return;
+    var t=n.nodeValue, k=norm(t); if(!k)return;
+    var v=QBpick(window.QB_LANG,k,(window.__qdict&&window.__qdict[k])||k);
+    if(v&&v!==k) n.nodeValue=t.replace(k,v);
+  }
+  function qbWatch(){
+    if(!window.MutationObserver||window.__qbWatch) return;
+    if(!window.QB_LANG||window.QB_LANG==='ar'||window.QB_LANG==='en') return;
+    window.__qbWatch=1;
+    new MutationObserver(function(muts){
+      for(var i=0;i<muts.length;i++){
+        var ns=muts[i].addedNodes;
+        for(var j=0;j<ns.length;j++){
+          var el=ns[j];
+          if(el.nodeType===3){ qbTrNode(el); }
+          else if(el.nodeType===1 && el.id!=='lang-sw'){
+            var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null); var nn;
+            while((nn=w.nextNode())) qbTrNode(nn);
+          }
+        }
+      }
+    }).observe(document.body,{childList:true,subtree:true});
+  }
+  qbWatch();
   var sw=document.getElementById('lang-sw');
-  if(sw) sw.addEventListener('click',function(){location.href='./builder.html'});
-  if(window.__qlang==='en') apply('en');
+  if(sw&&sw.tagName==='SELECT'){
+    sw.value=window.QB_LANG;
+    sw.addEventListener('change',function(){
+      var v=sw.value; try{localStorage.setItem('qalabi.lang',v)}catch(e){}
+      if(v==='ar'){location.href='./';return;}
+      var u=new URL(location.href); u.searchParams.set('lang',v); location.href=u.toString();
+    });
+  }
+  if(window.__qlang!=='ar'){ apply(window.__qlang); setTimeout(function(){apply(window.__qlang)},700); setTimeout(function(){apply(window.__qlang)},1800); setTimeout(function(){apply(window.__qlang)},3200); }
 })();
 </script>
 </body>
