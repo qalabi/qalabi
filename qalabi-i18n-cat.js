@@ -480,7 +480,9 @@ window.QB_CAT = {
   "No template matches that word.": "Aucun modèle ne correspond à ce mot.",
   "Your email": "Votre e-mail",
   "Your email or WhatsApp number": "Votre e-mail ou numéro WhatsApp",
-  "Send inquiry": "Envoyer la demande"
+  "Send inquiry": "Envoyer la demande",
+  "This is the live demo itself, not a picture.": "Ceci est la démo en direct elle-même, pas une image.",
+  "Open in a tab": "Ouvrir dans un onglet"
 },
   es: {},
   de: {},
