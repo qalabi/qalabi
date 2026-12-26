@@ -9,7 +9,8 @@
     ar: { btn: 'معاينة سريعة', title: 'معاينة سريعة', mobile: 'موبايل', desktop: 'ديسكتوب', open: 'افتح في تبويب', close: 'إغلاق', note: 'ده الديمو الحي نفسه، مش صورة.' },
     en: { btn: 'Quick preview', title: 'Quick preview', mobile: 'Mobile', desktop: 'Desktop', open: 'Open in a tab', close: 'Close', note: 'This is the live demo itself, not a picture.' },
   };
-  function t(k) { return T[window.__qlang === 'en' ? 'en' : 'ar'][k]; }
+  function ql(){ var l=(window.QB_LANG||window.__qlang||'ar').toLowerCase().slice(0,2); return l==='ar'?'ar':'en'; }
+  function t(k) { return T[ql()][k]; }
 
   var cards = [];
   document.querySelectorAll('article.pkg').forEach(function (card) {
@@ -31,7 +32,7 @@
   /* عدد القوالب اللي عليها ديمو حي: بيتحسب من الصفحة نفسها، مش رقم مكتوب بإيد
      (الرقم الثابت كان بيفضل غلط أول ما يتضاف قالب أو يتشال ديمو). */
   var tc = document.querySelector('.t-count');
-  if (tc) tc.textContent = (window.__qlang === 'en' ? cards.length + ' templates' : cards.length + ' \u0642\u0648\u0627\u0644\u0628');
+  if (tc) tc.textContent = (ql() === 'en' ? cards.length + ' templates' : cards.length + ' \u0642\u0648\u0627\u0644\u0628');
 
 
   /* بحث في الكتالوج: الزائر بيدور على «مطعم» أو «عيادة» بدل ما يمر على ٢٣ كارت.
@@ -59,7 +60,7 @@
     var n = bar.querySelector('.cat-n');
     var selEl = bar.querySelector('.cat-sort');
     function fillSort() {
-      var en = ((window.__qlang || document.documentElement.getAttribute('lang') || 'ar').indexOf('en') === 0);
+      var en = (ql() === 'en');
       q.setAttribute('aria-label', en ? 'Search templates' : '\u0628\u062d\u062b \u0641\u064a \u0627\u0644\u0642\u0648\u0627\u0644\u0628');
       selEl.setAttribute('aria-label', en ? 'Sort templates' : '\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0642\u0648\u0627\u0644\u0628');
       var op = selEl.options;

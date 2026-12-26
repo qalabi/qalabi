@@ -47,7 +47,7 @@
       price: 'Price', close: 'Close'
     }
   };
-  function lang() { return document.documentElement.lang === 'en' ? 'en' : 'ar'; }
+  function lang() { var l=(window.QB_LANG||document.documentElement.lang||'ar').toLowerCase().slice(0,2); return l==='ar' ? 'ar' : 'en'; }
   function t(k) { return L[lang()][k]; }
 
   var cards = [];
