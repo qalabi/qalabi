@@ -1,4 +1,4 @@
-/* قالبي — كتالوج اللغات. المفتاح هو النص العربي (نفس مفاتيح DICT)،
+/* قالبي — كتالوج اللغات. المفتاح هو النص العربي (نفس مفاتيح DICT) أو النص الإنجليزي،
    والقيمة ترجمة اللغة. أي مفتاح ناقص بيرجع للإنجليزي، والإنجليزي بيرجع للعربي. */
 window.QB_CAT = {
   fr: {
@@ -473,7 +473,14 @@ window.QB_CAT = {
   "كروت مؤشرات بنسبة تغيّر": "Cartes d'indicateurs avec variation",
   "رسم أعمدة": "Graphique en barres",
   "مبدّل شهر وربع وسنة": "Sélecteur mois, trimestre et année",
-  "قالب مؤشر: لوحة مؤشرات بكروت ورسم أعمدة": "Modèle Mu'ashir : un tableau de bord avec cartes et graphique en barres"
+  "قالب مؤشر: لوحة مؤشرات بكروت ورسم أعمدة": "Modèle Mu'ashir : un tableau de bord avec cartes et graphique en barres",
+  "Every site works on its own, and they all share one identity.": "Chaque site fonctionne seul, et tous partagent une même identité.",
+  "Prices are in US dollars.": "Les prix sont en dollars américains.",
+  "No template matches. Try a broader word or clear the filters.": "Aucun modèle ne correspond. Essayez un mot plus large ou effacez les filtres.",
+  "No template matches that word.": "Aucun modèle ne correspond à ce mot.",
+  "Your email": "Votre e-mail",
+  "Your email or WhatsApp number": "Votre e-mail ou numéro WhatsApp",
+  "Send inquiry": "Envoyer la demande"
 },
   es: {},
   de: {},
@@ -485,10 +492,3 @@ window.QB_CAT = {
   tr: {},
   ur: {}
 };
-    "Every site works on its own, and they all share one identity.": "Chaque site fonctionne seul, et tous partagent une même identité.",
-    "Prices are in US dollars.": "Les prix sont en dollars américains.",
-    "No template matches. Try a broader word or clear the filters.": "Aucun modèle ne correspond. Essayez un mot plus large ou effacez les filtres.",
-    "No template matches that word.": "Aucun modèle ne correspond à ce mot.",
-    "Your email": "Votre e-mail",
-    "Your email or WhatsApp number": "Votre e-mail ou numéro WhatsApp",
-    "Send inquiry": "Envoyer la demande",
