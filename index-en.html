@@ -1942,7 +1942,8 @@ small,.note,.muted{font-size:13px}
   function norm(t){return t.replace(/\s+/g,' ').trim()}
   function nodes(){
     var out=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
-      var p=n.parentNode&&n.parentNode.nodeName; if(p==='SCRIPT'||p==='STYLE'||p==='OPTION') return NodeFilter.FILTER_REJECT;
+      var p=n.parentNode&&n.parentNode.nodeName; if(p==='SCRIPT'||p==='STYLE') return NodeFilter.FILTER_REJECT;
+      if(p==='OPTION'){ var sel=n.parentNode.parentNode; if(sel&&sel.id==='lang-sw') return NodeFilter.FILTER_REJECT; }
       return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
     while(w.nextNode()) out.push(w.currentNode); return out;
   }
