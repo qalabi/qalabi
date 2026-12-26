@@ -367,7 +367,7 @@ small,.note,.muted{font-size:13px}
       <a href="#delivery">إزاي تقرا الصفحة</a>
       <a href="#faq">أسئلة</a>
     </nav>
-    <button type="button" id="lang-sw" class="lang-sw" aria-label="Language / اللغة">English</button>
+    <select id="lang-sw" class="lang-sw" aria-label="Language / اللغة"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ru">Русский</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option><option value="ur">اردو</option></select>
   </div>
 </header>
 
@@ -2007,7 +2007,7 @@ small,.note,.muted{font-size:13px}
       var v=(lang==='en'&&DICT[k])?DICT[k]:el.__qo;
       if(isT) el.textContent=v; else el.setAttribute('content',v);
     });
-    var b=document.getElementById('lang-sw'); if(b){ b.textContent=lang==='en'?'العربية':'English'; }
+    var b=document.getElementById('lang-sw'); if(b&&b.tagName==='SELECT'){ b.value=lang; }
     var _qf=document.getElementById('qg-footer'); if(_qf){ _qf.setAttribute('dir', lang==='en'?'ltr':'rtl'); _qf.setAttribute('lang', lang); }
     window.__qlang=lang;
     if(window.__qsort) window.__qsort();
@@ -2038,7 +2038,14 @@ small,.note,.muted{font-size:13px}
   }
   window.__qapply=apply;
   var sw=document.getElementById('lang-sw');
-  if(sw) sw.addEventListener('click',function(){apply(window.__qlang==='en'?'ar':'en')});
+  if(sw&&sw.tagName==='SELECT'){
+    sw.value=window.__qlang;
+    sw.addEventListener('change',function(){
+      var v=sw.value; try{localStorage.setItem('qalabi.lang',v)}catch(e){}
+      if(v==='ar'||v==='en'){apply(v);return;}
+      location.href='index-en.html?lang='+v;
+    });
+  }
   if(window.__qlang==='en') apply('en');
 })();
 </script>
