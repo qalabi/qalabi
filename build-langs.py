@@ -86,10 +86,11 @@ def alts_js(page):
     return '{' + ','.join('"%s":"%s"' % (l, url(page, l)) for l in LANGS) + '}'
 
 
-EARLY = """<script>window.QB_ALTS=%(alts)s;window.QB_THIS='%(lang)s';window.QB_PAGE='%(page)s';
+EARLY_BODY = """window.QB_ALTS=%(alts)s;window.QB_THIS='%(lang)s';window.QB_PAGE='%(page)s';
 (function(){var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
 if(q&&window.QB_ALTS[q]&&q!==window.QB_THIS){var u=window.QB_ALTS[q];var s=location.search.replace(/([?&])lang=[^&]*/,'').replace(/^[?&]/,'');location.replace(u+(s?'?'+s:'')+location.hash);return;}
 document.documentElement.lang=window.QB_THIS;document.documentElement.dir=(window.QB_THIS==='ar'||window.QB_THIS==='ur')?'rtl':'ltr';})();"""
+EARLY = '<script>' + EARLY_BODY + '</script>'
 
 
 def fix_tag(tag, lang, page):
@@ -131,10 +132,10 @@ def render(page, lang):
 
     # 1) كشف اللغة: مسار ثابت + تحويل ?lang=
     html = re.sub(r'<script>\s*window\.__qlang=\(function\(\)\{[\s\S]*?\}\)\(\);',
-                  lambda _: (EARLY % {'alts': alts_js(page), 'lang': lang, 'page': page}) + "\nwindow.__qlang='ar';",
+                  lambda _: ('<script>' + EARLY_BODY % {'alts': alts_js(page), 'lang': lang, 'page': page}) + "\nwindow.__qlang='ar';",
                   html, count=1)
     html = re.sub(r'window\.QB_LANG=\(function\(\)\{[\s\S]*?return window\.QB_LANGS\.indexOf\(l\)>=0\?l:\'en\'\}\)\(\);',
-                  lambda _: (EARLY % {'alts': alts_js(page), 'lang': lang, 'page': page}) + "\nwindow.QB_LANG=window.QB_THIS;window.__qlang=(window.QB_LANG==='ar')?'ar':'en';",
+                  lambda _: (EARLY_BODY % {'alts': alts_js(page), 'lang': lang, 'page': page}) + "\nwindow.QB_LANG=window.QB_THIS;window.__qlang=(window.QB_LANG==='ar')?'ar':'en';",
                   html, count=1)
 
     # 2) الترجمة وإصلاح المسارات
