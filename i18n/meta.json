@@ -1,0 +1,202 @@
+{
+ "index": {
+  "ar": {
+   "title": "قالبي — قوالب مواقع وموارد جاهزة",
+   "desc": "قالبي: قوالب مواقع عربية جاهزة، وحزم موارد لأصحاب المشاريع الصغيرة — فواتير، شيتات، وتصميمات. كتالوج بديمو حي لكل قالب وأسعار مكتوبة."
+  },
+  "en": {
+   "title": "Qalabi — Ready-made website templates and resources",
+   "desc": "Qalabi: ready-made Arabic website templates and resource packs for small businesses: invoices, sheets and designs. A catalogue with live demos, published prices, and a live demo for every template."
+  },
+  "fr": {
+   "title": "Qalabi — modèles de sites prêts à l'emploi et ressources",
+   "desc": "Qalabi : des modèles de sites arabes prêts à l'emploi et des packs de ressources pour les petites entreprises : factures, tableurs et designs. Un catalogue avec des démos en direct et des prix publiés."
+  },
+  "es": {
+   "title": "Qalabi — plantillas de sitios listas y recursos",
+   "desc": "Qalabi: plantillas de sitios árabes listas y paquetes de recursos para pequeños negocios: facturas, hojas de cálculo y diseños. Un catálogo con demos en vivo y precios publicados."
+  },
+  "de": {
+   "title": "Qalabi — fertige Website-Vorlagen und Ressourcen",
+   "desc": "Qalabi: fertige arabische Website-Vorlagen und Ressourcenpakete für kleine Unternehmen: Rechnungen, Tabellen und Designs. Ein Katalog mit Live-Demos und veröffentlichten Preisen."
+  },
+  "pt": {
+   "title": "Qalabi — modelos de sites prontos e recursos",
+   "desc": "Qalabi: modelos de sites árabes prontos e pacotes de recursos para pequenos negócios: faturas, folhas de cálculo e designs. Um catálogo com demos ao vivo e preços publicados."
+  },
+  "ru": {
+   "title": "Qalabi — готовые шаблоны сайтов и материалы",
+   "desc": "Qalabi: готовые шаблоны арабских сайтов и наборы материалов для малого бизнеса: счета, таблицы и дизайны. Каталог с живыми демо и опубликованными ценами."
+  },
+  "zh": {
+   "title": "Qalabi — 现成网站模板与资源",
+   "desc": "Qalabi：面向小企业的现成阿拉伯语网站模板与资源包：发票、表格和设计。目录中有实时演示和公开价格。"
+  },
+  "hi": {
+   "title": "Qalabi — तैयार वेबसाइट टेम्पलेट और संसाधन",
+   "desc": "Qalabi: छोटे कारोबार के लिए तैयार अरबी वेबसाइट टेम्पलेट और संसाधन पैक: इनवॉइस, शीट और डिज़ाइन। लाइव डेमो और छपी कीमतों वाला कैटलॉग।"
+  },
+  "id": {
+   "title": "Qalabi — templat situs siap pakai dan sumber daya",
+   "desc": "Qalabi: templat situs berbahasa Arab siap pakai dan paket sumber daya untuk usaha kecil: faktur, spreadsheet dan desain. Katalog dengan demo langsung dan harga yang tertera."
+  },
+  "tr": {
+   "title": "Qalabi — hazır site şablonları ve kaynaklar",
+   "desc": "Qalabi: küçük işletmeler için hazır Arapça site şablonları ve kaynak paketleri: faturalar, tablolar ve tasarımlar. Canlı demolarla ve açık fiyatlarla bir katalog."
+  },
+  "ur": {
+   "title": "Qalabi — تیار ویب سائٹ ٹیمپلیٹس اور وسائل",
+   "desc": "Qalabi: چھوٹے کاروبار کے لیے تیار عربی ویب سائٹ ٹیمپلیٹس اور وسائل کے پیک: انوائس، شیٹس اور ڈیزائن۔ لائیو ڈیمو اور ظاہر قیمتوں والا کیٹلاگ۔"
+  }
+ },
+ "about": {
+  "ar": {
+   "title": "عن قالبي — مين بنحن وإزاي بنشتغل",
+   "desc": "قالبي: قوالب مواقع عربية جاهزة وحزم موارد. إزاي بنبني القالب، إزاي بتجرّبه قبل ما تقرر، وإزاي بيتم الشراء."
+  },
+  "en": {
+   "title": "About Qalabi — who we are and how we work",
+   "desc": "Qalabi: ready-made Arabic website templates and resource packs. How a template is built, how you try it before deciding, and how buying works."
+  },
+  "fr": {
+   "title": "À propos de Qalabi — qui nous sommes et comment nous travaillons",
+   "desc": "Qalabi : des modèles de sites arabes prêts et des packs de ressources. Comment un modèle est construit, comment l'essayer avant de décider, et comment l'achat fonctionne."
+  },
+  "es": {
+   "title": "Sobre Qalabi — quiénes somos y cómo trabajamos",
+   "desc": "Qalabi: plantillas de sitios árabes listas y paquetes de recursos. Cómo se construye una plantilla, cómo probarla antes de decidir y cómo funciona la compra."
+  },
+  "de": {
+   "title": "Über Qalabi — wer wir sind und wie wir arbeiten",
+   "desc": "Qalabi: fertige arabische Website-Vorlagen und Ressourcenpakete. Wie eine Vorlage gebaut wird, wie man sie vor der Entscheidung testet und wie der Kauf abläuft."
+  },
+  "pt": {
+   "title": "Sobre a Qalabi — quem somos e como trabalhamos",
+   "desc": "Qalabi: modelos de sites árabes prontos e pacotes de recursos. Como um modelo é construído, como o experimentar antes de decidir e como funciona a compra."
+  },
+  "ru": {
+   "title": "О Qalabi — кто мы и как мы работаем",
+   "desc": "Qalabi: готовые шаблоны арабских сайтов и наборы материалов. Как строится шаблон, как его попробовать до решения и как проходит покупка."
+  },
+  "zh": {
+   "title": "关于 Qalabi — 我们是谁、如何工作",
+   "desc": "Qalabi：现成的阿拉伯语网站模板与资源包。模板如何制作、购买前如何试用，以及购买流程。"
+  },
+  "hi": {
+   "title": "Qalabi के बारे में — हम कौन हैं और कैसे काम करते हैं",
+   "desc": "Qalabi: तैयार अरबी वेबसाइट टेम्पलेट और संसाधन पैक। टेम्पलेट कैसे बनता है, फ़ैसले से पहले कैसे आज़माएँ, और ख़रीद कैसे होती है।"
+  },
+  "id": {
+   "title": "Tentang Qalabi — siapa kami dan cara kami bekerja",
+   "desc": "Qalabi: templat situs berbahasa Arab siap pakai dan paket sumber daya. Bagaimana templat dibuat, cara mencobanya sebelum memutuskan, dan cara pembeliannya."
+  },
+  "tr": {
+   "title": "Qalabi hakkında — kim olduğumuz ve nasıl çalıştığımız",
+   "desc": "Qalabi: hazır Arapça site şablonları ve kaynak paketleri. Şablon nasıl yapılır, karar vermeden nasıl denenir ve satın alma nasıl işler."
+  },
+  "ur": {
+   "title": "Qalabi کے بارے میں — ہم کون ہیں اور کیسے کام کرتے ہیں",
+   "desc": "Qalabi: تیار عربی ویب سائٹ ٹیمپلیٹس اور وسائل کے پیک۔ ٹیمپلیٹ کیسے بنتا ہے، فیصلے سے پہلے کیسے آزمائیں، اور خریداری کیسے ہوتی ہے۔"
+  }
+ },
+ "build": {
+  "ar": {
+   "title": "مواقع اتبنت — قالبي",
+   "desc": "مواقع عربية اتبنت واتنشرت فعلاً: صفحة واحدة، متجر، أو موقع كامل. ديمو حي لكل نموذج، والباقات مكتوبة كمثال."
+  },
+  "en": {
+   "title": "Sites we built — Qalabi",
+   "desc": "Arabic sites that are built and actually published: one page, a store, or a full site. A live demo for every model, and the packages written as examples."
+  },
+  "fr": {
+   "title": "Sites que nous avons réalisés — Qalabi",
+   "desc": "Des sites arabes construits et réellement publiés : une page, une boutique ou un site complet. Une démo en direct pour chaque modèle, et les formules données à titre d'exemple."
+  },
+  "es": {
+   "title": "Sitios que hemos hecho — Qalabi",
+   "desc": "Sitios árabes construidos y publicados de verdad: una página, una tienda o un sitio completo. Una demo en vivo para cada modelo y los paquetes como ejemplo."
+  },
+  "de": {
+   "title": "Sites, die wir gebaut haben — Qalabi",
+   "desc": "Arabische Sites, die gebaut und wirklich veröffentlicht sind: eine Seite, ein Shop oder eine ganze Website. Für jedes Modell eine Live-Demo, die Pakete als Beispiele."
+  },
+  "pt": {
+   "title": "Sites que fizemos — Qalabi",
+   "desc": "Sites árabes construídos e realmente publicados: uma página, uma loja ou um site completo. Uma demo ao vivo para cada modelo, e os pacotes como exemplo."
+  },
+  "ru": {
+   "title": "Сайты, которые мы сделали — Qalabi",
+   "desc": "Арабские сайты, которые сделаны и действительно опубликованы: одна страница, магазин или целый сайт. Живое демо для каждого макета, пакеты даны как пример."
+  },
+  "zh": {
+   "title": "我们做过的网站 — Qalabi",
+   "desc": "真正做出来并已上线的阿拉伯语网站：单页、店铺或完整站点。每个模板都有实时演示，套餐仅作示例。"
+  },
+  "hi": {
+   "title": "हमारी बनाई साइटें — Qalabi",
+   "desc": "असल में बनी और छपी अरबी साइटें: एक पेज, एक स्टोर या पूरी साइट। हर मॉडल के लिए लाइव डेमो, और पैकेज सिर्फ़ उदाहरण के तौर पर।"
+  },
+  "id": {
+   "title": "Situs yang kami buat — Qalabi",
+   "desc": "Situs berbahasa Arab yang benar-benar dibuat dan terbit: satu halaman, toko, atau situs lengkap. Demo langsung untuk setiap model, dan paketnya sebagai contoh."
+  },
+  "tr": {
+   "title": "Yaptığımız siteler — Qalabi",
+   "desc": "Gerçekten yapılmış ve yayınlanmış Arapça siteler: tek sayfa, mağaza ya da tam site. Her model için canlı demo, paketler ise örnek olarak."
+  },
+  "ur": {
+   "title": "ہماری بنائی سائٹیں — Qalabi",
+   "desc": "واقعی طور پر بنی اور شائع شدہ عربی سائٹیں: ایک صفحہ، اسٹور یا پورا سائٹ۔ ہر ماڈل کے لیے لائیو ڈیمو، اور پیکجز صرف مثال کے طور پر۔"
+  }
+ },
+ "builder": {
+  "ar": {
+   "title": "مولّد صفحات المتاجر — قالبي",
+   "desc": "مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف."
+  },
+  "en": {
+   "title": "Store page generator — Qalabi",
+   "desc": "Qalabi's store page generator: upload a product photo, pick a template, write the price and sections, and download a ready store page as a file."
+  },
+  "fr": {
+   "title": "Générateur de pages boutique — Qalabi",
+   "desc": "Le générateur de pages boutique de Qalabi : téléversez une photo de produit, choisissez un modèle, écrivez le prix et les sections, et téléchargez une page boutique prête sous forme de fichier."
+  },
+  "es": {
+   "title": "Generador de páginas de tienda — Qalabi",
+   "desc": "El generador de páginas de tienda de Qalabi: sube una foto del producto, elige una plantilla, escribe el precio y las secciones, y descarga una página de tienda lista como archivo."
+  },
+  "de": {
+   "title": "Shopseiten-Generator — Qalabi",
+   "desc": "Qalabis Shopseiten-Generator: Produktfoto hochladen, Vorlage wählen, Preis und Abschnitte eintragen und eine fertige Shopseite als Datei herunterladen."
+  },
+  "pt": {
+   "title": "Gerador de páginas de loja — Qalabi",
+   "desc": "O gerador de páginas de loja da Qalabi: carregue uma foto do produto, escolha um modelo, escreva o preço e as secções e descarregue uma página de loja pronta como ficheiro."
+  },
+  "ru": {
+   "title": "Генератор страниц магазина — Qalabi",
+   "desc": "Генератор страниц магазина от Qalabi: загрузите фото товара, выберите шаблон, впишите цену и разделы и скачайте готовую страницу магазина файлом."
+  },
+  "zh": {
+   "title": "店铺页面生成器 — Qalabi",
+   "desc": "Qalabi 的店铺页面生成器：上传商品照片、选择模板、填写价格与分区，然后以文件形式下载做好的店铺页面。"
+  },
+  "hi": {
+   "title": "स्टोर पेज जनरेटर — Qalabi",
+   "desc": "Qalabi का स्टोर पेज जनरेटर: उत्पाद की तस्वीर अपलोड करें, टेम्पलेट चुनें, कीमत और सेक्शन लिखें, और तैयार स्टोर पेज फ़ाइल के रूप में डाउनलोड करें।"
+  },
+  "id": {
+   "title": "Pembuat halaman toko — Qalabi",
+   "desc": "Pembuat halaman toko dari Qalabi: unggah foto produk, pilih templat, tulis harga dan bagian-bagiannya, lalu unduh halaman toko siap pakai sebagai berkas."
+  },
+  "tr": {
+   "title": "Mağaza sayfası oluşturucu — Qalabi",
+   "desc": "Qalabi'nin mağaza sayfası oluşturucusu: ürün fotoğrafını yükleyin, şablon seçin, fiyatı ve bölümleri yazın, hazır mağaza sayfasını dosya olarak indirin."
+  },
+  "ur": {
+   "title": "اسٹور صفحہ بنانے والا — Qalabi",
+   "desc": "Qalabi کا اسٹور صفحہ بنانے والا: مصنوع کی تصویر اپلوڈ کریں، ٹیمپلیٹ چنیں، قیمت اور حصے لکھیں، اور تیار اسٹور صفحہ فائل کے طور پر ڈاؤن لوڈ کریں۔"
+  }
+ }
+}

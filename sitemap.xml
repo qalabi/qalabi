@@ -1,55 +1,723 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://qalabi.github.io/qalabi/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/about.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/build.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/builder.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/index-en.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/about-en.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/build-en.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/builder-en.html</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/travel-agency/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/umrah-hajj/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/video-studio/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/video-pricing/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/content-factory/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/influencer-kit/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/clinic/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/law-office/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/restaurant/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/salon/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/school/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/travel-guide/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/interior-fitout/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/fitness-studio/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/real-estate/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/saqil/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/durra/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/minhaj/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/photo-studio/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/padel-club/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/print-shop/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/paint-contractor/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/vet-clinic/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/shipping-company/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/quote-builder/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/pricing-matrix/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/longform-article/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/job-board/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/event-planner/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/help-center/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/menu-board/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/branch-locator/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/onboarding-checklist/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/org-chart/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/timeline-page/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/size-guide/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/project-gantt/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/recipe-scaler/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/price-list-table/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/budget-planner/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/delivery-zones/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/kpi-dashboard/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/garden-design/</loc></url>
-  <url><loc>https://qalabi.github.io/qalabi/t/mattress-store/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://qalabi.github.io/qalabi/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/index-en.html</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/fr/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/es/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/de/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/pt/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ru/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/zh/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/hi/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/id/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/tr/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ur/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/about-en.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/fr/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/es/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/de/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/pt/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ru/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/zh/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/hi/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/id/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/tr/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ur/about.html</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/about-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/about.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/build-en.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/fr/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/es/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/de/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/pt/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ru/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/zh/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/hi/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/id/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/tr/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ur/build.html</loc><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/builder-en.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/fr/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/es/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/de/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/pt/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ru/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/zh/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/hi/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/id/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/tr/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
+  <url><loc>https://qalabi.github.io/qalabi/ur/builder.html</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html"/>
+  </url>
 </urlset>

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8"><link rel="canonical" href="https://qalabi.github.io/qalabi/es/build.html"><link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/build.html"><link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/build-en.html"><link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/build.html"><link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/build.html"><link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/build.html"><link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/build.html"><link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/build.html"><link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/build.html"><link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/build.html"><link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/build.html"><link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/build.html"><link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/build.html"><link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/build.html">
+<script>
+window.QB_LANGS=['ar','en','fr','es','de','pt','ru','zh','hi','id','tr','ur'];
+window.QBRTL=function(l){return l==='ar'||l==='ur'};
+<script>window.QB_ALTS={"ar":"https://qalabi.github.io/qalabi/build.html","en":"https://qalabi.github.io/qalabi/build-en.html","fr":"https://qalabi.github.io/qalabi/fr/build.html","es":"https://qalabi.github.io/qalabi/es/build.html","de":"https://qalabi.github.io/qalabi/de/build.html","pt":"https://qalabi.github.io/qalabi/pt/build.html","ru":"https://qalabi.github.io/qalabi/ru/build.html","zh":"https://qalabi.github.io/qalabi/zh/build.html","hi":"https://qalabi.github.io/qalabi/hi/build.html","id":"https://qalabi.github.io/qalabi/id/build.html","tr":"https://qalabi.github.io/qalabi/tr/build.html","ur":"https://qalabi.github.io/qalabi/ur/build.html"};window.QB_THIS='es';window.QB_PAGE='build';
+(function(){var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&window.QB_ALTS[q]&&q!==window.QB_THIS){var u=window.QB_ALTS[q];var s=location.search.replace(/([?&])lang=[^&]*/,'').replace(/^[?&]/,'');location.replace(u+(s?'?'+s:'')+location.hash);return;}
+document.documentElement.lang=window.QB_THIS;document.documentElement.dir=(window.QB_THIS==='ar'||window.QB_THIS==='ur')?'rtl':'ltr';})();
+window.QB_LANG=window.QB_THIS;window.__qlang=(window.QB_LANG==='ar')?'ar':'en';
+window.__qlang=(window.QB_LANG==='ar')?'ar':'en';
+document.documentElement.lang=window.__qlang;document.documentElement.dir=window.QBRTL(window.__qlang)?'rtl':'ltr';
+window.__qdict={};
+window.QB_CAT=window.QB_CAT||{};
+function QBpick(l,k,ek){
+  if(l==='ar') return k;
+  var c=(l==='en')?null:(window.QB_CAT[l]||null);
+  var en=(window.__qdict&&window.__qdict[k])||k;
+  return (c&&((ek&&c[ek])||c[k]))||en;
+}
+function Q(a){return QBpick(window.QB_LANG||window.__qlang,a)}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sitios que hemos hecho — Qalabi</title>
+<meta name="description" content="Sitios árabes construidos y publicados de verdad: una página, una tienda o un sitio completo. Una demo en vivo para cada modelo y los paquetes como ejemplo.">
+<meta name="theme-color" content="#B4522F">
+<style>
+  @font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(brand/fonts/plex-ar-400.woff2) format("woff2")}
+  @font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:700;font-display:swap;src:url(brand/fonts/plex-ar-700.woff2) format("woff2")}
+  :root{--ink:#12141a;--ink-2:#4d525c;--ink-3:#868c96;--canvas:#f6f6f3;--card:#fff;--line:#e3e3de;--accent:#3f4ec0;--soft:#edeefa;--ok:#0f8a5f;--ok-soft:#e8f6f0;--warm:#ff5a3c;--r:12px}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--canvas);color:var(--ink);font-family:'IBM Plex Sans Arabic',"Segoe UI",Tahoma,system-ui,sans-serif;font-size:16.5px;line-height:1.75}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);background:rgba(246,246,243,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+  header .bar{display:flex;align-items:center;gap:16px;height:64px}
+  .logo{font-weight:700;font-size:20px}
+  .logo b{color:var(--accent)}
+  nav{margin-inline-start:auto;display:flex;gap:16px;font-size:15px;color:var(--ink-2)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+  .hero{padding:64px 0 40px}
+  .kicker{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.5px}
+  h1{font-size:clamp(28px,4.6vw,46px);line-height:1.3;margin:10px 0 14px}
+  .lead{color:var(--ink-2);max-width:640px;font-size:17.5px}
+  section{padding:44px 0}
+  h2{font-size:26px;margin:0 0 18px}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .price{font-size:30px;font-weight:700;color:var(--accent);margin:8px 0}
+  .price small{font-size:14px;color:var(--ink-3);font-weight:400}
+  ul{margin:8px 0 0;padding-inline-start:18px;color:var(--ink-2);font-size:15px}
+  .site{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:block}
+  .site:hover{border-color:var(--accent)}
+  .site b{display:block;font-size:15.5px}
+  .site span{color:var(--ink-3);font-size:13.5px}
+  .formbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .field{display:grid;gap:6px;margin-bottom:12px}
+  label{font-size:14px;color:var(--ink-2)}
+  input,select,textarea{font-family:inherit;font-size:16px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:2px solid rgba(63,78,192,.3);border-color:var(--accent)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pay{display:none;background:var(--ok-soft);border:1px solid #bfe6d6;border-radius:14px;padding:20px;margin-top:16px}
+  .pay.on{display:block}
+  .note{font-size:14px;color:var(--ink-3)}
+  .foot{border-top:1px solid var(--line);padding:30px 0;color:var(--ink-3);font-size:14px}
+  .lang-sw{font:inherit;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink-2)}
+  .lang-sw:hover{border-color:var(--accent);color:var(--accent)}
+  @media(max-width:760px){nav{display:none}.two{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="/qalabi/restyle.css?v=20">
+<meta property="og:title" content="Sitios que hemos hecho — Qalabi"><meta property="og:description" content="Sitios árabes construidos y publicados de verdad: una página, una tienda o un sitio completo. Una demo en vivo para cada modelo y los paquetes como ejemplo."><meta property="og:url" content="https://qalabi.github.io/qalabi/build.html"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="قالبي"><link rel="stylesheet" href="/qalabi/brand/identity.css?v=22">
+<link rel="icon" href="/qalabi/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/qalabi/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/qalabi/brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="/qalabi/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/qalabi/brand/apple-touch-icon.png">
+<style id="typeScale">/* مقياس تايبوغرافي واحد: ٦ أحجام عناوين + ٣ للنص */
+html{font-size:16px}
+body{font-size:15px;line-height:1.7}
+h1,h2,h3,h4,h5,h6{margin-block-start:0;line-height:1.25}
+h1{font-size:clamp(28px,2.4vw + 20px,52px) !important}
+h2{font-size:clamp(24px,1.9vw + 18px,40px) !important}
+h3{font-size:clamp(20px,1.3vw + 16px,30px) !important}
+h4{font-size:clamp(18px,0.9vw + 15px,24px) !important}
+h5{font-size:clamp(16px,0.5vw + 15px,20px) !important}
+h6{font-size:clamp(14.5px,0.3vw + 14px,17px) !important}
+.lead,.intro,.lede{font-size:clamp(15px,0.4vw + 14px,17px)}
+small,.note,.muted{font-size:13px}
+
+/* مساحة لمس ٤٤×٤٤ من غير تكبير الشكل */
+button{position:relative}
+button::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
+input,select{min-height:44px}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="https://qalabi.github.io/qalabi/es/">Qalabi<b>.</b></a>
+  <nav>
+    <a href="https://qalabi.github.io/qalabi/es/">Plantillas</a>
+    <a href="#portfolio">Sitios ya hechos</a>
+    <a href="#packages">Packs como ejemplo</a>
+    <a href="#pack">Pack de plantillas</a>
+    <a href="https://qalabi.github.io/qalabi/es/about.html">Sobre Qalabi</a>
+    <select id="lang-sw" class="lang-sw" aria-label="Idioma"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ru">Русский</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option><option value="ur">اردو</option></select>
+  </nav>
+  <a class="btn" href="https://qalabi.github.io/qalabi/es/">Abrir el catálogo</a>
+</div></header>
+
+<div class="wrap hero">
+  <div class="kicker">Nuestro trabajo</div>
+  <h1>Sitios de verdad construidos y publicados</h1>
+  <p class="lead">Todos los sitios de abajo están publicados y funcionan: puedes abrir cualquiera y verlo.</p>
+  <p><a class="btn" href="#portfolio">Ver los sitios</a> <a class="btn ghost" href="#packages">Packs como ejemplo</a></p>
+</div>
+
+<section id="portfolio">
+  <div class="wrap">
+    <h2>Sitios de verdad en línea</h2>
+    <div class="grid g4">
+      <a class="site" href="https://qalabi.github.io/jobs-site/" target="_blank" rel="noopener"><b>Sitio de empleo</b><span>Anuncios reunidos de fuentes abiertas, con búsqueda y filtros</span></a>
+      <a class="site" href="https://qalabi.github.io/clinic-directory-arab/" target="_blank" rel="noopener"><b>Directorio de clínicas árabe</b><span>Un directorio en países árabes, árabe e inglés, con mapa</span></a>
+      <a class="site" href="https://qalabi.github.io/invoice-check/" target="_blank" rel="noopener"><b>Revisión de facturas</b><span>Una herramienta de revisión de facturas electrónicas para despachos contables</span></a>
+      <a class="site" href="https://qalabi.github.io/capontra-site/" target="_blank" rel="noopener"><b>Capontra</b><span>Un sitio de presentación de un proyecto que conecta inversores y fundadores</span></a>
+      <a class="site" href="https://qalabi.github.io/books-forum/" target="_blank" rel="noopener"><b>Foro del libro</b><span>Publicaciones y un foro para cada libro</span></a>
+      <a class="site" href="https://qalabi.github.io/channel-frequencies/" target="_blank" rel="noopener"><b>Frecuencias de canales</b><span>Una base de frecuencias actualizada desde una fuente pública</span></a>
+      <a class="site" href="https://qalabi.github.io/qalabi/t/umrah-hajj/" target="_blank" rel="noopener"><b>Plantilla Miqat</b><span>Una demo en vivo de programas de Umrah y Hach</span></a>
+      <a class="site" href="https://qalabi.github.io/qalabi/t/travel-agency/" target="_blank" rel="noopener"><b>Plantilla Rihla</b><span>Una demo en vivo de una agencia de viajes y turismo</span></a>
+      <a class="site" href="https://qalabi.github.io/qalabi/t/travel-guide/" target="_blank" rel="noopener"><b>Plantilla Ufuq</b><span>Una demo en vivo de una revista de viajes</span></a>
+    </div>
+    <p class="note" style="margin-top:14px">Todos los enlaces de aquí son sitios publicados de verdad: sin imágenes de maqueta y sin cifras de clientes inventadas.</p>
+  </div>
+</section>
+
+<section id="packages" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Packs</h2><p class="note">Estos packs son ejemplos orientativos; el precio se fija según lo que se pida.</p>
+    <div class="grid g3">
+      <div class="card">
+        <h3>Página única</h3>
+        <ul>
+          <li>Una página de aterrizaje en árabe (o en inglés) con un diseño de nuestras plantillas</li>
+          <li>Un formulario de contacto que llega a tu correo</li>
+          <li>Publicación en un enlace que funciona</li>
+          <li>Una revisión después de la revisión del cliente</li>
+        </ul>
+        
+      </div>
+      <div class="card" style="border-color:var(--accent)">
+        <h3>Tienda pequeña</h3>
+        <ul>
+          <li>Hasta 10 productos con tus fotos y tus precios</li>
+          <li>Carrito y página de finalizar pedido</li>
+          <li>Un recorrido de pedido que recoge los datos del cliente, con el método de pago que decidas tú</li>
+          <li>Páginas de envío y devoluciones</li>
+          <li>Dos revisiones después de la revisión</li>
+        </ul>
+        
+      </div>
+      <div class="card">
+        <h3>Sitio completo</h3>
+        <ul>
+          <li>Varias páginas más un blog o una sección de empleo</li>
+          <li>Búsqueda y filtros, y una versión en inglés si la necesitas</li>
+          <li>Conectar tu propio dominio (si tienes uno)</li>
+          <li>Una guía de uso en árabe</li>
+          <li>Dos revisiones después de la revisión</li>
+        </ul>
+        
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">Sin suscripción mensual y sin cargos ocultos. El hosting en GitHub Pages es gratis.</p>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="card">
+      <h2 style="margin-top:0">¿Quieres un sitio como estos?</h2>
+      <p class="note" style="font-size:15.5px">Los sitios de arriba están construidos y publicados de verdad. Si quieres el tuyo, envía tu consulta con el formulario. <a href="index.html#request" style="color:var(--accent);font-weight:700">Abrir el catálogo</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pack" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Las seis plantillas con las que se construyeron</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3>El pack de las seis plantillas</h3>
+        <ul>
+          <li>6 plantillas: Umrah y Hach, viajes y turismo, estudio de vídeo, calculadora de precios de vídeo, y dos más</li>
+          <li>Archivos HTML/CSS listos para que los publiques tú</li>
+          <li>El generador de tiendas (builder.html)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Una plantilla</h3>
+        <ul>
+          <li>Elige cualquiera de las seis plantillas</li>
+          <li>Archivos HTML/CSS más una guía de edición breve</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="foot"><div class="wrap">
+  Qalabi — plantillas y recursos listos para usar. · Del grupo Masar <a href="https://qalabi.github.io/qalabi/es/">Volver al catálogo</a>
+  <div class="note" style="margin-top:8px">Sin promesas de ventas ni de beneficios: los sitios de arriba funcionan, y los resultados dependen de ti.</div>
+</div></div>
+<div class="legal-notice" dir="auto" style="max-width:1100px;margin:26px auto 18px;padding:0 16px;font:400 12px/1.7 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:#8a8f99;text-align:center;line-height:1.7">© 2026 Qalabi — Todos los derechos reservados. Se prohíbe copiar este sitio, su diseño o sus datos sin permiso escrito.</div>
+<script src="/qalabi/qalabi-i18n-cat.js?v=19"></script>
+<script>
+(function(){
+  var DICT={"مواقع اتبنت — قالبي": "Sites we built — Qalabi", "مواقع عربية اتبنت واتنشرت فعلاً: صفحة واحدة، متجر، أو موقع كامل. ديمو حي لكل نموذج، والباقات مكتوبة كمثال.": "Arabic sites that are built and actually published: one page, a store, or a full site. A live demo for every model, and the packages written as examples.", "قالبي": "Qalabi", "القوالب": "Templates", "مواقع اتبنت": "Sites we built", "الباقات كأمثلة": "Packages as examples", "حزمة القوالب": "Template bundle", "شوف الكتالوج": "Open the catalogue", "أعمالنا": "Our work", "مواقع اتبنت واتنشرت فعلاً": "Sites built and actually published", "كل المواقع اللي تحت منشورة وشغالة، تقدر تفتح أي واحد وتشوفه بنفسك. الباقات اللي تحت مكتوبة كمثال، والسعر بيتحدد حسب المطلوب. أي سؤال أو طلب بييجي من فورم الكتالوج.": "Every site below is published and working, so you can open any of them and see it yourself. The packages below are written as examples, and the price is set by what you need. Any question or request comes through the catalogue form.", "شوف المواقع": "See the sites", "مواقع منشورة فعلاً": "Sites that are actually live", "موقع وظائف": "Jobs site", "تجميع إعلانات من مصادر مفتوحة، واجهة بحث وفلترة": "Listings gathered from open sources, with search and filtering", "دليل عيادات عربي": "Arabic clinic directory", "دليل بالدول العربية، عربي/إنجليزي، خريطة": "A directory across Arab countries, Arabic and English, with a map", "فحص فواتير": "Invoice checking", "أداة مراجعة فواتير إلكترونية لمكاتب المحاسبة": "An e-invoice review tool for accounting offices", "كابونترا": "Capontra", "موقع تعريفي لمشروع يربط مستثمرين ومؤسسين": "A project site that connects investors and founders", "منتدى كتب": "Books forum", "منشورات ومنتدى لكل كتاب": "Posts and a forum for every book", "ترددات القنوات": "Channel frequencies", "قاعدة ترددات محدّثة من مصدر عام": "A frequency database updated from a public source", "قالب ميقات": "Miqat template", "ديمو حي لبرامج عمرة وحج": "A live demo of Umrah and Hajj programs", "قالب رحلة": "Rihla template", "ديمو حي لمكتب سفر وسياحة": "A live demo of a travel and tourism agency", "قالب أُفق": "Ufuq template", "ديمو حي لمجلة سفر": "A live demo of a travel magazine", "كل الروابط دي مواقع حقيقية منشورة، مفيش صور موكاب ولا أرقام عملاء.": "Every link here is a real published site: no mockup images and no customer numbers.", "الباقات": "Packages", "الباقات دي أمثلة للتوضيح، والسعر بيتحدد حسب المطلوب.": "These packages are examples for guidance; the price is set by what you need.", "صفحة واحدة": "One page", "صفحة هبوط عربية (أو إنجليزي) بتصميم من قوالبنا": "An Arabic (or English) landing page in one of our template designs", "نموذج تواصل يوصلك على بريدك": "A contact form that reaches your inbox", "نشر على رابط يشتغل": "Published on a working link", "تعديل واحد بعد المراجعة": "One revision after the review", "متجر صغير": "Small store", "حتى ١٠ منتجات بصورك وأسعارك": "Up to 10 products with your photos and prices", "سلة وصفحة إتمام طلب": "A cart and a checkout page", "مسار طلب يستقبل بيانات العميل، وطريقة الدفع تحددها أنت": "An order path that collects the customer's details, with the payment method you choose", "صفحات الشحن والاسترجاع": "Shipping and returns pages", "تعديلين بعد المراجعة": "Two revisions after the review", "موقع كامل": "Full site", "عدة صفحات + مدونة أو قسم وظائف": "Several pages plus a blog or a jobs section", "بحث وفلترة، ونسخة إنجليزي إن احتجت": "Search and filtering, and an English version if you need one", "ربط نطاقك الخاص (لو عندك نطاق)": "Connecting your own domain (if you have one)", "دليل استخدام بالعربي": "A written guide in Arabic", "مفيش اشتراك شهري ومفيش رسوم خفية. الاستضافة على GitHub Pages مجانية؛ لو عندك نطاق خاص بتتحمل سعره من مزوّد النطاقات.": "No monthly subscription and no hidden fees. GitHub Pages hosting is free; if you have your own domain you pay its provider for it.", "مفيش اشتراك شهري ومفيش رسوم مخفية. الاستضافة على GitHub Pages مجانية؛ لو عندك نطاق خاص بتتحمل سعره من مزوّد النطاقات.": "No monthly subscription and no hidden fees. GitHub Pages hosting is free; if you have your own domain you pay its provider for it.", "تحب موقع زي دول؟": "Want a site like these?", "اللي فوق مواقع اتبنت واتنشرت فعلاً. لو حابب موقعك، ابعت استفسارك من الكتالوج واكتب نوع الموقع اللي محتاجه، وبنرد عليك بالتفاصيل. مفيش دفع على الصفحات دي:": "The sites above are built and published. If you want your own, send your question from the catalogue and say what kind of site you need, and we reply with the details. There is no payment on these pages:", "القوالب الستة اللي اتبنت بيها": "The six templates they were built with", "حزمة القوالب الستة": "The six-template bundle", "٦ قوالب: عمرة وحج، سفر وسياحة، استوديو فيديو، حاسبة أسعار فيديو، مصنع محتوى، ملف إعلامي": "6 templates: Umrah and Hajj, travel and tourism, video studio, video pricing calculator, content factory, media kit", "ملفات HTML/CSS جاهزة تنشرها بنفسك": "HTML/CSS files ready for you to publish", "مولّد المتاجر (builder.html)": "The store generator (builder.html)", "قالب واحد": "One template", "اختار أي قالب من الستة": "Pick any of the six templates", "ملفات HTML/CSS + دليل تعديل مختصر": "HTML/CSS files plus a short edit guide", "قالبي — قوالب وموارد جاهزة. ·": "Qalabi — ready-made templates and resources. ·", "من مجموعة مسار": "From the Masar group", "رجوع للكتالوج": "Back to the catalogue", "مفيش وعود بنتائج مبيعات أو أرباح — المواقع اللي فوق شغالة، والنتائج بتعتمد على السوق والتسويق.": "No promises of sales or profit: the sites above work, and results depend on the market and on marketing.", "© 2026 قالبي · Qalabi — جميع الحقوق محفوظة. يُمنع نسخ الموقع أو تصميمه أو بياناته أو إعادة نشره دون إذن كتابي.": "© 2026 Qalabi — All rights reserved. Copying this site, its design, its data or republishing it without written permission is not allowed.", "Language / اللغة": "Language", "افتح الكتالوج": "Open the catalogue", "قالبي — قوالب وموارد جاهزة. · من مجموعة مسار": "Qalabi — ready-made templates and resources. · From the Masar group", "عن قالبي": "About Qalabi"};
+
+  window.__qdict=DICT;
+  var store=new Map(), attrs=['alt','placeholder','aria-label','title'];
+  function norm(t){return t.replace(/\s+/g,' ').trim()}
+  function nodes(){
+    var out=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      var p=n.parentNode&&n.parentNode.nodeName; if(p==='SCRIPT'||p==='STYLE') return NodeFilter.FILTER_REJECT;
+      if(p==='OPTION'){ var sel=n.parentNode.parentNode; if(sel&&sel.id==='lang-sw') return NodeFilter.FILTER_REJECT; }
+      return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    while(w.nextNode()) out.push(w.currentNode); return out;
+  }
+  function apply(lang){
+    window.__qlang=lang;
+    document.documentElement.lang=(window.QB_LANG||lang); document.documentElement.dir=window.QBRTL(window.QB_LANG||lang)?'rtl':'ltr';
+    nodes().forEach(function(n){
+      if(!store.has(n)) store.set(n,n.nodeValue);
+      var o=store.get(n), k=norm(o), lead=o.match(/^\s*/)[0], trail=o.match(/\s*$/)[0];
+      n.nodeValue = (lang==='ar') ? o : lead+QBpick(window.QB_LANG||lang,k,(window.__qdict&&window.__qdict[k])||k)+trail;
+    });
+    document.querySelectorAll('[alt],[placeholder],[aria-label],[title]').forEach(function(el){
+      attrs.forEach(function(a){
+        if(!el.hasAttribute(a)) return;
+        var sk=el.__qo||(el.__qo={});
+        if(!(a in sk)) sk[a]=el.getAttribute(a);
+        var k=norm(sk[a]);
+        el.setAttribute(a, lang==='ar'?sk[a]:QBpick(window.QB_LANG||lang,k,(window.__qdict&&window.__qdict[k])||k));
+      });
+    });
+    document.querySelectorAll('title,meta[name=description],meta[property="og:title"],meta[property="og:description"]').forEach(function(el){
+      var isT=el.nodeName==='TITLE';
+      var cur=isT?el.textContent:el.getAttribute('content');
+      if(!el.__qo) el.__qo=cur; var k=norm(el.__qo);
+      var v=(lang==='ar')?el.__qo:QBpick(window.QB_LANG||lang,k,(window.__qdict&&window.__qdict[k])||k);
+      if(isT) el.textContent=v; else el.setAttribute('content',v);
+    });
+    var b=document.getElementById('lang-sw'); if(b&&b.tagName==='SELECT'){ b.value=window.QB_LANG||lang; }
+    /* dedicated English page: the URL is the language, not a stored preference */
+  }
+  window.__qapply=apply;
+  function qbTrNode(n){
+    var p=n.parentNode; if(!p||/SCRIPT|STYLE|NOSCRIPT/.test(p.nodeName))return;
+    var t=n.nodeValue, k=norm(t); if(!k)return;
+    var v=QBpick(window.QB_LANG,k,(window.__qdict&&window.__qdict[k])||k);
+    if(v&&v!==k) n.nodeValue=t.replace(k,v);
+  }
+  function qbWatch(){
+    if(!window.MutationObserver||window.__qbWatch) return;
+    if(!window.QB_LANG||window.QB_LANG==='ar'||window.QB_LANG==='en') return;
+    window.__qbWatch=1;
+    new MutationObserver(function(muts){
+      for(var i=0;i<muts.length;i++){
+        var ns=muts[i].addedNodes;
+        for(var j=0;j<ns.length;j++){
+          var el=ns[j];
+          if(el.nodeType===3){ qbTrNode(el); }
+          else if(el.nodeType===1 && el.id!=='lang-sw'){
+            var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null); var nn;
+            while((nn=w.nextNode())) qbTrNode(nn);
+          }
+        }
+      }
+    }).observe(document.body,{childList:true,subtree:true});
+  }
+  qbWatch();
+  var sw=document.getElementById('lang-sw');
+  if(sw&&sw.tagName==='SELECT'){
+    sw.value=window.QB_LANG;
+    sw.addEventListener('change',function(){
+      var v=sw.value; try{localStorage.setItem('qalabi.lang',v)}catch(e){}
+      if(v==='ar'){location.href='./';return;}
+      var u=new URL(location.href); u.searchParams.set('lang',v); location.href=u.toString();
+    });
+  }
+  if(window.__qlang!=='ar'){ apply(window.__qlang); setTimeout(function(){apply(window.__qlang)},700); setTimeout(function(){apply(window.__qlang)},1800); setTimeout(function(){apply(window.__qlang)},3200); }
+})();
+</script>
+</body>
+</html>

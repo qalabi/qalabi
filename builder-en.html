@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8"><link rel="canonical" href="https://qalabi.github.io/qalabi/builder-en.html"><link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"><link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"><link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html">
+<meta charset="utf-8"><link rel="canonical" href="https://qalabi.github.io/qalabi/builder-en.html"><link rel="alternate" hreflang="ar" href="https://qalabi.github.io/qalabi/builder.html"><link rel="alternate" hreflang="en" href="https://qalabi.github.io/qalabi/builder-en.html"><link rel="alternate" hreflang="fr" href="https://qalabi.github.io/qalabi/fr/builder.html"><link rel="alternate" hreflang="es" href="https://qalabi.github.io/qalabi/es/builder.html"><link rel="alternate" hreflang="de" href="https://qalabi.github.io/qalabi/de/builder.html"><link rel="alternate" hreflang="pt" href="https://qalabi.github.io/qalabi/pt/builder.html"><link rel="alternate" hreflang="ru" href="https://qalabi.github.io/qalabi/ru/builder.html"><link rel="alternate" hreflang="zh" href="https://qalabi.github.io/qalabi/zh/builder.html"><link rel="alternate" hreflang="hi" href="https://qalabi.github.io/qalabi/hi/builder.html"><link rel="alternate" hreflang="id" href="https://qalabi.github.io/qalabi/id/builder.html"><link rel="alternate" hreflang="tr" href="https://qalabi.github.io/qalabi/tr/builder.html"><link rel="alternate" hreflang="ur" href="https://qalabi.github.io/qalabi/ur/builder.html"><link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/qalabi/builder.html">
 <script>
 window.QB_LANGS=['ar','en','fr','es','de','pt','ru','zh','hi','id','tr','ur'];
 window.QBRTL=function(l){return l==='ar'||l==='ur'};
-window.QB_LANG=(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}
-  if(!l){try{l=localStorage.getItem('qalabi.lang')}catch(e){}}
-  l=String(l||'').toLowerCase().slice(0,2);
-  return window.QB_LANGS.indexOf(l)>=0?l:'en'})();
+<script>window.QB_ALTS={"ar":"https://qalabi.github.io/qalabi/builder.html","en":"https://qalabi.github.io/qalabi/builder-en.html","fr":"https://qalabi.github.io/qalabi/fr/builder.html","es":"https://qalabi.github.io/qalabi/es/builder.html","de":"https://qalabi.github.io/qalabi/de/builder.html","pt":"https://qalabi.github.io/qalabi/pt/builder.html","ru":"https://qalabi.github.io/qalabi/ru/builder.html","zh":"https://qalabi.github.io/qalabi/zh/builder.html","hi":"https://qalabi.github.io/qalabi/hi/builder.html","id":"https://qalabi.github.io/qalabi/id/builder.html","tr":"https://qalabi.github.io/qalabi/tr/builder.html","ur":"https://qalabi.github.io/qalabi/ur/builder.html"};window.QB_THIS='en';window.QB_PAGE='builder';
+(function(){var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&window.QB_ALTS[q]&&q!==window.QB_THIS){var u=window.QB_ALTS[q];var s=location.search.replace(/([?&])lang=[^&]*/,'').replace(/^[?&]/,'');location.replace(u+(s?'?'+s:'')+location.hash);return;}
+document.documentElement.lang=window.QB_THIS;document.documentElement.dir=(window.QB_THIS==='ar'||window.QB_THIS==='ur')?'rtl':'ltr';})();
+window.QB_LANG=window.QB_THIS;window.__qlang=(window.QB_LANG==='ar')?'ar':'en';
 window.__qlang=(window.QB_LANG==='ar')?'ar':'en';
 document.documentElement.lang=window.__qlang;document.documentElement.dir=window.QBRTL(window.__qlang)?'rtl':'ltr';
 window.__qdict={};
@@ -23,7 +24,7 @@ function Q(a){return QBpick(window.QB_LANG||window.__qlang,a)}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Store page generator — Qalabi</title>
-<meta name="description" content="مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف واحد. كل حاجة جوه المتصفح، بدون سيرفر وبدون رفع صور.">
+<meta name="description" content="Qalabi's store page generator: upload a product photo, pick a template, write the price and sections, and download a ready store page as a file.">
 <meta name="theme-color" content="#B4522F">
 <style>
   @font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(brand/fonts/plex-ar-400.woff2) format("woff2")}
@@ -152,13 +153,13 @@ function Q(a){return QBpick(window.QB_LANG||window.__qlang,a)}
   .lang-sw{font:inherit;font-size:13px;background:#fff;border:1px solid #e3e3de;border-radius:999px;padding:5px 11px;cursor:pointer;color:inherit}
   .lang-sw:hover{border-color:#3f4ec0;color:#3f4ec0}
 </style>
-<link rel="stylesheet" href="restyle.css?v=20">
-<link rel="canonical" href="https://qalabi.github.io/qalabi/builder.html"><meta property="og:description" content="مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف واحد. كل حاجة جوه المتصفح، بدون سيرفر وبدون رفع صور."><meta property="og:url" content="https://qalabi.github.io/qalabi/builder.html"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="قالبي"><link rel="stylesheet" href="brand/identity.css?v=22">
-<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
-<link rel="icon" href="brand/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/qalabi/restyle.css?v=20">
+<meta property="og:description" content="Qalabi's store page generator: upload a product photo, pick a template, write the price and sections, and download a ready store page as a file."><meta property="og:url" content="https://qalabi.github.io/qalabi/builder.html"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="قالبي"><link rel="stylesheet" href="/qalabi/brand/identity.css?v=22">
+<link rel="icon" href="/qalabi/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/qalabi/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/qalabi/brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="/qalabi/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/qalabi/brand/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:title" content="Store page generator — Qalabi"><meta property="og:description" content="مولّد صفحات متاجر من قالبي: ارفع صورة المنتج، اختار قالب، اكتب السعر والأقسام، ونزّل صفحة متجر جاهزة كملف واحد. كل حاجة جوه المتصفح، بدون سيرفر وبدون رفع صور."><meta property="og:url" content="https://qalabi.github.io/qalabi/builder.html">
 <style id="typeScale">/* مقياس تايبوغرافي واحد: ٦ أحجام عناوين + ٣ للنص */
 html{font-size:16px}
@@ -178,7 +179,7 @@ small,.note,.muted{font-size:13px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./index.html">
-      <img class="logo-mark" src="brand/mark.svg" alt="" width="24" height="24">
+      <img class="logo-mark" src="/qalabi/brand/mark.svg" alt="" width="24" height="24">
       <span class="mark">قالبي</span>
       <span class="tag">مولّد صفحات المتاجر</span>
     </a>
@@ -931,7 +932,7 @@ window.QalabiBuilder = {
 })();
 </script>
 <div class="legal-notice" dir="auto" style="max-width:1100px;margin:26px auto 18px;padding:0 16px;font:400 12px/1.7 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:#8a8f99;text-align:center;line-height:1.7">© 2026 قالبي · Qalabi — جميع الحقوق محفوظة. يُمنع نسخ الموقع أو تصميمه أو بياناته أو إعادة نشره دون إذن كتابي.</div>
-<script src="qalabi-i18n-cat.js?v=19"></script>
+<script src="/qalabi/qalabi-i18n-cat.js?v=19"></script>
 <script>
 (function(){
   var DICT={
