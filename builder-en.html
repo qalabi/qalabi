@@ -206,14 +206,14 @@ small,.note,.muted{font-size:13px}
       <section class="card" id="step-image">
         <p class="num">00</p>
         <h2>صورة المنتج</h2>
-        <div class="drop" id="drop" tabindex="0" role="button" aria-label="ارفع صورة المنتج">
+        <div class="drop" id="drop" tabindex="0" role="button" aria-label="Upload the product photo">
           <span class="ic" aria-hidden="true">＋</span>
           <b>ارفع صورة المنتج</b>
           <span>اسحب الصورة هنا أو اضغط — JPG أو PNG</span>
         </div>
-        <input type="file" id="file-main" accept="image/*" class="sr" aria-label="اختيار الصورة الرئيسية">
+        <input type="file" id="file-main" accept="image/*" class="sr" aria-label="Choose the main photo">
         <div class="thumb-row" id="thumb-row" hidden>
-          <div class="thumb"><img id="thumb-img" alt="صورة المنتج"></div>
+          <div class="thumb"><img id="thumb-img" alt="Product photo"></div>
           <div class="thumb-info">
             <b id="thumb-name">صورة المنتج</b>
             <span id="thumb-meta"></span>
@@ -224,7 +224,7 @@ small,.note,.muted{font-size:13px}
 
         <label class="f">صور إضافية <span class="opt">— اختياري، لحد 3</span></label>
         <div class="gallery" id="gallery"></div>
-        <input type="file" id="file-gal" accept="image/*" class="sr" multiple aria-label="اختيار صور المعرض">
+        <input type="file" id="file-gal" accept="image/*" class="sr" multiple aria-label="Choose the gallery photos">
         <button type="button" class="mini-btn" id="gal-add">＋ ضيف صورة</button>
       </section>
 
@@ -238,9 +238,9 @@ small,.note,.muted{font-size:13px}
         <p class="num">02</p>
         <h2>المتجر</h2>
         <label class="f" for="store-name">اسم المتجر</label>
-        <input type="text" id="store-name" placeholder="مثال: متجر نجد" autocomplete="off">
+        <input type="text" id="store-name" placeholder="e.g. Najd Store" autocomplete="off">
         <label class="f" for="store-tag">سطر تحت الاسم <span class="opt">— اختياري</span></label>
-        <input type="text" id="store-tag" placeholder="مثال: جلد طبيعي، صناعة يد" autocomplete="off">
+        <input type="text" id="store-tag" placeholder="e.g. genuine leather, handmade" autocomplete="off">
         <label class="f" for="store-cur">العملة</label>
         <select id="store-cur">
           <option value="USD">USD — دولار</option>
@@ -255,9 +255,9 @@ small,.note,.muted{font-size:13px}
         <p class="num">03</p>
         <h2>المنتج الأساسي</h2>
         <label class="f" for="p-name">اسم المنتج</label>
-        <input type="text" id="p-name" placeholder="مثال: شنطة جلد طبيعي" autocomplete="off">
+        <input type="text" id="p-name" placeholder="e.g. genuine leather bag" autocomplete="off">
         <label class="f" for="p-desc">وصف قصير</label>
-        <textarea id="p-desc" rows="3" placeholder="سطرين عن المنتج: إيه هو، ولمين، وإيه اللي يميّزه."></textarea>
+        <textarea id="p-desc" rows="3" placeholder="Two lines about the product: what it is, who it is for, and what makes it different."></textarea>
         <div class="three">
           <div>
             <label class="f" for="p-price">السعر</label>
@@ -285,11 +285,11 @@ small,.note,.muted{font-size:13px}
         <p class="num">04</p>
         <h2>أقسام الصفحة</h2>
         <label class="f" for="p-feats">المميزات <span class="opt">— كل سطر ميزة</span></label>
-        <textarea id="p-feats" rows="4" placeholder="جلد طبيعي مدبوغ نباتيًا&#10;خياطة يد&#10;ضمان سنة على الخياطة"></textarea>
+        <textarea id="p-feats" rows="4" placeholder="Genuine vegetable-tanned leather&#10;Hand stitching&#10;One-year stitching warranty"></textarea>
         <label class="f" for="p-specs">المواصفات <span class="opt">— كل سطر «الاسم: القيمة»</span></label>
-        <textarea id="p-specs" rows="3" placeholder="الخامة: جلد بقري&#10;المقاس: 30 × 20 سم&#10;الوزن: 600 جم"></textarea>
+        <textarea id="p-specs" rows="3" placeholder="Material: cowhide&#10;Size: 30 × 20 cm&#10;Weight: 600 g"></textarea>
         <label class="f" for="p-note">ملاحظة الشحن أو الدفع <span class="opt">— اختياري</span></label>
-        <input type="text" id="p-note" placeholder="مثال: الشحن خلال 3 أيام عمل، والدفع عند الاستلام." autocomplete="off">
+        <input type="text" id="p-note" placeholder="e.g. shipping within 3 working days, cash on delivery." autocomplete="off">
       </section>
 
       <section class="card" id="step-order">
@@ -305,7 +305,7 @@ small,.note,.muted{font-size:13px}
           <input type="url" id="cta-url" placeholder="https://wa.me/9665xxxxxxx" dir="ltr" autocomplete="off">
         </div>
         <label class="f" for="cta-text">نص الزر</label>
-        <input type="text" id="cta-text" placeholder="اطلب دلوقتي" autocomplete="off">
+        <input type="text" id="cta-text" placeholder="Order now" autocomplete="off">
       </section>
 
       <section class="card" id="step-others">
@@ -350,16 +350,16 @@ small,.note,.muted{font-size:13px}
       </section>
     </div>
 
-    <aside class="preview" id="preview" aria-label="معاينة الصفحة">
+    <aside class="preview" id="preview" aria-label="Page preview">
       <div class="pv-head">
         <div class="t">معاينة حية <small id="pv-theme-name">قالب ميقات</small></div>
-        <div class="seg" role="group" aria-label="حجم المعاينة">
+        <div class="seg" role="group" aria-label="Preview size">
           <button type="button" data-v="desktop" class="on">ديسكتوب</button>
           <button type="button" data-v="mobile">موبايل</button>
         </div>
       </div>
       <div class="pv-body" id="pv-body">
-        <iframe id="pv" title="معاينة صفحة المتجر" sandbox="allow-same-origin"></iframe>
+        <iframe id="pv" title="Store page preview" sandbox="allow-same-origin"></iframe>
       </div>
     </aside>
   </div>
@@ -416,7 +416,7 @@ var state = {
   store:{name:"", tag:"", cur:"USD"},
   product:{name:"", desc:"", price:"", old:"", status:"متوفر", opts:""},
   feats:"", specs:"", note:"",
-  cta:{mode:"none", url:"", text:"اطلب دلوقتي"},
+  cta:{mode:"none", url:"", text:"Order now"},
   others:[]
 };
 
@@ -462,7 +462,7 @@ function kb(dataUrl){ return Math.round((dataUrl.length*0.75)/1024) + Q(" ك.ب"
 
 function setMain(file){
   compress(file, 1400, 0.82).then(function(r){
-    state.image = r.data; state.imageName = file.name || "صورة المنتج";
+    state.image = r.data; state.imageName = file.name || "Product photo";
     paintImage(); renderPreview(); save(); status("");
   }).catch(function(){ status(Q("الصورة دي مش بتتفتح — جرّب صورة تانية."), "err"); });
 }
@@ -520,7 +520,7 @@ function paintOthers(){
   var box = $("others"); box.innerHTML = "";
   state.others.forEach(function(o, i){
     var row = document.createElement("div"); row.className = "orow";
-    var pic = document.createElement("div"); pic.className = "opic"; pic.title = Q("صورة المنتج");
+    var pic = document.createElement("div"); pic.className = "opic"; pic.title = Q("Product photo");
     if(o.img){ var im = document.createElement("img"); im.src = o.img; im.alt = ""; pic.appendChild(im); }
     else { pic.textContent = "＋"; }
     var fin = document.createElement("input"); fin.type = "file"; fin.accept = "image/*"; fin.className = "sr";
@@ -634,7 +634,7 @@ function generate(){
     offPct = "خصم " + Math.round((1 - Number(state.product.price) / Number(state.product.old)) * 100) + "%";
   } else { oldPrice = ""; }
   var link = state.cta.mode === "link" ? safeUrl(state.cta.url) : "";
-  var ctaText = (state.cta.text||"").trim() || "اطلب دلوقتي";
+  var ctaText = (state.cta.text||"").trim() || "Order now";
   var ctaHref = link || "#order";
   var ctaAttr = link ? ' href="' + esc(link) + '" target="_blank" rel="noopener"' : ' href="#order"';
   var hint = (state.note||"").trim() || "الشراء بالطلب: ابعتلنا رسالة ونبعتلك التفاصيل ولينك الدفع.";
@@ -877,7 +877,7 @@ function fillDemo(){
   state.feats = "جلد طبيعي مدبوغ نباتيًا\nخياطة يد متينة\nجيب داخلي مبطن للّابتوب\nضمان سنة على الخياطة";
   state.specs = "الخامة: جلد بقري طبيعي\nالمقاس: 30 × 22 × 10 سم\nالوزن: 620 جم\nالألوان: بني، أسود، كحلي";
   state.note = "الشحن خلال 3 أيام عمل، والدفع عند الاستلام متاح.";
-  state.cta = {mode:"none", url:"", text:"اطلب دلوقتي"};
+  state.cta = {mode:"none", url:"", text:"Order now"};
   state.image = svgImg("#8a6a4a", "#4a3524", BAG);
   state.imageName = "صورة مثال";
   state.gallery = [svgImg("#6f5b45", "#3a2a1c", WALLET), svgImg("#9c7b57", "#5a4130", BELT)];
@@ -896,7 +896,7 @@ function resetAll(){
   state.store = {name:"", tag:"", cur:"USD"};
   state.product = {name:"", desc:"", price:"", old:"", status:"متوفر", opts:""};
   state.feats = ""; state.specs = ""; state.note = "";
-  state.cta = {mode:"none", url:"", text:"اطلب دلوقتي"};
+  state.cta = {mode:"none", url:"", text:"Order now"};
   state.others = [];
   paintAll(); status(Q("اتمسح. ابدأ من جديد."), "");
 }
@@ -912,7 +912,7 @@ function restore(){
   if(!d || typeof d !== "object") return;
   if(typeof d.theme === "string") state.theme = d.theme;
   if(Array.isArray(d.gallery)) state.gallery = d.gallery.slice(0,3);
-  if(typeof d.image === "string"){ state.image = d.image; state.imageName = d.imageName || "صورة المنتج"; }
+  if(typeof d.image === "string"){ state.image = d.image; state.imageName = d.imageName || "Product photo"; }
   ["store","product","cta"].forEach(function(k){
     if(d[k] && typeof d[k] === "object"){ Object.keys(state[k]).forEach(function(f){ if(d[k][f] != null) state[k][f] = d[k][f]; }); }
   });
@@ -947,8 +947,8 @@ window.QalabiBuilder = {
     "في دقيقتين.":"In two minutes.",
     "ارفع صورة المنتج، اختار قالب من قوالب قالبي، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مفيش تسجيل، ومفيش دفع، ومفيش سيرفر.":"Upload the product photo, pick one of the Qalabi templates, write the price and the sections, and download the page as a single file you can put on any host. No signup, no payment and no server.",
     "صورك وبياناتك بتفضل على جهازك — مفيش أي حاجة بتترفع":"Your photos and data stay on your device: nothing is uploaded",
-    "صورة المنتج":"Product photo",
-    "ارفع صورة المنتج":"Upload the product photo",
+    "Product photo":"Product photo",
+    "Upload the product photo":"Upload the product photo",
     "اسحب الصورة هنا أو اضغط — JPG أو PNG":"Drag the photo here or click: JPG or PNG",
     "احذف":"Delete",
     "بتتصغّر تلقائيًا قبل ما تدخل الصفحة، عشان الملف يفضل خفيف.":"It is scaled down automatically before it goes into the page, so the file stays light.",
@@ -959,10 +959,10 @@ window.QalabiBuilder = {
     "6 قوالب":"6 templates",
     "المتجر":"Store",
     "اسم المتجر":"Store name",
-    "مثال: متجر نجد":"For example: Najd Store",
+    "e.g. Najd Store":"For example: Najd Store",
     "سطر تحت الاسم":"A line under the name",
     "— اختياري":"optional",
-    "مثال: جلد طبيعي، صناعة يد":"For example: full-grain leather, handmade",
+    "e.g. genuine leather, handmade":"For example: full-grain leather, handmade",
     "العملة":"Currency",
     "USD — دولار":"USD — Dollar",
     "EUR — يورو":"EUR — Euro",
@@ -971,9 +971,9 @@ window.QalabiBuilder = {
     "SAR — ريال سعودي":"SAR — Riyal",
     "المنتج الأساسي":"The main product",
     "اسم المنتج":"Product name",
-    "مثال: شنطة جلد طبيعي":"For example: full-grain leather bag",
+    "e.g. genuine leather bag":"For example: full-grain leather bag",
     "وصف قصير":"Short description",
-    "سطرين عن المنتج: إيه هو، ولمين، وإيه اللي يميّزه.":"Two lines about the product: what it is, who it is for, and what makes it stand out.",
+    "Two lines about the product: what it is, who it is for, and what makes it different.":"Two lines about the product: what it is, who it is for, and what makes it stand out.",
     "السعر":"Price",
     "قبل الخصم":"Before discount",
     "الحالة":"Status",
@@ -989,14 +989,14 @@ window.QalabiBuilder = {
     "المواصفات":"Specifications",
     "— كل سطر «الاسم: القيمة»":"one «name: value» per line",
     "ملاحظة الشحن أو الدفع":"Shipping or payment note",
-    "مثال: الشحن خلال 3 أيام عمل، والدفع عند الاستلام.":"For example: shipping within 3 working days, payment on delivery.",
+    "e.g. shipping within 3 working days, cash on delivery.":"For example: shipping within 3 working days, payment on delivery.",
     "زر الطلب":"Order button",
     "الزر يودّي على إيه؟":"Where does the button go?",
     "مفيش لينك — زر «اطلب» بملاحظة تواصل":"No link: an «Order» button with a contact note",
     "لينك (واتساب أو رابط دفع)":"A link (WhatsApp or a payment link)",
     "اللينك":"The link",
     "نص الزر":"Button text",
-    "اطلب دلوقتي":"Order now",
+    "Order now":"Order now",
     "منتجات تانية":"Other products",
     "لحد 6":"up to 6",
     "＋ ضيف منتج":"+ Add a product",
@@ -1020,9 +1020,9 @@ window.QalabiBuilder = {
     "قالب ميقات":"Miqat template",
     "ديسكتوب":"Desktop",
     "موبايل":"Mobile",
-    "معاينة الصفحة":"Page preview",
-    "حجم المعاينة":"Preview size",
-    "معاينة صفحة المتجر":"Store page preview",
+    "Page preview":"Page preview",
+    "Preview size":"Preview size",
+    "Store page preview":"Store page preview",
     "شوف المعاينة ↓":"See the preview ↓",
     "قالبي — قوالب مواقع وموارد جاهزة · من مجموعة مسار":"Qalabi — ready-made website templates and resources · From the Masar group",
     "الصفحة دي أداة مجانية، وبتشتغل بالكامل في متصفحك.":"This page is a free tool that runs entirely in your browser.",

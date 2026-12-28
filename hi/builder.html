@@ -211,7 +211,7 @@ small,.note,.muted{font-size:13px}
           <b>प्रोडक्ट फ़ोटो अपलोड करें</b>
           <span>फ़ोटो यहाँ खींचें या क्लिक करें: JPG या PNG</span>
         </div>
-        <input type="file" id="file-main" accept="image/*" class="sr" aria-label="اختيار الصورة الرئيسية">
+        <input type="file" id="file-main" accept="image/*" class="sr" aria-label="मुख्य फ़ोटो चुनें">
         <div class="thumb-row" id="thumb-row" hidden>
           <div class="thumb"><img id="thumb-img" alt="प्रोडक्ट फ़ोटो"></div>
           <div class="thumb-info">
@@ -224,7 +224,7 @@ small,.note,.muted{font-size:13px}
 
         <label class="f">अतिरिक्त फ़ोटो <span class="opt">वैकल्पिक, 3 तक</span></label>
         <div class="gallery" id="gallery"></div>
-        <input type="file" id="file-gal" accept="image/*" class="sr" multiple aria-label="اختيار صور المعرض">
+        <input type="file" id="file-gal" accept="image/*" class="sr" multiple aria-label="गैलरी की फ़ोटो चुनें">
         <button type="button" class="mini-btn" id="gal-add">+ फ़ोटो जोड़ें</button>
       </section>
 
@@ -285,9 +285,9 @@ small,.note,.muted{font-size:13px}
         <p class="num">04</p>
         <h2>पेज के सेक्शन</h2>
         <label class="f" for="p-feats">ख़ूबियाँ <span class="opt">हर पंक्ति में एक ख़ूबी</span></label>
-        <textarea id="p-feats" rows="4" placeholder="جلد طبيعي مدبوغ نباتيًا&#10;خياطة يد&#10;ضمان سنة على الخياطة"></textarea>
+        <textarea id="p-feats" rows="4" placeholder="असली वनस्पति-टैन चमड़ा&#10;हाथ की सिलाई&#10;सिलाई पर एक साल की गारंटी"></textarea>
         <label class="f" for="p-specs">विशेषताएँ <span class="opt">हर पंक्ति में एक «नाम: मान»</span></label>
-        <textarea id="p-specs" rows="3" placeholder="الخامة: جلد بقري&#10;المقاس: 30 × 20 سم&#10;الوزن: 600 جم"></textarea>
+        <textarea id="p-specs" rows="3" placeholder="सामग्री: गाय का चमड़ा&#10;आकार: 30 × 20 सेमी&#10;वज़न: 600 ग्राम"></textarea>
         <label class="f" for="p-note">शिपिंग या भुगतान नोट <span class="opt">वैकल्पिक</span></label>
         <input type="text" id="p-note" placeholder="उदाहरण: 3 काम के दिनों में शिपिंग, डिलीवरी पर भुगतान।" autocomplete="off">
       </section>
@@ -416,7 +416,7 @@ var state = {
   store:{name:"", tag:"", cur:"USD"},
   product:{name:"", desc:"", price:"", old:"", status:"متوفر", opts:""},
   feats:"", specs:"", note:"",
-  cta:{mode:"none", url:"", text:"اطلب دلوقتي"},
+  cta:{mode:"none", url:"", text:"अभी ऑर्डर करें"},
   others:[]
 };
 
@@ -462,7 +462,7 @@ function kb(dataUrl){ return Math.round((dataUrl.length*0.75)/1024) + Q(" ك.ب"
 
 function setMain(file){
   compress(file, 1400, 0.82).then(function(r){
-    state.image = r.data; state.imageName = file.name || "صورة المنتج";
+    state.image = r.data; state.imageName = file.name || "उत्पाद की फ़ोटो";
     paintImage(); renderPreview(); save(); status("");
   }).catch(function(){ status(Q("الصورة دي مش بتتفتح — جرّب صورة تانية."), "err"); });
 }
@@ -520,7 +520,7 @@ function paintOthers(){
   var box = $("others"); box.innerHTML = "";
   state.others.forEach(function(o, i){
     var row = document.createElement("div"); row.className = "orow";
-    var pic = document.createElement("div"); pic.className = "opic"; pic.title = Q("صورة المنتج");
+    var pic = document.createElement("div"); pic.className = "opic"; pic.title = Q("उत्पाद की फ़ोटो");
     if(o.img){ var im = document.createElement("img"); im.src = o.img; im.alt = ""; pic.appendChild(im); }
     else { pic.textContent = "＋"; }
     var fin = document.createElement("input"); fin.type = "file"; fin.accept = "image/*"; fin.className = "sr";
@@ -634,7 +634,7 @@ function generate(){
     offPct = "خصم " + Math.round((1 - Number(state.product.price) / Number(state.product.old)) * 100) + "%";
   } else { oldPrice = ""; }
   var link = state.cta.mode === "link" ? safeUrl(state.cta.url) : "";
-  var ctaText = (state.cta.text||"").trim() || "اطلب دلوقتي";
+  var ctaText = (state.cta.text||"").trim() || "अभी ऑर्डर करें";
   var ctaHref = link || "#order";
   var ctaAttr = link ? ' href="' + esc(link) + '" target="_blank" rel="noopener"' : ' href="#order"';
   var hint = (state.note||"").trim() || "الشراء بالطلب: ابعتلنا رسالة ونبعتلك التفاصيل ولينك الدفع.";
@@ -877,7 +877,7 @@ function fillDemo(){
   state.feats = "جلد طبيعي مدبوغ نباتيًا\nخياطة يد متينة\nجيب داخلي مبطن للّابتوب\nضمان سنة على الخياطة";
   state.specs = "الخامة: جلد بقري طبيعي\nالمقاس: 30 × 22 × 10 سم\nالوزن: 620 جم\nالألوان: بني، أسود، كحلي";
   state.note = "الشحن خلال 3 أيام عمل، والدفع عند الاستلام متاح.";
-  state.cta = {mode:"none", url:"", text:"اطلب دلوقتي"};
+  state.cta = {mode:"none", url:"", text:"अभी ऑर्डर करें"};
   state.image = svgImg("#8a6a4a", "#4a3524", BAG);
   state.imageName = "صورة مثال";
   state.gallery = [svgImg("#6f5b45", "#3a2a1c", WALLET), svgImg("#9c7b57", "#5a4130", BELT)];
@@ -896,7 +896,7 @@ function resetAll(){
   state.store = {name:"", tag:"", cur:"USD"};
   state.product = {name:"", desc:"", price:"", old:"", status:"متوفر", opts:""};
   state.feats = ""; state.specs = ""; state.note = "";
-  state.cta = {mode:"none", url:"", text:"اطلب دلوقتي"};
+  state.cta = {mode:"none", url:"", text:"अभी ऑर्डर करें"};
   state.others = [];
   paintAll(); status(Q("اتمسح. ابدأ من جديد."), "");
 }
@@ -912,7 +912,7 @@ function restore(){
   if(!d || typeof d !== "object") return;
   if(typeof d.theme === "string") state.theme = d.theme;
   if(Array.isArray(d.gallery)) state.gallery = d.gallery.slice(0,3);
-  if(typeof d.image === "string"){ state.image = d.image; state.imageName = d.imageName || "صورة المنتج"; }
+  if(typeof d.image === "string"){ state.image = d.image; state.imageName = d.imageName || "उत्पाद की फ़ोटो"; }
   ["store","product","cta"].forEach(function(k){
     if(d[k] && typeof d[k] === "object"){ Object.keys(state[k]).forEach(function(f){ if(d[k][f] != null) state[k][f] = d[k][f]; }); }
   });
@@ -947,8 +947,8 @@ window.QalabiBuilder = {
     "في دقيقتين.":"In two minutes.",
     "ارفع صورة المنتج، اختار قالب من قوالب قالبي، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مفيش تسجيل، ومفيش دفع، ومفيش سيرفر.":"Upload the product photo, pick one of the Qalabi templates, write the price and the sections, and download the page as a single file you can put on any host. No signup, no payment and no server.",
     "صورك وبياناتك بتفضل على جهازك — مفيش أي حاجة بتترفع":"Your photos and data stay on your device: nothing is uploaded",
-    "صورة المنتج":"Product photo",
-    "ارفع صورة المنتج":"Upload the product photo",
+    "उत्पाद की फ़ोटो":"Product photo",
+    "उत्पाद की फ़ोटो अपलोड करें":"Upload the product photo",
     "اسحب الصورة هنا أو اضغط — JPG أو PNG":"Drag the photo here or click: JPG or PNG",
     "احذف":"Delete",
     "بتتصغّر تلقائيًا قبل ما تدخل الصفحة، عشان الملف يفضل خفيف.":"It is scaled down automatically before it goes into the page, so the file stays light.",
@@ -959,10 +959,10 @@ window.QalabiBuilder = {
     "6 قوالب":"6 templates",
     "المتجر":"Store",
     "اسم المتجر":"Store name",
-    "مثال: متجر نجد":"For example: Najd Store",
+    "जैसे: Najd स्टोर":"For example: Najd Store",
     "سطر تحت الاسم":"A line under the name",
     "— اختياري":"optional",
-    "مثال: جلد طبيعي، صناعة يد":"For example: full-grain leather, handmade",
+    "जैसे: असली चमड़ा, हाथ से बना":"For example: full-grain leather, handmade",
     "العملة":"Currency",
     "USD — دولار":"USD — Dollar",
     "EUR — يورو":"EUR — Euro",
@@ -971,9 +971,9 @@ window.QalabiBuilder = {
     "SAR — ريال سعودي":"SAR — Riyal",
     "المنتج الأساسي":"The main product",
     "اسم المنتج":"Product name",
-    "مثال: شنطة جلد طبيعي":"For example: full-grain leather bag",
+    "जैसे: असली चमड़े का बैग":"For example: full-grain leather bag",
     "وصف قصير":"Short description",
-    "سطرين عن المنتج: إيه هو، ولمين، وإيه اللي يميّزه.":"Two lines about the product: what it is, who it is for, and what makes it stand out.",
+    "उत्पाद के बारे में दो पंक्तियाँ: क्या है, किसके लिए है, और क्या ख़ास है।":"Two lines about the product: what it is, who it is for, and what makes it stand out.",
     "السعر":"Price",
     "قبل الخصم":"Before discount",
     "الحالة":"Status",
@@ -989,14 +989,14 @@ window.QalabiBuilder = {
     "المواصفات":"Specifications",
     "— كل سطر «الاسم: القيمة»":"one «name: value» per line",
     "ملاحظة الشحن أو الدفع":"Shipping or payment note",
-    "مثال: الشحن خلال 3 أيام عمل، والدفع عند الاستلام.":"For example: shipping within 3 working days, payment on delivery.",
+    "जैसे: 3 कार्यदिवसों में शिपिंग, डिलीवरी पर भुगतान।":"For example: shipping within 3 working days, payment on delivery.",
     "زر الطلب":"Order button",
     "الزر يودّي على إيه؟":"Where does the button go?",
     "مفيش لينك — زر «اطلب» بملاحظة تواصل":"No link: an «Order» button with a contact note",
     "لينك (واتساب أو رابط دفع)":"A link (WhatsApp or a payment link)",
     "اللينك":"The link",
     "نص الزر":"Button text",
-    "اطلب دلوقتي":"Order now",
+    "अभी ऑर्डर करें":"Order now",
     "منتجات تانية":"Other products",
     "لحد 6":"up to 6",
     "＋ ضيف منتج":"+ Add a product",
@@ -1020,9 +1020,9 @@ window.QalabiBuilder = {
     "قالب ميقات":"Miqat template",
     "ديسكتوب":"Desktop",
     "موبايل":"Mobile",
-    "معاينة الصفحة":"Page preview",
-    "حجم المعاينة":"Preview size",
-    "معاينة صفحة المتجر":"Store page preview",
+    "पेज पूर्वावलोकन":"Page preview",
+    "पूर्वावलोकन का आकार":"Preview size",
+    "स्टोर पेज का पूर्वावलोकन":"Store page preview",
     "شوف المعاينة ↓":"See the preview ↓",
     "قالبي — قوالب مواقع وموارد جاهزة · من مجموعة مسار":"Qalabi — ready-made website templates and resources · From the Masar group",
     "الصفحة دي أداة مجانية، وبتشتغل بالكامل في متصفحك.":"This page is a free tool that runs entirely in your browser.",
