@@ -171,6 +171,22 @@ def render(page, lang):
         html = re.sub(r'(<meta property="og:locale" content=")[^"]*(")',
                       lambda mm: mm.group(1) + {'en':'en_US','fr':'fr_FR','es':'es_ES','de':'de_DE','pt':'pt_BR','ru':'ru_RU','zh':'zh_CN','hi':'hi_IN','id':'id_ID','tr':'tr_TR','ur':'ur_PK'}.get(lang, 'en_US') + mm.group(2), html, count=1)
 
+    def dedupe_og(html):
+        head_end = html.find('</head>')
+        if head_end < 0:
+            return html
+        head, rest = html[:head_end], html[head_end:]
+        for prop in ('og:title', 'og:description', 'og:site_name', 'og:locale', 'og:type', 'og:url'):
+            seen = []
+            def keep_first(m, prop=prop, seen=seen):
+                if seen:
+                    return ''
+                seen.append(1)
+                return m.group(0)
+            head = re.sub(r'<meta property="%s"[^>]*>' % re.escape(prop), keep_first, head)
+        return head + rest
+    html = dedupe_og(html)
+
     # 4) canonical + hreflang
     html = re.sub(r'<link rel="canonical"[^>]*>', '', html)
     html = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>', '', html)
