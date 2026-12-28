@@ -165,6 +165,12 @@ def render(page, lang):
     html = re.sub(r'(<meta property="og:description" content=")[^"]*(")',
                   lambda mm: mm.group(1) + m['desc'].replace('"', '&quot;') + mm.group(2), html, count=1)
 
+    if lang != 'ar':
+        html = re.sub(r'(<meta property="og:site_name" content=")[^"]*(")',
+                      lambda mm: mm.group(1) + 'Qalabi' + mm.group(2), html, count=1)
+        html = re.sub(r'(<meta property="og:locale" content=")[^"]*(")',
+                      lambda mm: mm.group(1) + {'en':'en_US','fr':'fr_FR','es':'es_ES','de':'de_DE','pt':'pt_BR','ru':'ru_RU','zh':'zh_CN','hi':'hi_IN','id':'id_ID','tr':'tr_TR','ur':'ur_PK'}.get(lang, 'en_US') + mm.group(2), html, count=1)
+
     # 4) canonical + hreflang
     html = re.sub(r'<link rel="canonical"[^>]*>', '', html)
     html = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>', '', html)
