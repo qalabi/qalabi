@@ -196,8 +196,8 @@ small,.note,.muted{font-size:13px}
 <main class="wrap">
   <div class="lede-block">
     <h1>من صورة منتج… لصفحة متجر جاهزة. <span class="dim">في دقيقتين.</span></h1>
-    <p class="sub">ارفع صورة المنتج، اختار قالب من قوالب قالبي، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مفيش تسجيل، ومفيش دفع، ومفيش سيرفر.</p>
-    <p class="priv">صورك وبياناتك بتفضل على جهازك — مفيش أي حاجة بتترفع</p>
+    <p class="sub">ارفع صورة المنتج، واختر قالبًا من قوالب قالبي، واكتب السعر والأقسام، ونزّل الصفحة كملف واحد تحمله على أي هوست. لا تسجيل، ولا دفع، ولا سيرفر.</p>
+    <p class="priv">صورك وبياناتك تبقى على جهازك — ولا شيء يُرفع</p>
   </div>
 
   <div class="layout">
@@ -220,7 +220,7 @@ small,.note,.muted{font-size:13px}
           </div>
           <button type="button" class="mini-btn danger" id="thumb-del">احذف</button>
         </div>
-        <p class="note">بتتصغّر تلقائيًا قبل ما تدخل الصفحة، عشان الملف يفضل خفيف.</p>
+        <p class="note">تُصغَّر تلقائيًا قبل أن تدخل الصفحة، ليبقى الملف خفيفًا.</p>
 
         <label class="f">صور إضافية <span class="opt">— اختياري، لحد 3</span></label>
         <div class="gallery" id="gallery"></div>
@@ -297,7 +297,7 @@ small,.note,.muted{font-size:13px}
         <h2>زر الطلب</h2>
         <label class="f" for="cta-mode">الزر يودّي على إيه؟</label>
         <select id="cta-mode">
-          <option value="none">مفيش لينك — زر «اطلب» بملاحظة تواصل</option>
+          <option value="none">لا رابط — زر «اطلب» بملاحظة تواصل</option>
           <option value="link">لينك (واتساب أو رابط دفع)</option>
         </select>
         <div id="cta-link-wrap" hidden>
@@ -323,7 +323,7 @@ small,.note,.muted{font-size:13px}
           <button type="button" class="btn" id="dl">تحميل الصفحة — ملف HTML</button>
           <button type="button" class="btn ghost" id="copy">نسخ كود الصفحة</button>
           <button type="button" class="btn ghost" id="demo">املأ مثال جاهز</button>
-          <button type="button" class="btn ghost" id="reset">مسح كل حاجة</button>
+          <button type="button" class="btn ghost" id="reset">مسح كل شيء</button>
         </div>
         <p class="status" id="status" role="status" aria-live="polite"></p>
         <p class="note">الملف بيتفتح على أي متصفح من غير إنترنت، وترفعه على GitHub Pages أو أي هوست، أو تبعته لأي حد.</p>
@@ -333,11 +333,11 @@ small,.note,.muted{font-size:13px}
         <h2>أسئلة سريعة</h2>
         <details>
           <summary>الصور بتترفع على سيرفر؟</summary>
-          <p>لأ. الصورة بتتصغّر وتتحوّل لنص جوه المتصفح، وبتبقى جزء من ملف الصفحة اللي بتنزّله. مفيش أي حاجة بتتبعت لأي مكان.</p>
+          <p>لا. تُصغَّر الصورة وتتحول إلى نص داخل المتصفح، وتصبح جزءًا من ملف الصفحة الذي تنزّله. ولا شيء يُرسل إلى أي مكان.</p>
         </details>
         <details>
           <summary>الصفحة بتشتغل فين؟</summary>
-          <p>ملف واحد فيه كل حاجة: التصميم والصور والأسعار. ترفعه على GitHub Pages أو أي هوست، أو تفتحه من جهازك على طول.</p>
+          <p>ملف واحد فيه كل شيء: التصميم والصور والأسعار. ترفعه على GitHub Pages أو أي هوست، أو تفتحه من جهازك مباشرة.</p>
         </details>
         <details>
           <summary>فيها دفع أونلاين؟</summary>
@@ -345,7 +345,7 @@ small,.note,.muted{font-size:13px}
         </details>
         <details>
           <summary>المسودة بتتحفظ؟</summary>
-          <p>أيوه، تلقائيًا على جهازك. تقفل الصفحة وترجع تكمل من نفس المكان. زر «مسح كل حاجة» بيمسح المسودة.</p>
+          <p>أيوه، تلقائيًا على جهازك. تقفل الصفحة وترجع تكمل من نفس المكان. زر «مسح كل شيء» بيمسح المسودة.</p>
         </details>
       </section>
     </div>
@@ -436,7 +436,7 @@ function debounce(fn, ms){ var t; return function(){ var a=arguments; clearTimeo
 /* ============ الصور ============ */
 function compress(file, max, quality){
   return new Promise(function(res, rej){
-    if(!file || !/^image\//.test(file.type)) return rej(new Error("مش صورة"));
+    if(!file || !/^image\//.test(file.type)) return rej(new Error("ليست صورة"));
     var url = URL.createObjectURL(file);
     var img = new Image();
     img.onload = function(){
@@ -454,7 +454,7 @@ function compress(file, max, quality){
         res({data: out, w: cw, h: ch});
       }catch(e){ URL.revokeObjectURL(url); rej(e); }
     };
-    img.onerror = function(){ URL.revokeObjectURL(url); rej(new Error("الصورة مش بتتفتح")); };
+    img.onerror = function(){ URL.revokeObjectURL(url); rej(new Error("الصورة لا تُفتح")); };
     img.src = url;
   });
 }
@@ -464,7 +464,7 @@ function setMain(file){
   compress(file, 1400, 0.82).then(function(r){
     state.image = r.data; state.imageName = file.name || "Product photo";
     paintImage(); renderPreview(); save(); status("");
-  }).catch(function(){ status(Q("الصورة دي مش بتتفتح — جرّب صورة تانية."), "err"); });
+  }).catch(function(){ status(Q("هذه الصورة لا تُفتح — جرّب صورة أخرى."), "err"); });
 }
 function paintImage(){
   var has = !!state.image;
@@ -722,7 +722,7 @@ input,select{min-height:44px}
     html += '</div></section>\n';
   }
   /* الطلب */
-  html += '<section class="wrap" id="order"><div class="order"><div><h2>إزاي تطلب</h2><p>' + esc(hint) + '</p></div>'
+  html += '<section class="wrap" id="order"><div class="order"><div><h2>كيف تطلب</h2><p>' + esc(hint) + '</p></div>'
         + '<a class="cta"' + ctaAttr + '>' + esc(ctaText) + '</a></div></section>\n';
 
   /* شريط الموبايل */
@@ -886,7 +886,7 @@ function fillDemo(){
     {img: svgImg("#7b6a55", "#3f3325", WALLET), name:"محفظة جلد", price:"25"},
     {img: svgImg("#8f7a5e", "#4b3a28", BELT), name:"حزام جلد", price:"18"}
   ];
-  paintAll(); status(Q("مثال جاهز — عدّل اللي تحبه وانزّل الصفحة."), "ok");
+  paintAll(); status(Q("مثال جاهز — عدّل ما تحبه ونزّل الصفحة."), "ok");
   $("pv-body").scrollIntoView({block:"nearest", behavior:"smooth"});
 }
 function resetAll(){
@@ -946,13 +946,13 @@ window.QalabiBuilder = {
     "أسئلة":"Questions",
     "من صورة منتج… لصفحة متجر جاهزة.":"From a product photo… to a ready store page.",
     "في دقيقتين.":"In two minutes.",
-    "ارفع صورة المنتج، اختار قالب من قوالب قالبي، اكتب السعر والأقسام، ونزّل الصفحة كملف واحد تشيله على أي هوست. مفيش تسجيل، ومفيش دفع، ومفيش سيرفر.":"Upload the product photo, pick one of the Qalabi templates, write the price and the sections, and download the page as a single file you can put on any host. No signup, no payment and no server.",
-    "صورك وبياناتك بتفضل على جهازك — مفيش أي حاجة بتترفع":"Your photos and data stay on your device: nothing is uploaded",
+    "ارفع صورة المنتج، واختر قالبًا من قوالب قالبي، واكتب السعر والأقسام، ونزّل الصفحة كملف واحد تحمله على أي هوست. لا تسجيل، ولا دفع، ولا سيرفر.":"Upload the product photo, pick one of the Qalabi templates, write the price and the sections, and download the page as a single file you can put on any host. No signup, no payment and no server.",
+    "صورك وبياناتك تبقى على جهازك — ولا شيء يُرفع":"Your photos and data stay on your device: nothing is uploaded",
     "Product photo":"Product photo",
     "Upload the product photo":"Upload the product photo",
     "اسحب الصورة هنا أو اضغط — JPG أو PNG":"Drag the photo here or click: JPG or PNG",
     "احذف":"Delete",
-    "بتتصغّر تلقائيًا قبل ما تدخل الصفحة، عشان الملف يفضل خفيف.":"It is scaled down automatically before it goes into the page, so the file stays light.",
+    "تُصغَّر تلقائيًا قبل أن تدخل الصفحة، ليبقى الملف خفيفًا.":"It is scaled down automatically before it goes into the page, so the file stays light.",
     "صور إضافية":"Extra photos",
     "— اختياري، لحد 3":"optional, up to 3",
     "＋ ضيف صورة":"+ Add a photo",
@@ -993,7 +993,7 @@ window.QalabiBuilder = {
     "e.g. shipping within 3 working days, cash on delivery.":"For example: shipping within 3 working days, payment on delivery.",
     "زر الطلب":"Order button",
     "الزر يودّي على إيه؟":"Where does the button go?",
-    "مفيش لينك — زر «اطلب» بملاحظة تواصل":"No link: an «Order» button with a contact note",
+    "لا رابط — زر «اطلب» بملاحظة تواصل":"No link: an «Order» button with a contact note",
     "لينك (واتساب أو رابط دفع)":"A link (WhatsApp or a payment link)",
     "اللينك":"The link",
     "نص الزر":"Button text",
@@ -1006,17 +1006,17 @@ window.QalabiBuilder = {
     "تحميل الصفحة — ملف HTML":"Download the page: HTML file",
     "نسخ كود الصفحة":"Copy the page code",
     "املأ مثال جاهز":"Fill a ready example",
-    "مسح كل حاجة":"Clear everything",
+    "مسح كل شيء":"Clear everything",
     "الملف بيتفتح على أي متصفح من غير إنترنت، وترفعه على GitHub Pages أو أي هوست، أو تبعته لأي حد.":"The file opens in any browser without internet; upload it to GitHub Pages or any host, or send it to anyone.",
     "أسئلة سريعة":"Quick questions",
     "الصور بتترفع على سيرفر؟":"Are the photos uploaded to a server?",
-    "لأ. الصورة بتتصغّر وتتحوّل لنص جوه المتصفح، وبتبقى جزء من ملف الصفحة اللي بتنزّله. مفيش أي حاجة بتتبعت لأي مكان.":"No. The photo is scaled down and turned into text inside the browser, and becomes part of the page file you download. Nothing is sent anywhere.",
+    "لا. تُصغَّر الصورة وتتحول إلى نص داخل المتصفح، وتصبح جزءًا من ملف الصفحة الذي تنزّله. ولا شيء يُرسل إلى أي مكان.":"No. The photo is scaled down and turned into text inside the browser, and becomes part of the page file you download. Nothing is sent anywhere.",
     "الصفحة بتشتغل فين؟":"Where does the page run?",
-    "ملف واحد فيه كل حاجة: التصميم والصور والأسعار. ترفعه على GitHub Pages أو أي هوست، أو تفتحه من جهازك على طول.":"One file with everything: the design, the photos and the prices. Upload it to GitHub Pages or any host, or open it straight from your device.",
+    "ملف واحد فيه كل شيء: التصميم والصور والأسعار. ترفعه على GitHub Pages أو أي هوست، أو تفتحه من جهازك مباشرة.":"One file with everything: the design, the photos and the prices. Upload it to GitHub Pages or any host, or open it straight from your device.",
     "فيها دفع أونلاين؟":"Does it take online payments?",
     "لأ. الصفحة كتالوج وطلب: زر الطلب بيودّي على لينك واتساب أو لينك دفع انت تحطه، أو بيسيب ملاحظة تواصل. زي باقي قوالب قالبي: الشراء بالطلب.":"No. The page is a catalogue and an order page: the order button goes to a WhatsApp link or a payment link you set, or leaves a contact note. Like the rest of the Qalabi templates, buying happens by arrangement.",
     "المسودة بتتحفظ؟":"Is the draft saved?",
-    "أيوه، تلقائيًا على جهازك. تقفل الصفحة وترجع تكمل من نفس المكان. زر «مسح كل حاجة» بيمسح المسودة.":"Yes, automatically on your device. Close the page and come back to the same place. The «Clear everything» button deletes the draft.",
+    "أيوه، تلقائيًا على جهازك. تقفل الصفحة وترجع تكمل من نفس المكان. زر «مسح كل شيء» بيمسح المسودة.":"Yes, automatically on your device. Close the page and come back to the same place. The «Clear everything» button deletes the draft.",
     "معاينة حية":"Live preview",
     "قالب ميقات":"Miqat template",
     "ديسكتوب":"Desktop",
@@ -1034,10 +1034,10 @@ window.QalabiBuilder = {
     "تم — الصفحة اتنزلت: ":"Done: the page was downloaded as ",
     "الكود اتنسخ — الصقه في أي ملف .html":"The code was copied. Paste it into any .html file.",
     "المتصفح منع النسخ — استخدم زر التحميل.":"The browser blocked copying. Use the download button.",
-    "مثال جاهز — عدّل اللي تحبه وانزّل الصفحة.":"A ready example: change what you like and download the page.",
+    "مثال جاهز — عدّل ما تحبه ونزّل الصفحة.":"A ready example: change what you like and download the page.",
     "هتمسح كل البيانات والصور من الصفحة. متأكد؟":"This clears all the data and photos from the page. Are you sure?",
     "اتمسح. ابدأ من جديد.":"Cleared. Start again.",
-    "الصورة دي مش بتتفتح — جرّب صورة تانية.":"This photo won't open. Try another one."
+    "هذه الصورة لا تُفتح — جرّب صورة أخرى.":"This photo won't open. Try another one."
     ,"© 2026 قالبي · Qalabi — جميع الحقوق محفوظة. يُمنع نسخ الموقع أو تصميمه أو بياناته أو إعادة نشره دون إذن كتابي.":"© 2026 Qalabi — All rights reserved. Copying this site, its design, its data or republishing it without written permission is not allowed."
   };
   window.__qdict=DICT;

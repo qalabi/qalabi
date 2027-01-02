@@ -6,7 +6,7 @@
   'use strict';
 
   var T = {
-    ar: { btn: 'معاينة سريعة', title: 'معاينة سريعة', mobile: 'موبايل', desktop: 'ديسكتوب', open: 'افتح في تبويب', close: 'إغلاق', note: 'ده الديمو الحي نفسه، مش صورة.' },
+    ar: { btn: 'معاينة سريعة', title: 'معاينة سريعة', mobile: 'موبايل', desktop: 'ديسكتوب', open: 'افتح في تبويب', close: 'إغلاق', note: 'ده الديمو الحي نفسه، ليست صورة.' },
     en: { btn: 'Quick preview', title: 'Quick preview', mobile: 'Mobile', desktop: 'Desktop', open: 'Open in a tab', close: 'Close', note: 'This is the live demo itself, not a picture.' },
   };
   function ql(){ var l=(window.QB_LANG||window.__qlang||'ar').toLowerCase().slice(0,2); return l==='ar'?'ar':'en'; }
